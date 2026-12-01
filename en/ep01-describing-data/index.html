@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>EP01 Describing Data – Statistics for Computer Science</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../ep01-describing-data/ep01-lab1-meet-the-data.html" rel="next">
+<link href="../index.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-163ef9275c2a66b11cebe983e0e85afc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../assets/home.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep01-describing-data/index.html">1 · Descriptive Statistics (EP01–EP02)</a></li><li class="breadcrumb-item"><a href="../ep01-describing-data/index.html"><span class="chapter-title">EP01 Describing Data</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Statistics for Computer Science</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1 · Descriptive Statistics (EP01–EP02)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/index.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">EP01 Describing Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/ep01-lab1-meet-the-data.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Meet the Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/ep01-lab2-spread-and-pictures.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Spread and Pictures</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/ep01-lab3-standard-scores.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Standard Scores and Outliers</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/ep01-lab4-pandas-scipy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — The Same with pandas and SciPy</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#the-api-feels-slow-lately" id="toc-the-api-feels-slow-lately" class="nav-link" data-scroll-target="#the-api-feels-slow-lately">“The API feels slow lately”</a></li>
+  <li><a href="#data-and-its-types" id="toc-data-and-its-types" class="nav-link" data-scroll-target="#data-and-its-types">Data and its types</a></li>
+  <li><a href="#the-centre-mean-and-median" id="toc-the-centre-mean-and-median" class="nav-link" data-scroll-target="#the-centre-mean-and-median">The centre: mean and median</a></li>
+  <li><a href="#which-mean-ratios-and-rates" id="toc-which-mean-ratios-and-rates" class="nav-link" data-scroll-target="#which-mean-ratios-and-rates">Which mean? Ratios and rates</a></li>
+  <li><a href="#spread-variance-and-standard-deviation" id="toc-spread-variance-and-standard-deviation" class="nav-link" data-scroll-target="#spread-variance-and-standard-deviation">Spread: variance and standard deviation</a></li>
+  <li><a href="#what-the-std-guarantees" id="toc-what-the-std-guarantees" class="nav-link" data-scroll-target="#what-the-std-guarantees">What the std guarantees</a></li>
+  <li><a href="#percentiles-iqr-and-p99" id="toc-percentiles-iqr-and-p99" class="nav-link" data-scroll-target="#percentiles-iqr-and-p99">Percentiles, IQR and p99</a></li>
+  <li><a href="#look-before-you-trust-histograms-and-box-plots" id="toc-look-before-you-trust-histograms-and-box-plots" class="nav-link" data-scroll-target="#look-before-you-trust-histograms-and-box-plots">Look before you trust: histograms and box plots</a></li>
+  <li><a href="#standardization-comparing-across-groups" id="toc-standardization-comparing-across-groups" class="nav-link" data-scroll-target="#standardization-comparing-across-groups">Standardization: comparing across groups</a></li>
+  <li><a href="#what-the-labs-found" id="toc-what-the-labs-found" class="nav-link" data-scroll-target="#what-the-labs-found">What the labs found</a></li>
+  <li><a href="#lab" id="toc-lab" class="nav-link" data-scroll-target="#lab">Labs</a></li>
+  <li><a href="#review-questions" id="toc-review-questions" class="nav-link" data-scroll-target="#review-questions">Review questions</a></li>
+  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading">Further reading</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep01-describing-data/index.html">1 · Descriptive Statistics (EP01–EP02)</a></li><li class="breadcrumb-item"><a href="../ep01-describing-data/index.html"><span class="chapter-title">EP01 Describing Data</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">EP01 Describing Data</span></h1>
+<p class="subtitle lead">Think Stats §2.1–2.8, §4.2, §4.6 · Forsyth Ch. 1 · Variable types · Mean and median · Other means · Variance and std · Percentiles and p99 · Histograms and box plots · z-scores</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>🎬 Videos and notebooks
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Videos:</strong> theory (≈13 min) → Labs 1–4 (4–6 min) → recap (≈4 min) in the playlist <a href="https://www.youtube.com/playlist?list=PLAI5lOlFBXaU"><em>Statistics for Computer Science</em></a> on the <a href="https://www.youtube.com/@cogito-space">Cogito-Space channel</a>, narrated by Subhorn Khonthapagdee, Ph.D.&nbsp;English audio with English and Thai subtitles (switch in ⚙️); the Thai audio track is coming soon.</li>
+<li><strong>Notebooks:</strong> every lab has a ✏️ starter (fill in the TODOs) and a ✅ solution, in the <a href="#lab">Labs</a> table.</li>
+<li><strong>Requires:</strong> Google Colab or Python 3.10+ with <code>numpy</code>, <code>pandas</code>, <code>matplotlib</code>, <code>scipy</code> (Lab 1 explains the setup).</li>
+</ul>
+</div>
+</div>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<p>By the end of this EP you will be able to</p>
+<ol type="1">
+<li>Tell variable types apart (nominal, ordinal, discrete, continuous) and pick a summary that fits each.</li>
+<li>Compute and interpret the mean and the median, and say when they differ a lot.</li>
+<li>Pick the right mean for ratios and rates (geometric, harmonic).</li>
+<li>Compute variance and standard deviation, and explain what the std guarantees (the <span class="math inline">1/k^2</span> bound).</li>
+<li>Use percentiles, the IQR and p99 to describe a tail, and read histograms and box plots.</li>
+<li>Use z-scores to compare values across groups, and compare two outlier rules.</li>
+<li>Do all of this with <code>pandas</code> and <code>scipy.stats</code>.</li>
+</ol>
+</section>
+<section id="the-api-feels-slow-lately" class="level2">
+<h2 class="anchored" data-anchor-id="the-api-feels-slow-lately">“The API feels slow lately”</h2>
+<p>One morning a teammate says the API has got slower. You open the logs and find ten thousand requests from yesterday; each line gives the endpoint, the status and the response time in milliseconds. Nobody can read them one by one, and even if you did, you still couldn’t say whether it’s really slow. What we need is a few numbers and a few pictures that answer three questions: <strong>how fast is it usually</strong> (the centre), <strong>how much does it vary</strong> (the spread) and <strong>what does the whole pile look like</strong> (the shape). Summarising data like this is called <strong>descriptive statistics</strong>.</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TB
+  L["10,000 log lines"] --&gt; C["How fast usually?&lt;br/&gt;mean · median"]
+  L --&gt; S["How much does it vary?&lt;br/&gt;std · IQR · p99"]
+  L --&gt; P["What does it look like?&lt;br/&gt;histogram · box plot"]
+</pre>
+</div>
+<p></p><figcaption> This EP’s three questions and the tools that answer each</figcaption> </figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="data-and-its-types" class="level2">
+<h2 class="anchored" data-anchor-id="data-and-its-types">Data and its types</h2>
+<p>One log line is one item. Each thing recorded on that line is a <strong>variable</strong>, and its type tells us how we may summarise it <span class="citation" data-cites="forsyth2018probability">(<a href="../index.html#ref-forsyth2018probability" role="doc-biblioref">Forsyth 2018</a>, Ch. 1)</span>.</p>
+<div id="tbl-types" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-types-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1.1: Variable types
+</figcaption>
+<div aria-describedby="tbl-types-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Meaning</th>
+<th>Example in the log</th>
+<th>Summarise with</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Nominal</strong></td>
+<td>groups with no order</td>
+<td>endpoint (<code>/login</code>, <code>/search</code>), HTTP status</td>
+<td>counts per group, bar chart</td>
+</tr>
+<tr class="even">
+<td><strong>Ordinal</strong></td>
+<td>ordered groups, distances meaningless</td>
+<td>bug severity: low &lt; medium &lt; high</td>
+<td>counts, median</td>
+</tr>
+<tr class="odd">
+<td><strong>Discrete</strong></td>
+<td>numbers you count</td>
+<td>retries: 0, 1, 2</td>
+<td>mean, median, std</td>
+</tr>
+<tr class="even">
+<td><strong>Continuous</strong></td>
+<td>numbers you measure</td>
+<td>latency 48.3 ms</td>
+<td>mean, median, std, histogram</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>The trap:</strong> an HTTP status is written as a number but is the name of a group. In Lab 1, <code>pandas</code> guesses it is a number, and the mean status comes out as <strong>209.9</strong>, which means nothing at all. Counted as groups, it shows <strong>108</strong> timeouts.</p>
+</section>
+<section id="the-centre-mean-and-median" class="level2">
+<h2 class="anchored" data-anchor-id="the-centre-mean-and-median">The centre: mean and median</h2>
+<p>The <strong>mean</strong> is the sum divided by the count, and it is the data’s <strong>balance point</strong>: the distances to the mean on the left add up to exactly those on the right.</p>
+<p><span class="math display">\bar{x} = \frac{1}{N}\sum_{i=1}^{N} x_i</span></p>
+<p><span class="math display">\sum_{i=1}^{N}(x_i - \bar{x}) = 0</span></p>
+<p>The <strong>median</strong> is the middle value once the data are sorted: half are below it, half above.</p>
+<p><strong>Example:</strong> nine response times <code>12, 15, 14, 13, 16, 15, 14, 13, 950</code> ms, the last one a timeout, give a mean of <strong>118 ms</strong> but a median of <strong>14 ms</strong>. One extreme value drags the mean so far that it matches no request at all, while the median stays with the crowd: the median is <strong>robust</strong> to outliers.</p>
+<p>The two also answer different questions. If one number <span class="math inline">c</span> must stand for all the data, the mean makes the squared error <span class="math inline">\sum (x_i - c)^2</span> smallest and the median makes the absolute error <span class="math inline">\sum |x_i - c|</span> smallest (Lab 1 checks both by trying every <span class="math inline">c</span>).</p>
+</section>
+<section id="which-mean-ratios-and-rates" class="level2">
+<h2 class="anchored" data-anchor-id="which-mean-ratios-and-rates">Which mean? Ratios and rates</h2>
+<p>The ordinary (arithmetic) mean does not fit every kind of data.</p>
+<ul>
+<li><strong>Geometric mean</strong> for ratios that multiply: a system gets 2× faster on one job and 0.5× on another. The arithmetic mean, 1.25, looks like a 25% speedup, but the geometric mean <span class="math inline">\sqrt{2 \times 0.5} = 1</span> correctly says there is no speedup overall.</li>
+<li><strong>Harmonic mean</strong> for rates over equal amounts of work: download 100 MB at 50 MB/s, then 100 MB at 10 MB/s. That is 2 + 10 = 12 seconds for 200 MB, or <strong>16.67 MB/s</strong>, which is the harmonic mean <span class="math inline">\frac{2}{1/50 + 1/10}</span>, not the arithmetic mean of 30 MB/s.</li>
+<li><strong>Trimmed mean</strong> drops the extreme values on both sides before averaging and lands between the mean and the median.</li>
+</ul>
+</section>
+<section id="spread-variance-and-standard-deviation" class="level2">
+<h2 class="anchored" data-anchor-id="spread-variance-and-standard-deviation">Spread: variance and standard deviation</h2>
+<p>A centre alone is not enough: two data sets with the same mean can spread very differently. The <strong>variance</strong> is the mean squared distance from the mean, and the <strong>standard deviation</strong> (std) is its square root, so it has the data’s units <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014, sec. 2.7</a>)</span>.</p>
+<p><span class="math display">\sigma^2 = \frac{1}{N}\sum_{i=1}^{N}(x_i - \bar{x})^2</span></p>
+<p><span class="math display">\sigma = \sqrt{\sigma^2}</span></p>
+<p><strong>Example:</strong> the data <code>2, 4, 4, 4, 5, 5, 7, 9</code> have mean 5, variance 4 and std 2.</p>
+<p><strong>The N vs N − 1 trap:</strong> the formula above divides by <span class="math inline">N</span>, but when the data are a sample from a larger population we often divide by <span class="math inline">N - 1</span> instead (the reason comes in category 4). <code>numpy</code> divides by <span class="math inline">N</span> by default and <code>pandas</code> by <span class="math inline">N - 1</span>, so the same data give a std of <strong>2</strong> and <strong>2.14</strong>. Always set <code>ddof</code> to what you mean.</p>
+</section>
+<section id="what-the-std-guarantees" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-std-guarantees">What the std guarantees</h2>
+<p>The std says more than “how spread out”. Whatever the shape of the data, the fraction of values at least <span class="math inline">k</span> std from the mean is <strong>at most <span class="math inline">1/k^2</span></strong> <span class="citation" data-cites="forsyth2018probability">(<a href="../index.html#ref-forsyth2018probability" role="doc-biblioref">Forsyth 2018</a>, Ch. 1)</span>.</p>
+<p><span class="math display">\frac{\#\{\,i : |x_i - \bar{x}| \ge k\sigma\,\}}{N} \le \frac{1}{k^2}</span></p>
+<p><strong>Proof:</strong> let <span class="math inline">r</span> be the fraction of values at least <span class="math inline">k\sigma</span> from the mean. Each of them has <span class="math inline">(x_i - \bar{x})^2 \ge k^2\sigma^2</span>, and every other value has this <span class="math inline">\ge 0</span>, so</p>
+<p><span class="math display">\sigma^2 = \frac{1}{N}\sum_{i}(x_i - \bar{x})^2 \;\ge\; r \cdot k^2\sigma^2 \quad\Rightarrow\quad r \le \frac{1}{k^2}</span></p>
+<p>For example, at most 25% of any data set lies 2 std or more from the mean. The bound holds for every data set, but it is loose: in Lab 2’s real log only <strong>1.6%</strong> of the data is that far out.</p>
+</section>
+<section id="percentiles-iqr-and-p99" class="level2">
+<h2 class="anchored" data-anchor-id="percentiles-iqr-and-p99">Percentiles, IQR and p99</h2>
+<p>The <strong><span class="math inline">p</span>-th percentile</strong> is the value that <span class="math inline">p</span>% of the data are at or below. The median is p50, and the range between p25 (Q1) and p75 (Q3) is the <strong>IQR</strong>, a measure of spread that is robust to outliers <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014, sec. 4.2</a>)</span>.</p>
+<p>Web teams watch <strong>p95</strong> and <strong>p99</strong> because they tell you how long the unluckiest users wait. In Lab 2, latency has p50 ≈ <strong>189 ms</strong> and p95 ≈ <strong>625 ms</strong>, but p99 jumps to nearly <strong>3,000 ms</strong>: the one percent of users who hit a timeout. The mean could never tell you that.</p>
+<p>Percentiles have more than one definition (they differ in how they interpolate between two values), so on small data different libraries can give slightly different answers.</p>
+</section>
+<section id="look-before-you-trust-histograms-and-box-plots" class="level2">
+<h2 class="anchored" data-anchor-id="look-before-you-trust-histograms-and-box-plots">Look before you trust: histograms and box plots</h2>
+<p>Every summary number hides something, so draw the data before you trust the numbers.</p>
+<ul>
+<li>A <strong>histogram</strong> counts the values in equal-width bins. Latency in the log has a <strong>long right tail</strong> (it is skewed: never below 0, but it can be very slow) and more than one peak, because three endpoints are mixed together. Try several bin widths: too wide hides the detail, too narrow shows only noise <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014, secs. 2.1–2.2</a>)</span>.</li>
+<li>A <strong>box plot</strong> draws Q1, the median and Q3 as a box, whiskers out to at most 1.5 × IQR, and dots beyond them as outliers. It is made for comparing groups: box plots per endpoint point straight at <code>/search</code>, both slower and more spread out than the rest.</li>
+</ul>
+</section>
+<section id="standardization-comparing-across-groups" class="level2">
+<h2 class="anchored" data-anchor-id="standardization-comparing-across-groups">Standardization: comparing across groups</h2>
+<p>Which is more unusual, 80 ms on <code>/login</code> or 400 ms on <code>/search</code>? You can’t compare them directly, because the two endpoints have different centres and spreads. A <strong>z-score</strong> measures how many std a value is from its own group’s mean.</p>
+<p><span class="math display">z = \frac{x - \bar{x}}{\sigma}</span></p>
+<p>If <code>/login</code> has mean 50 ms and std 10 ms, and <code>/search</code> mean 300 ms and std 100 ms (made-up numbers), then 80 ms on <code>/login</code> has <span class="math inline">z = 3</span> but 400 ms on <code>/search</code> has <span class="math inline">z = 1</span>: the smaller-looking value is far more unusual <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014, sec. 4.6</a>)</span>.</p>
+<p><strong>Careful:</strong> an outlier inflates its own std. In the nine-value example above, the 950 ms timeout gets a z of only <strong>2.83</strong>, because it pushes the std up to about 294 ms.</p>
+</section>
+<section id="what-the-labs-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-labs-found">What the labs found</h2>
+<blockquote class="blockquote">
+<p><strong>Lab 1 — Meet the Data:</strong> a simulated log of ten thousand requests with a fixed seed. <code>pandas</code> guesses status is a number, and its mean, 209.9, means nothing; counted as groups it shows <strong>108</strong> timeouts. Latency has a mean of <strong>257 ms</strong> but a median of <strong>189 ms</strong>: the right tail pulls the mean a long way. Trying every <span class="math inline">c</span>, the squared error is smallest at the mean and the absolute error at the median.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 2 — Spread and Pictures:</strong> <code>np.std</code> gives <strong>2</strong> but <code>pd.Series.std</code> gives <strong>2.14</strong> on the same data (<span class="math inline">N</span> vs <span class="math inline">N - 1</span>). Latency has p50 ≈ 189, p95 ≈ 625 and p99 nearly 3,000 ms. The <span class="math inline">1/k^2</span> bound always held but was loose: at 2 std only 1.6% of the data, where the bound allows 25%. The histogram has a long tail and several peaks; the box plots point at <code>/search</code>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 3 — Standard Scores and Outliers:</strong> the 950 ms timeout gets a z of only 2.83. On ten thousand requests, both the <span class="math inline">|z| &gt; 3</span> rule and the box plot rule catch all <strong>108</strong> timeouts, but the z rule raises only <strong>4</strong> false alarms (normal requests flagged) and the box plot rule <strong>295</strong>, because latency naturally has a long tail. No rule is always best.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 4 — The Same with pandas and SciPy:</strong> <code>describe()</code> gives a mean of 257.2, a median of 188.6 and a std of 341.8, matching Labs 1–2. <code>scipy.stats.describe</code> gives a skewness of <strong>5.73</strong>, confirming the long right tail. The geometric mean of the speedups is <strong>1</strong>, the harmonic mean of the speeds <strong>16.67</strong>, and the trimmed mean of the nine values with a timeout <strong>14.29</strong>, close to the median.</p>
+</blockquote>
+</section>
+<section id="lab" class="level2">
+<h2 class="anchored" data-anchor-id="lab">Labs</h2>
+<div id="tbl-labs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1.2: EP01 notebooks (pinned: numpy 2.5.4, pandas 3.1.1, matplotlib 3.11.2, scipy 1.18.1)
+</figcaption>
+<div aria-describedby="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Lab</th>
+<th>📖 On this site</th>
+<th>✏️ Starter</th>
+<th>✅ Solution</th>
+<th>🇹🇭 Thai</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lab 1 — Meet the Data</td>
+<td><a href="../ep01-describing-data/ep01-lab1-meet-the-data.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab1-meet-the-data.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab1-meet-the-data.en.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab1-meet-the-data.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab1-meet-the-data.ipynb">solution</a></td>
+</tr>
+<tr class="even">
+<td>Lab 2 — Spread and Pictures</td>
+<td><a href="../ep01-describing-data/ep01-lab2-spread-and-pictures.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab2-spread-and-pictures.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab2-spread-and-pictures.en.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab2-spread-and-pictures.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab2-spread-and-pictures.ipynb">solution</a></td>
+</tr>
+<tr class="odd">
+<td>Lab 3 — Standard Scores and Outliers</td>
+<td><a href="../ep01-describing-data/ep01-lab3-standard-scores.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab3-standard-scores.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab3-standard-scores.en.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab3-standard-scores.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab3-standard-scores.ipynb">solution</a></td>
+</tr>
+<tr class="even">
+<td>Lab 4 — The Same with pandas and SciPy</td>
+<td><a href="../ep01-describing-data/ep01-lab4-pandas-scipy.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab4-pandas-scipy.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab4-pandas-scipy.en.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab4-pandas-scipy.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep01-describing-data/ep01-lab4-pandas-scipy.ipynb">solution</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>All data are simulated with a fixed seed; every result above comes from a real run.</p>
+</section>
+<section id="review-questions" class="level2">
+<h2 class="anchored" data-anchor-id="review-questions">Review questions</h2>
+<ol type="1">
+<li>Why is the mean of HTTP status codes meaningless, and how should data like that be summarised?</li>
+<li>In Lab 1’s log, the mean latency (257 ms) is far above the median (189 ms). What does that say about the shape of the data?</li>
+<li>A system gets 3× faster on one job and 1/3× on another. Which mean should summarise this, and what is it?</li>
+<li>A data set has mean 100 and std 10. Whatever its shape, at most what percentage lies outside 70–130?</li>
+<li>Why do web teams watch p99 rather than the mean latency?</li>
+<li>Why does the 950 ms timeout in the nine-value example get a z of only 2.83, even though it is far from the rest?</li>
+<li>In Lab 3 the box plot rule raised 295 false alarms and the <span class="math inline">|z| &gt; 3</span> rule 4. Why does the box plot rule raise more on latency?</li>
+</ol>
+</section>
+<section id="further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="further-reading">Further reading</h2>
+<ul>
+<li><strong>Think Stats</strong> Ch. 2 (distributions, histograms, mean, variance) and §4.2, §4.6 (percentiles) — free, CC BY-NC-SA 4.0 <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014</a>)</span></li>
+<li><strong>Probability and Statistics for Computer Science</strong> Ch. 1 (first tools for looking at data) <span class="citation" data-cites="forsyth2018probability">(<a href="../index.html#ref-forsyth2018probability" role="doc-biblioref">Forsyth 2018</a>)</span></li>
+</ul>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-downey2014thinkstats" class="csl-entry" role="listitem">
+Downey, Allen B. 2014. <em>Think Stats: Exploratory Data Analysis</em>. 2nd ed. O’Reilly Media. <a href="https://greenteapress.com/thinkstats2/">https://greenteapress.com/thinkstats2/</a>.
+</div>
+<div id="ref-forsyth2018probability" class="csl-entry" role="listitem">
+Forsyth, David. 2018. <em>Probability and Statistics for Computer Science</em>. Springer. <a href="https://doi.org/10.1007/978-3-319-64410-3">https://doi.org/10.1007/978-3-319-64410-3</a>.
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<!-- Language switch: the Thai book is at the site root, the English book at /en/ with the same page paths. -->
+<style>
+  .lang-switch { display: inline-block; margin: .4rem 0 .2rem; padding: .15rem .6rem; border: 1px solid var(--bs-border-color, #dee2e6);
+                 border-radius: 999px; font-size: .85rem; text-decoration: none; }
+  .lang-switch:hover { background: var(--bs-tertiary-bg, #f1f3f5); }
+</style>
+<script>
+(function () {
+  var lib = document.querySelector('script[src*="site_libs/"], link[href*="site_libs/"]');
+  if (!lib) return;
+  var root = (lib.src || lib.href).split('site_libs/')[0];          // …/agentic-ai-students/  or  …/en/
+  var isEn = /\/en\/$/.test(root);
+  var page = location.href.split('#')[0].slice(root.length);        // ch19/19-1-workflow-patterns/index.html
+  var other = isEn ? root.replace(/en\/$/, '') + page : root + 'en/' + page;
+  var a = document.createElement('a');
+  a.className = 'lang-switch';
+  a.href = other;
+  a.lang = isEn ? 'th' : 'en';
+  a.textContent = isEn ? '🇹🇭 ภาษาไทย' : '🇬🇧 English';
+  var spot = document.querySelector('.sidebar-header') || document.querySelector('#title-block-header') || document.body;
+  spot.appendChild(a);
+  // A page that exists in one language only (e.g. the Thai coding demo) → link to the other book's home.
+  fetch(other, { method: 'HEAD' }).then(function (r) {
+    if (!r.ok) a.href = isEn ? root.replace(/en\/$/, '') : root + 'en/';
+  }).catch(function () {});
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../index.html" class="pagination-link" aria-label="Home">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Home</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../ep01-describing-data/ep01-lab1-meet-the-data.html" class="pagination-link" aria-label="Lab 1 — Meet the Data">
+        <span class="nav-page-text"><span class="chapter-title">Lab 1 — Meet the Data</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

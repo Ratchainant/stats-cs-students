@@ -1,0 +1,568 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Statistics for Computer Science",
+    "section": "",
+    "text": "Home",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#how-each-episode-works",
+    "href": "index.html#how-each-episode-works",
+    "title": "Statistics for Computer Science",
+    "section": "How each episode works",
+    "text": "How each episode works\n\n\n🎬\nTheory video — hand-drawn animation that opens with a problem from CS work and builds the idea before the formula\n\n\n💻\nLabs — write Python line by line in Jupyter and check every formula with a simulation, with a ✏️ starter notebook (fill in only the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video, and this site’s page with the formulas, examples, real lab results and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01’s Thai audio is coming soon) · every lab notebook comes in English and Thai",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#learning-path",
+    "href": "index.html#learning-path",
+    "title": "Statistics for Computer Science",
+    "section": "Learning path",
+    "text": "Learning path\nOne episode is one topic; each instructor decides which episodes a class covers. Episodes not out yet will appear in the playlist.\n\n\n\n1 Descriptive Statistics What is this pile of data telling us?\n\n\nEP01\nDescribing Data ready ▶ variable types · mean/median · std · p99 · box plots · z-scores\n\n\nEP02\nRelationships between Variables coming soon scatter plots · correlation · correlation ≠ causation\n\n\n\n\n2 Probability How do we talk precisely about uncertainty?\n\n\nEP03\nProbability and Counting coming soon sample spaces · events · axioms · counting\n\n\nEP04\nConditional Probability and Bayes coming soon independence · Bayes’ rule · spam filters\n\n\nEP05\nRandom Variables and Expectation coming soon PMF · CDF · expectation · variance\n\n\n\n\n3 Probability Distributions From everyday problems to one distribution at a time\n\n\nEP06\nBernoulli coming soon one yes/no outcome · did the packet arrive?\n\n\nEP07\nBinomial coming soon successes in n trials · bit errors\n\n\nEP08\nCategorical and Multinomial coming soon more than two outcomes · HTTP status\n\n\nEP09\nGeometric coming soon retry until the first success\n\n\nEP10\nNegative Binomial coming soon wait for r successes · replicas\n\n\nEP11\nHypergeometric coming soon sampling without replacement · QA\n\n\nEP12\nPoisson coming soon events per interval · requests per second\n\n\nEP13\nContinuous Uniform coming soon continuous random variables · random numbers\n\n\nEP14\nExponential coming soon waiting for the next event\n\n\nEP15\nGamma coming soon waiting for k events\n\n\nEP16\nNormal coming soon sums of many small things · Pareto box\n\n\nEP17\nChi-square coming soon sums of squared normals · hashes\n\n\nEP18\nBeta coming soon a distribution over probabilities\n\n\nEP19\nJoint Distributions and Covariance coming soon joint · marginal · conditional · covariance\n\n\nEP20\nInequalities and Limit Theorems coming soon Markov · Chebyshev · LLN · CLT\n\n\nEP21\nMarkov Chains coming soon states · transitions · stationary distribution\n\n\n\n\n4 Inferential Statistics How do we go from a sample to the population?\n\n\nEP22\nSamples and Populations coming soon standard error · confidence intervals · Student’s t\n\n\nEP23\nHypothesis Testing coming soon p-values · t-tests · chi-square tests\n\n\nEP24\nDesigning Experiments coming soon A/B testing · randomization · ANOVA · F\n\n\nEP25\nEstimating Models from Data coming soon MLE · Bayesian inference · bootstrap",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#what-you-need",
+    "href": "index.html#what-you-need",
+    "title": "Statistics for Computer Science",
+    "section": "What you need",
+    "text": "What you need\n\n\n🐍\nBasic Python — variables, functions and loops; no statistics background needed\n\n\n🌐\nA browser — open the notebooks in Google Colab, nothing to install\n\n\n🧮\nHigh-school maths — sums, powers and roots; the rest is taught here",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#textbooks",
+    "href": "index.html#textbooks",
+    "title": "Statistics for Computer Science",
+    "section": "Textbooks",
+    "text": "Textbooks\nThe course follows Probability and Statistics for Computer Science (Forsyth 2018), with Introduction to Probability (Blitzstein and Hwang 2019), All of Statistics (Wasserman 2004) and Think Stats (Downey 2014).\n\n\n\n\n\n\nNoteAbout the license\n\n\n\nThis site, the videos and the notebook text are released under CC BY-NC-SA 4.0; the notebook code is MIT.\nThink Stats is CC BY-NC-SA 4.0, so what we adapt from it keeps that license. The other three books are all rights reserved: this site explains their ideas in our own words and cites the sections, without translating, copying text or redrawing their figures. All lab data are simulated.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#references",
+    "href": "index.html#references",
+    "title": "Statistics for Computer Science",
+    "section": "References",
+    "text": "References\n\n\nBlitzstein, Joseph K., and Jessica Hwang. 2019. Introduction to\nProbability. 2nd ed. CRC Press. https://projects.iq.harvard.edu/stat110.\n\n\nDowney, Allen B. 2014. Think Stats: Exploratory Data Analysis.\n2nd ed. O’Reilly Media. https://greenteapress.com/thinkstats2/.\n\n\nForsyth, David. 2018. Probability and Statistics for Computer\nScience. Springer. https://doi.org/10.1007/978-3-319-64410-3.\n\n\nWasserman, Larry. 2004. All of Statistics: A Concise Course in\nStatistical Inference. Springer. https://doi.org/10.1007/978-0-387-21736-9.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html",
+    "href": "ep01-describing-data/index.html",
+    "title": "EP01 Describing Data",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP you will be able to",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#learning-objectives",
+    "href": "ep01-describing-data/index.html#learning-objectives",
+    "title": "EP01 Describing Data",
+    "section": "",
+    "text": "Tell variable types apart (nominal, ordinal, discrete, continuous) and pick a summary that fits each.\nCompute and interpret the mean and the median, and say when they differ a lot.\nPick the right mean for ratios and rates (geometric, harmonic).\nCompute variance and standard deviation, and explain what the std guarantees (the 1/k^2 bound).\nUse percentiles, the IQR and p99 to describe a tail, and read histograms and box plots.\nUse z-scores to compare values across groups, and compare two outlier rules.\nDo all of this with pandas and scipy.stats.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#the-api-feels-slow-lately",
+    "href": "ep01-describing-data/index.html#the-api-feels-slow-lately",
+    "title": "EP01 Describing Data",
+    "section": "“The API feels slow lately”",
+    "text": "“The API feels slow lately”\nOne morning a teammate says the API has got slower. You open the logs and find ten thousand requests from yesterday; each line gives the endpoint, the status and the response time in milliseconds. Nobody can read them one by one, and even if you did, you still couldn’t say whether it’s really slow. What we need is a few numbers and a few pictures that answer three questions: how fast is it usually (the centre), how much does it vary (the spread) and what does the whole pile look like (the shape). Summarising data like this is called descriptive statistics.\n\n\n\n\n\n\nflowchart TB\n  L[\"10,000 log lines\"] --&gt; C[\"How fast usually?&lt;br/&gt;mean · median\"]\n  L --&gt; S[\"How much does it vary?&lt;br/&gt;std · IQR · p99\"]\n  L --&gt; P[\"What does it look like?&lt;br/&gt;histogram · box plot\"]\n\n\n This EP’s three questions and the tools that answer each",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#data-and-its-types",
+    "href": "ep01-describing-data/index.html#data-and-its-types",
+    "title": "EP01 Describing Data",
+    "section": "Data and its types",
+    "text": "Data and its types\nOne log line is one item. Each thing recorded on that line is a variable, and its type tells us how we may summarise it (Forsyth 2018, Ch. 1).\n\n\n\nTable 1.1: Variable types\n\n\n\n\n\n\n\n\n\n\n\nType\nMeaning\nExample in the log\nSummarise with\n\n\n\n\nNominal\ngroups with no order\nendpoint (/login, /search), HTTP status\ncounts per group, bar chart\n\n\nOrdinal\nordered groups, distances meaningless\nbug severity: low &lt; medium &lt; high\ncounts, median\n\n\nDiscrete\nnumbers you count\nretries: 0, 1, 2\nmean, median, std\n\n\nContinuous\nnumbers you measure\nlatency 48.3 ms\nmean, median, std, histogram\n\n\n\n\n\n\nThe trap: an HTTP status is written as a number but is the name of a group. In Lab 1, pandas guesses it is a number, and the mean status comes out as 209.9, which means nothing at all. Counted as groups, it shows 108 timeouts.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#the-centre-mean-and-median",
+    "href": "ep01-describing-data/index.html#the-centre-mean-and-median",
+    "title": "EP01 Describing Data",
+    "section": "The centre: mean and median",
+    "text": "The centre: mean and median\nThe mean is the sum divided by the count, and it is the data’s balance point: the distances to the mean on the left add up to exactly those on the right.\n\\bar{x} = \\frac{1}{N}\\sum_{i=1}^{N} x_i\n\\sum_{i=1}^{N}(x_i - \\bar{x}) = 0\nThe median is the middle value once the data are sorted: half are below it, half above.\nExample: nine response times 12, 15, 14, 13, 16, 15, 14, 13, 950 ms, the last one a timeout, give a mean of 118 ms but a median of 14 ms. One extreme value drags the mean so far that it matches no request at all, while the median stays with the crowd: the median is robust to outliers.\nThe two also answer different questions. If one number c must stand for all the data, the mean makes the squared error \\sum (x_i - c)^2 smallest and the median makes the absolute error \\sum |x_i - c| smallest (Lab 1 checks both by trying every c).",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#which-mean-ratios-and-rates",
+    "href": "ep01-describing-data/index.html#which-mean-ratios-and-rates",
+    "title": "EP01 Describing Data",
+    "section": "Which mean? Ratios and rates",
+    "text": "Which mean? Ratios and rates\nThe ordinary (arithmetic) mean does not fit every kind of data.\n\nGeometric mean for ratios that multiply: a system gets 2× faster on one job and 0.5× on another. The arithmetic mean, 1.25, looks like a 25% speedup, but the geometric mean \\sqrt{2 \\times 0.5} = 1 correctly says there is no speedup overall.\nHarmonic mean for rates over equal amounts of work: download 100 MB at 50 MB/s, then 100 MB at 10 MB/s. That is 2 + 10 = 12 seconds for 200 MB, or 16.67 MB/s, which is the harmonic mean \\frac{2}{1/50 + 1/10}, not the arithmetic mean of 30 MB/s.\nTrimmed mean drops the extreme values on both sides before averaging and lands between the mean and the median.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#spread-variance-and-standard-deviation",
+    "href": "ep01-describing-data/index.html#spread-variance-and-standard-deviation",
+    "title": "EP01 Describing Data",
+    "section": "Spread: variance and standard deviation",
+    "text": "Spread: variance and standard deviation\nA centre alone is not enough: two data sets with the same mean can spread very differently. The variance is the mean squared distance from the mean, and the standard deviation (std) is its square root, so it has the data’s units (Downey 2014, sec. 2.7).\n\\sigma^2 = \\frac{1}{N}\\sum_{i=1}^{N}(x_i - \\bar{x})^2\n\\sigma = \\sqrt{\\sigma^2}\nExample: the data 2, 4, 4, 4, 5, 5, 7, 9 have mean 5, variance 4 and std 2.\nThe N vs N − 1 trap: the formula above divides by N, but when the data are a sample from a larger population we often divide by N - 1 instead (the reason comes in category 4). numpy divides by N by default and pandas by N - 1, so the same data give a std of 2 and 2.14. Always set ddof to what you mean.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#what-the-std-guarantees",
+    "href": "ep01-describing-data/index.html#what-the-std-guarantees",
+    "title": "EP01 Describing Data",
+    "section": "What the std guarantees",
+    "text": "What the std guarantees\nThe std says more than “how spread out”. Whatever the shape of the data, the fraction of values at least k std from the mean is at most 1/k^2 (Forsyth 2018, Ch. 1).\n\\frac{\\#\\{\\,i : |x_i - \\bar{x}| \\ge k\\sigma\\,\\}}{N} \\le \\frac{1}{k^2}\nProof: let r be the fraction of values at least k\\sigma from the mean. Each of them has (x_i - \\bar{x})^2 \\ge k^2\\sigma^2, and every other value has this \\ge 0, so\n\\sigma^2 = \\frac{1}{N}\\sum_{i}(x_i - \\bar{x})^2 \\;\\ge\\; r \\cdot k^2\\sigma^2 \\quad\\Rightarrow\\quad r \\le \\frac{1}{k^2}\nFor example, at most 25% of any data set lies 2 std or more from the mean. The bound holds for every data set, but it is loose: in Lab 2’s real log only 1.6% of the data is that far out.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#percentiles-iqr-and-p99",
+    "href": "ep01-describing-data/index.html#percentiles-iqr-and-p99",
+    "title": "EP01 Describing Data",
+    "section": "Percentiles, IQR and p99",
+    "text": "Percentiles, IQR and p99\nThe p-th percentile is the value that p% of the data are at or below. The median is p50, and the range between p25 (Q1) and p75 (Q3) is the IQR, a measure of spread that is robust to outliers (Downey 2014, sec. 4.2).\nWeb teams watch p95 and p99 because they tell you how long the unluckiest users wait. In Lab 2, latency has p50 ≈ 189 ms and p95 ≈ 625 ms, but p99 jumps to nearly 3,000 ms: the one percent of users who hit a timeout. The mean could never tell you that.\nPercentiles have more than one definition (they differ in how they interpolate between two values), so on small data different libraries can give slightly different answers.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#look-before-you-trust-histograms-and-box-plots",
+    "href": "ep01-describing-data/index.html#look-before-you-trust-histograms-and-box-plots",
+    "title": "EP01 Describing Data",
+    "section": "Look before you trust: histograms and box plots",
+    "text": "Look before you trust: histograms and box plots\nEvery summary number hides something, so draw the data before you trust the numbers.\n\nA histogram counts the values in equal-width bins. Latency in the log has a long right tail (it is skewed: never below 0, but it can be very slow) and more than one peak, because three endpoints are mixed together. Try several bin widths: too wide hides the detail, too narrow shows only noise (Downey 2014, secs. 2.1–2.2).\nA box plot draws Q1, the median and Q3 as a box, whiskers out to at most 1.5 × IQR, and dots beyond them as outliers. It is made for comparing groups: box plots per endpoint point straight at /search, both slower and more spread out than the rest.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#standardization-comparing-across-groups",
+    "href": "ep01-describing-data/index.html#standardization-comparing-across-groups",
+    "title": "EP01 Describing Data",
+    "section": "Standardization: comparing across groups",
+    "text": "Standardization: comparing across groups\nWhich is more unusual, 80 ms on /login or 400 ms on /search? You can’t compare them directly, because the two endpoints have different centres and spreads. A z-score measures how many std a value is from its own group’s mean.\nz = \\frac{x - \\bar{x}}{\\sigma}\nIf /login has mean 50 ms and std 10 ms, and /search mean 300 ms and std 100 ms (made-up numbers), then 80 ms on /login has z = 3 but 400 ms on /search has z = 1: the smaller-looking value is far more unusual (Downey 2014, sec. 4.6).\nCareful: an outlier inflates its own std. In the nine-value example above, the 950 ms timeout gets a z of only 2.83, because it pushes the std up to about 294 ms.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#what-the-labs-found",
+    "href": "ep01-describing-data/index.html#what-the-labs-found",
+    "title": "EP01 Describing Data",
+    "section": "What the labs found",
+    "text": "What the labs found\n\nLab 1 — Meet the Data: a simulated log of ten thousand requests with a fixed seed. pandas guesses status is a number, and its mean, 209.9, means nothing; counted as groups it shows 108 timeouts. Latency has a mean of 257 ms but a median of 189 ms: the right tail pulls the mean a long way. Trying every c, the squared error is smallest at the mean and the absolute error at the median.\n\n\nLab 2 — Spread and Pictures: np.std gives 2 but pd.Series.std gives 2.14 on the same data (N vs N - 1). Latency has p50 ≈ 189, p95 ≈ 625 and p99 nearly 3,000 ms. The 1/k^2 bound always held but was loose: at 2 std only 1.6% of the data, where the bound allows 25%. The histogram has a long tail and several peaks; the box plots point at /search.\n\n\nLab 3 — Standard Scores and Outliers: the 950 ms timeout gets a z of only 2.83. On ten thousand requests, both the |z| &gt; 3 rule and the box plot rule catch all 108 timeouts, but the z rule raises only 4 false alarms (normal requests flagged) and the box plot rule 295, because latency naturally has a long tail. No rule is always best.\n\n\nLab 4 — The Same with pandas and SciPy: describe() gives a mean of 257.2, a median of 188.6 and a std of 341.8, matching Labs 1–2. scipy.stats.describe gives a skewness of 5.73, confirming the long right tail. The geometric mean of the speedups is 1, the harmonic mean of the speeds 16.67, and the trimmed mean of the nine values with a timeout 14.29, close to the median.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#lab",
+    "href": "ep01-describing-data/index.html#lab",
+    "title": "EP01 Describing Data",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 1.2: EP01 notebooks (pinned: numpy 2.5.4, pandas 3.1.1, matplotlib 3.11.2, scipy 1.18.1)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n🇹🇭 Thai\n\n\n\n\nLab 1 — Meet the Data\nanswers + outputs\nColab\nColab\nstarter · solution\n\n\nLab 2 — Spread and Pictures\nanswers + outputs\nColab\nColab\nstarter · solution\n\n\nLab 3 — Standard Scores and Outliers\nanswers + outputs\nColab\nColab\nstarter · solution\n\n\nLab 4 — The Same with pandas and SciPy\nanswers + outputs\nColab\nColab\nstarter · solution\n\n\n\n\n\n\nAll data are simulated with a fixed seed; every result above comes from a real run.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#review-questions",
+    "href": "ep01-describing-data/index.html#review-questions",
+    "title": "EP01 Describing Data",
+    "section": "Review questions",
+    "text": "Review questions\n\nWhy is the mean of HTTP status codes meaningless, and how should data like that be summarised?\nIn Lab 1’s log, the mean latency (257 ms) is far above the median (189 ms). What does that say about the shape of the data?\nA system gets 3× faster on one job and 1/3× on another. Which mean should summarise this, and what is it?\nA data set has mean 100 and std 10. Whatever its shape, at most what percentage lies outside 70–130?\nWhy do web teams watch p99 rather than the mean latency?\nWhy does the 950 ms timeout in the nine-value example get a z of only 2.83, even though it is far from the rest?\nIn Lab 3 the box plot rule raised 295 false alarms and the |z| &gt; 3 rule 4. Why does the box plot rule raise more on latency?",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#further-reading",
+    "href": "ep01-describing-data/index.html#further-reading",
+    "title": "EP01 Describing Data",
+    "section": "Further reading",
+    "text": "Further reading\n\nThink Stats Ch. 2 (distributions, histograms, mean, variance) and §4.2, §4.6 (percentiles) — free, CC BY-NC-SA 4.0 (Downey 2014)\nProbability and Statistics for Computer Science Ch. 1 (first tools for looking at data) (Forsyth 2018)",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#references",
+    "href": "ep01-describing-data/index.html#references",
+    "title": "EP01 Describing Data",
+    "section": "References",
+    "text": "References\n\n\nDowney, Allen B. 2014. Think Stats: Exploratory Data Analysis. 2nd ed. O’Reilly Media. https://greenteapress.com/thinkstats2/.\n\n\nForsyth, David. 2018. Probability and Statistics for Computer Science. Springer. https://doi.org/10.1007/978-3-319-64410-3.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Describing Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html",
+    "title": "Lab 1 — Meet the Data",
+    "section": "",
+    "text": "Setup\nEP01 · Describing Data · Previous video: EP01 theory\nOpen a simulated log of 10,000 API requests, work out the type of each variable, and compute the centre (mean, median, mode) ourselves.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#setup",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#setup",
+    "title": "Lab 1 — Meet the Data",
+    "section": "",
+    "text": "Four packages: NumPy (numbers and randomness), pandas (tables), matplotlib (plots), SciPy (statistics, used in Lab 4)\nPinned to match the video: numpy==2.5.4, pandas==3.1.1, matplotlib==3.11.2, scipy==1.18.1\nRuns on Colab as is, nothing to install on your computer (if Colab asks to restart the runtime after installing, restart and carry on from the next cell)\n\n%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nprint(np.__version__, pd.__version__)",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#simulated-data-an-api-log",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#simulated-data-an-api-log",
+    "title": "Lab 1 — Meet the Data",
+    "section": "Simulated data: an API log",
+    "text": "Simulated data: an API log\nmake_log builds a random log of 10,000 requests with a fixed seed, so everyone gets the same data. How it draws the random values is what we’ll learn in part 3; for now, treat it as a log that came from a real system.\ndef make_log(n=10_000, seed=42):\n    \"\"\"A simulated API log: one row per request.\"\"\"\n    rng = np.random.default_rng(seed)\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.55, 0.15])\n    typical = pd.Series({\"/login\": 50, \"/search\": 300, \"/checkout\": 150})[endpoint].to_numpy()\n    spread = pd.Series({\"/login\": 0.3, \"/search\": 0.5, \"/checkout\": 0.4})[endpoint].to_numpy()\n    latency = typical * np.exp(rng.normal(0, spread))\n    timeout = rng.random(n) &lt; 0.01                 # about 1% of requests time out near 3 s\n    latency[timeout] = 3000 + rng.normal(0, 20, timeout.sum())\n    status = rng.choice([200, 404, 500], size=n, p=[0.97, 0.02, 0.01])\n    status[timeout] = 504\n    retries = rng.poisson(0.2, size=n) + timeout\n    return pd.DataFrame({\"endpoint\": endpoint, \"status\": status,\n                         \"retries\": retries, \"latency_ms\": latency.round(1)})\ndf = make_log()\ndf.head()\n[3]:\n    endpoint    status  retries latency_ms\n0   /search 200 0   117.0\n1   /search 200 0   528.0\n2   /checkout   504 2   2998.2\n3   /search 200 0   236.7\n4   /login  200 0   58.5",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#what-type-is-each-variable",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#what-type-is-each-variable",
+    "title": "Lab 1 — Meet the Data",
+    "section": "What type is each variable?",
+    "text": "What type is each variable?\npandas guesses each column’s type, but it only sees whether the values are numbers or text, not what the numbers mean.\ndf.dtypes\n[4]:\nendpoint          str\nstatus          int64\nretries         int64\nlatency_ms    float64\ndtype: object\ndf[\"status\"].mean()\n[5]:\nnp.float64(209.9168)\ndf[\"status\"] = df[\"status\"].astype(\"category\")\ndf[\"endpoint\"] = df[\"endpoint\"].astype(\"category\")\n\n# ✏️ TODO 1 (▶ video 2:37): Count the requests for each status and sort by group\n\ncounts = df[\"status\"].___().sort_index()\nprint(counts)\ncounts.plot.bar(title=\"HTTP status\")\nplt.ylabel(\"requests\");\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndf[\"status\"] = df[\"status\"].astype(\"category\")\ndf[\"endpoint\"] = df[\"endpoint\"].astype(\"category\")\n\ncounts = df[\"status\"].value_counts().sort_index()\nprint(counts)\ncounts.plot.bar(title=\"HTTP status\")\nplt.ylabel(\"requests\");\n\n\n\nstatus\n200    9612\n404     184\n500      96\n504     108\nName: count, dtype: int64",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#the-centre-first-check-the-theory-videos-example",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#the-centre-first-check-the-theory-videos-example",
+    "title": "Lab 1 — Meet the Data",
+    "section": "The centre: first check the theory video’s example",
+    "text": "The centre: first check the theory video’s example\nNine response times with one timeout: 12, 15, 14, 13, 16, 15, 14, 13, 950\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nprint(\"mean   =\", small.mean())\n# ✏️ TODO 2 (▶ video 3:08): Compute the median of small\nprint(\"median =\", ___)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nprint(\"mean   =\", small.mean())\nprint(\"median =\", np.median(small))\n\n\n\nmean   = 118.0\nmedian = 14.0\n# ✏️ TODO 3 (▶ video 3:19): Compute the mean and median of latency\nlat = df[\"latency_ms\"]\nprint(f\"mean   = {lat.___():.1f} ms\")\nprint(f\"median = {lat.___():.1f} ms\")\nprint(\"mode of endpoint:\", df[\"endpoint\"].mode()[0])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nlat = df[\"latency_ms\"]\nprint(f\"mean   = {lat.mean():.1f} ms\")\nprint(f\"median = {lat.median():.1f} ms\")\nprint(\"mode of endpoint:\", df[\"endpoint\"].mode()[0])\n\n\n\nmean   = 257.2 ms\nmedian = 188.6 ms\nmode of endpoint: /search",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#the-mean-gives-the-smallest-squared-error",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#the-mean-gives-the-smallest-squared-error",
+    "title": "Lab 1 — Meet the Data",
+    "section": "The mean gives the smallest squared error",
+    "text": "The mean gives the smallest squared error\nSweep c across a range, measure \\sum_i (x_i - c)^2, and see where it is lowest (and compare with \\sum_i |x_i - c|).\ncs = np.linspace(0, 200, 2001)\n# ✏️ TODO 4 (▶ video 3:59): The sum of squared distances from c\nsq_err = [___ for c in cs]\nabs_err = [np.abs(small - c).sum() for c in cs]\n# ✏️ TODO 5 (▶ video 4:06): Find where the squared error is lowest\nprint(\"lowest squared error at c =\", cs[___])\nprint(\"lowest absolute error at c =\", cs[np.argmin(abs_err)])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ncs = np.linspace(0, 200, 2001)\nsq_err = [((small - c) ** 2).sum() for c in cs]\nabs_err = [np.abs(small - c).sum() for c in cs]\nprint(\"lowest squared error at c =\", cs[np.argmin(sq_err)])\nprint(\"lowest absolute error at c =\", cs[np.argmin(abs_err)])\n\n\n\nlowest squared error at c = 118.0\nlowest absolute error at c = 14.0",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#summary",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#summary",
+    "title": "Lab 1 — Meet the Data",
+    "section": "Summary",
+    "text": "Summary\n\npandas guesses status is a number, but it is nominal: use astype(\"category\"), value_counts() and a bar chart\npandas’ mean(), median() and np.median() · mode() works for categorical data\nthe mean gives the smallest squared error, the median the smallest absolute error\n\nExercise: compute the mean and median of latency_ms per endpoint with df.groupby(\"endpoint\")[\"latency_ms\"].agg([\"mean\", \"median\"]). Which endpoint has the biggest gap between mean and median, and why?",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "",
+    "text": "Setup\nEP01 · Describing Data · Previous video: Lab 1, Meet the Data\nMeasure how spread out latency is with the variance, std, percentiles and the IQR, check the 1/k^2 bound on real data, then look at the data with a histogram and a box plot.\nThe package versions and why they are pinned are in Lab 1 · runs on Colab as is.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#setup",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#setup",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\ndef make_log(n=10_000, seed=42):\n    \"\"\"A simulated API log: one row per request.\"\"\"\n    rng = np.random.default_rng(seed)\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.55, 0.15])\n    typical = pd.Series({\"/login\": 50, \"/search\": 300, \"/checkout\": 150})[endpoint].to_numpy()\n    spread = pd.Series({\"/login\": 0.3, \"/search\": 0.5, \"/checkout\": 0.4})[endpoint].to_numpy()\n    latency = typical * np.exp(rng.normal(0, spread))\n    timeout = rng.random(n) &lt; 0.01                 # about 1% of requests time out near 3 s\n    latency[timeout] = 3000 + rng.normal(0, 20, timeout.sum())\n    status = rng.choice([200, 404, 500], size=n, p=[0.97, 0.02, 0.01])\n    status[timeout] = 504\n    retries = rng.poisson(0.2, size=n) + timeout\n    return pd.DataFrame({\"endpoint\": endpoint, \"status\": status,\n                         \"retries\": retries, \"latency_ms\": latency.round(1)})\n\ndf = make_log()\nlat = df[\"latency_ms\"]",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#variance-and-std-the-n-vs-n-1-trap",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#variance-and-std-the-n-vs-n-1-trap",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Variance and std: the N vs N − 1 trap",
+    "text": "Variance and std: the N vs N − 1 trap\nThe theory video’s data 2, 4, 4, 4, 5, 5, 7, 9 has variance 4 and std 2 (dividing by N).\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nprint(\"numpy  var, std:\", x.var(), x.std())\nprint(\"pandas std:\", pd.Series(x).std())\nnumpy  var, std: 4.0 2.0\npandas std: 2.138089935299395\n# ✏️ TODO 1 (▶ video 1:22): Make pandas divide by N (not N − 1)\nprint(\"pandas std, ddof=0:\", pd.Series(x).std(___))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nprint(\"pandas std, ddof=0:\", pd.Series(x).std(ddof=0))\n\n\n\npandas std, ddof=0: 2.0",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#percentiles-more-than-one-definition",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#percentiles-more-than-one-definition",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Percentiles: more than one definition",
+    "text": "Percentiles: more than one definition\nThe theory video split the data in halves to get Q_1 = 4, Q_3 = 6 · np.percentile interpolates linearly by default.\nprint(\"linear  :\", np.percentile(x, [25, 75]))\n# ✏️ TODO 2 (▶ video 1:54): Use the midpoint method instead of the default\nprint(\"midpoint:\", np.percentile(x, [25, 75], method=___))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nprint(\"linear  :\", np.percentile(x, [25, 75]))\nprint(\"midpoint:\", np.percentile(x, [25, 75], method=\"midpoint\"))\n\n\n\nlinear  : [4.  5.5]\nmidpoint: [4. 6.]\nprint(\"linear  :\", np.percentile(lat, [25, 75]))\nprint(\"midpoint:\", np.percentile(lat, [25, 75], method=\"midpoint\"))\nlinear  : [ 66.2   328.525]\nmidpoint: [ 66.2  328.55]",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#p50-p95-p99-and-the-iqr-of-latency",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#p50-p95-p99-and-the-iqr-of-latency",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "p50, p95, p99 and the IQR of latency",
+    "text": "p50, p95, p99 and the IQR of latency\n# ✏️ TODO 3 (▶ video 2:26): Get p50, p95, p99 with quantile (fractions 0–1)\np50, p95, p99 = lat.quantile([___, ___, ___])\nq1, q3 = lat.quantile([0.25, 0.75])\nprint(f\"std = {lat.std(ddof=0):.1f} ms\")\nprint(f\"p50 = {p50:.1f}  p95 = {p95:.1f}  p99 = {p99:.1f} ms\")\nprint(f\"IQR = {q3 - q1:.1f} ms\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\np50, p95, p99 = lat.quantile([0.50, 0.95, 0.99])\nq1, q3 = lat.quantile([0.25, 0.75])\nprint(f\"std = {lat.std(ddof=0):.1f} ms\")\nprint(f\"p50 = {p50:.1f}  p95 = {p95:.1f}  p99 = {p99:.1f} ms\")\nprint(f\"IQR = {q3 - q1:.1f} ms\")\n\n\n\nstd = 341.8 ms\np50 = 188.6  p95 = 625.2  p99 = 2969.9 ms\nIQR = 262.3 ms",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#check-the-1k²-bound-on-real-data",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#check-the-1k²-bound-on-real-data",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Check the 1/k² bound on real data",
+    "text": "Check the 1/k² bound on real data\nThe share of data k std or more from the mean must be at most 1/k^2.\ndist = (lat - lat.mean()).abs() / lat.std(ddof=0)\n# ✏️ TODO 4 (▶ video 3:15): The share of data k std or more from the mean\nfor k in [1.5, 2, 3, 5]:\n    share = ___\n    print(f\"k = {k}: share = {share:.4f}   bound 1/k² = {1 / k**2:.4f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndist = (lat - lat.mean()).abs() / lat.std(ddof=0)\nfor k in [1.5, 2, 3, 5]:\n    share = (dist &gt;= k).mean()\n    print(f\"k = {k}: share = {share:.4f}   bound 1/k² = {1 / k**2:.4f}\")\n\n\n\nk = 1.5: share = 0.0263   bound 1/k² = 0.4444\nk = 2: share = 0.0159   bound 1/k² = 0.2500\nk = 3: share = 0.0113   bound 1/k² = 0.1111\nk = 5: share = 0.0108   bound 1/k² = 0.0400",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#histograms-try-several-bin-widths",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#histograms-try-several-bin-widths",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Histograms: try several bin widths",
+    "text": "Histograms: try several bin widths\nfig, axes = plt.subplots(1, 3, figsize=(13, 3.5))\nfor ax, bins in zip(axes, [10, 60, 600]):\n    ax.hist(lat, bins=bins)\n    ax.set_title(f\"{bins} bins\")\n    ax.set_xlabel(\"latency (ms)\")\n\nok = df.loc[df[\"status\"] != 504, \"latency_ms\"]\nfig, ax = plt.subplots()\nax.hist(ok, bins=80)\nax.axvline(ok.mean(), color=\"C1\", linestyle=\"--\", label=f\"mean = {ok.mean():.0f}\")\nax.axvline(ok.median(), color=\"C2\", label=f\"median = {ok.median():.0f}\")\nax.set_xlabel(\"latency (ms)\")\nax.legend();",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#box-plots-per-endpoint",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#box-plots-per-endpoint",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Box plots per endpoint",
+    "text": "Box plots per endpoint\n# ✏️ TODO 5 (▶ video 4:33): Split latency into groups by endpoint\nnames = [\"/login\", \"/checkout\", \"/search\"]\ngroups = [ok[___] for e in names]\nfig, ax = plt.subplots()\nax.boxplot(groups, tick_labels=names)\nax.set_ylabel(\"latency (ms)\");\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nnames = [\"/login\", \"/checkout\", \"/search\"]\ngroups = [ok[df[\"endpoint\"] == e] for e in names]\nfig, ax = plt.subplots()\nax.boxplot(groups, tick_labels=names)\nax.set_ylabel(\"latency (ms)\");",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#summary",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#summary",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Summary",
+    "text": "Summary\n\nnumpy divides by N but pandas by N − 1 by default: set ddof to what you mean\npercentile definitions differ when there is little data · p99 shows the timeouts that the mean and std hide\nthe 1/k^2 bound always holds, but it is very loose\nhistograms: try several bin widths · box plots: compare groups\n\nExercise: draw the histogram of ok for /search only. Does it still have two peaks? If not, what does that tell you?",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "",
+    "text": "Setup\nEP01 · Describing Data · Previous video: Lab 2, Spread and Pictures\nStandardize latency per endpoint, see how an outlier can hide behind its own std, then compare the |z| &gt; 3 rule with the box plot’s rule on the real log.\nThe package versions and why they are pinned are in Lab 1 · runs on Colab as is.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#setup",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#setup",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\ndef make_log(n=10_000, seed=42):\n    \"\"\"A simulated API log: one row per request.\"\"\"\n    rng = np.random.default_rng(seed)\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.55, 0.15])\n    typical = pd.Series({\"/login\": 50, \"/search\": 300, \"/checkout\": 150})[endpoint].to_numpy()\n    spread = pd.Series({\"/login\": 0.3, \"/search\": 0.5, \"/checkout\": 0.4})[endpoint].to_numpy()\n    latency = typical * np.exp(rng.normal(0, spread))\n    timeout = rng.random(n) &lt; 0.01                 # about 1% of requests time out near 3 s\n    latency[timeout] = 3000 + rng.normal(0, 20, timeout.sum())\n    status = rng.choice([200, 404, 500], size=n, p=[0.97, 0.02, 0.01])\n    status[timeout] = 504\n    retries = rng.poisson(0.2, size=n) + timeout\n    return pd.DataFrame({\"endpoint\": endpoint, \"status\": status,\n                         \"retries\": retries, \"latency_ms\": latency.round(1)})\n\ndf = make_log()",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#z-scores-check-the-theory-videos-example",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#z-scores-check-the-theory-videos-example",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "z-scores: check the theory video’s example",
+    "text": "z-scores: check the theory video’s example\nz = (x - \\text{mean}) / \\text{std} · for 2, 4, 4, 4, 5, 5, 7, 9, the value 9 has z = 2\n# ✏️ TODO 1 (▶ video 0:50): Compute the z-score of every value in x\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nz = ___\nprint(z)\nprint(\"mean of z:\", z.mean(), \" std of z:\", z.std())\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nz = (x - x.mean()) / x.std()\nprint(z)\nprint(\"mean of z:\", z.mean(), \" std of z:\", z.std())\n\n\n\n[-1.5 -0.5 -0.5 -0.5  0.   0.   1.   2. ]\nmean of z: 0.0  std of z: 1.0",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#an-outlier-hides-behind-its-own-std",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#an-outlier-hides-behind-its-own-std",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "An outlier hides behind its own std",
+    "text": "An outlier hides behind its own std\nNine response times 12, 15, 14, 13, 16, 15, 14, 13, 950: 950 is clearly unusual, but what is its z-score?\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nz_small = (small - small.mean()) / small.std()\nprint(f\"std = {small.std():.1f}   z of 950 = {z_small[-1]:.2f}\")\nstd = 294.2   z of 950 = 2.83",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#standardize-per-endpoint",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#standardize-per-endpoint",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "Standardize per endpoint",
+    "text": "Standardize per endpoint\nEach value is compared with what is normal for its own group · groupby(...).transform(...) gives every row its group’s statistic.\ng = df.groupby(\"endpoint\")[\"latency_ms\"]\n# ✏️ TODO 2 (▶ video 1:56): Each row's endpoint mean\nmean_g = g.___(\"mean\")\nstd_g = g.transform(lambda s: s.std(ddof=0))\n# ✏️ TODO 3 (▶ video 2:06): Each row's z-score against its own group\ndf[\"z\"] = ___\ndf.groupby(\"endpoint\")[\"z\"].agg([\"mean\", \"std\"]).round(3)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ng = df.groupby(\"endpoint\")[\"latency_ms\"]\nmean_g = g.transform(\"mean\")\nstd_g = g.transform(lambda s: s.std(ddof=0))\ndf[\"z\"] = (df[\"latency_ms\"] - mean_g) / std_g\ndf.groupby(\"endpoint\")[\"z\"].agg([\"mean\", \"std\"]).round(3)\n\n\n\n[5]:\n    mean    std\nendpoint        \n/checkout   -0.0    1.0\n/login  0.0 1.0\n/search -0.0    1.0",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#the-z-3-rule-vs-the-box-plots-rule",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#the-z-3-rule-vs-the-box-plots-rule",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "The |z| > 3 rule vs the box plot’s rule",
+    "text": "The |z| &gt; 3 rule vs the box plot’s rule\nIn this log we know the answer: status 504 means a timeout. Count how many timeouts each rule catches, and how many normal requests it flags by mistake.\n# ✏️ TODO 4 (▶ video 2:34): The |z| &gt; 3 rule\nis_timeout = df[\"status\"] == 504\nflag_z = ___\n\nq1, q3 = g.transform(lambda s: s.quantile(0.25)), g.transform(lambda s: s.quantile(0.75))\niqr = q3 - q1\nflag_box = (df[\"latency_ms\"] &lt; q1 - 1.5 * iqr) | (df[\"latency_ms\"] &gt; q3 + 1.5 * iqr)\n\nprint(\"timeouts:\", is_timeout.sum())\nfor name, flag in [(\"|z| &gt; 3\", flag_z), (\"box plot\", flag_box)]:\n    print(f\"{name:9s} caught {(flag & is_timeout).sum():3d} timeouts, \"\n          f\"flagged {(flag & ~is_timeout).sum():3d} normal requests\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nis_timeout = df[\"status\"] == 504\nflag_z = df[\"z\"].abs() &gt; 3\n\nq1, q3 = g.transform(lambda s: s.quantile(0.25)), g.transform(lambda s: s.quantile(0.75))\niqr = q3 - q1\nflag_box = (df[\"latency_ms\"] &lt; q1 - 1.5 * iqr) | (df[\"latency_ms\"] &gt; q3 + 1.5 * iqr)\n\nprint(\"timeouts:\", is_timeout.sum())\nfor name, flag in [(\"|z| &gt; 3\", flag_z), (\"box plot\", flag_box)]:\n    print(f\"{name:9s} caught {(flag & is_timeout).sum():3d} timeouts, \"\n          f\"flagged {(flag & ~is_timeout).sum():3d} normal requests\")\n\n\n\ntimeouts: 108\n|z| &gt; 3   caught 108 timeouts, flagged   4 normal requests\nbox plot  caught 108 timeouts, flagged 295 normal requests",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#summary",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#summary",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "Summary",
+    "text": "Summary\n\nz-scores always have mean 0 and std 1 · groupby(...).transform(...) standardizes per group\nan outlier inflates the std and can hide behind it when there is little data (950 ms → z ≈ 2.83)\non this log: |z| &gt; 3 catches every timeout with few mistakes · the box plot rule catches them all but flags many normal requests in long-tailed data\n\nExercise: lower the z rule’s threshold from 3 to 2 and count again. How many more normal requests get flagged?",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "",
+    "text": "Setup\nEP01 · Describing Data · Previous video: Lab 3, Standard Scores and Outliers\nRedo what we wrote by hand in Labs 1–3 with ready-made pandas and scipy.stats functions, then check the geometric, harmonic and trimmed means against the theory video’s examples.\nThe package versions and why they are pinned are in Lab 1 · runs on Colab as is.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#setup",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#setup",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\nfrom scipy import stats\ndef make_log(n=10_000, seed=42):\n    \"\"\"A simulated API log: one row per request.\"\"\"\n    rng = np.random.default_rng(seed)\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.55, 0.15])\n    typical = pd.Series({\"/login\": 50, \"/search\": 300, \"/checkout\": 150})[endpoint].to_numpy()\n    spread = pd.Series({\"/login\": 0.3, \"/search\": 0.5, \"/checkout\": 0.4})[endpoint].to_numpy()\n    latency = typical * np.exp(rng.normal(0, spread))\n    timeout = rng.random(n) &lt; 0.01                 # about 1% of requests time out near 3 s\n    latency[timeout] = 3000 + rng.normal(0, 20, timeout.sum())\n    status = rng.choice([200, 404, 500], size=n, p=[0.97, 0.02, 0.01])\n    status[timeout] = 504\n    retries = rng.poisson(0.2, size=n) + timeout\n    return pd.DataFrame({\"endpoint\": endpoint, \"status\": status,\n                         \"retries\": retries, \"latency_ms\": latency.round(1)})\n\ndf = make_log()\nlat = df[\"latency_ms\"]",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#describe-a-whole-column-in-one-call",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#describe-a-whole-column-in-one-call",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "describe(): a whole column in one call",
+    "text": "describe(): a whole column in one call\n\n\n\n\n\n\n\nIn describe()\nWhat we wrote\n\n\n\n\nmean, 50%\nlat.mean(), lat.median() (Lab 1)\n\n\nstd\nlat.std(ddof=0) (Lab 2) — but describe() divides by N − 1\n\n\n25%, 75%\nlat.quantile([0.25, 0.75]) (Lab 2)\n\n\n\nlat.describe().round(1)\n[3]:\ncount    10000.0\nmean       257.2\nstd        341.8\nmin         15.6\n25%         66.2\n50%        188.6\n75%        328.5\nmax       3045.1\nName: latency_ms, dtype: float64",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#groupby.agg-many-statistics-many-groups-one-table",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#groupby.agg-many-statistics-many-groups-one-table",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "groupby().agg(): many statistics, many groups, one table",
+    "text": "groupby().agg(): many statistics, many groups, one table\n# ✏️ TODO 1 (▶ video 1:26): Summarise the mean, median and p99 of latency per endpoint\nsummary = df.groupby(\"endpoint\")[\"latency_ms\"].___(\n    mean=\"mean\", median=\"median\", p99=lambda s: s.quantile(0.99))\nsummary.round(1)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nsummary = df.groupby(\"endpoint\")[\"latency_ms\"].agg(\n    mean=\"mean\", median=\"median\", p99=lambda s: s.quantile(0.99))\nsummary.round(1)\n\n\n\n[4]:\n    mean    median  p99\nendpoint            \n/checkout   200.7   150.8   2983.6\n/login  84.5    50.2    2957.1\n/search 368.2   303.0   2944.1",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#scipy.stats",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#scipy.stats",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "scipy.stats",
+    "text": "scipy.stats\n\n\n\nIn SciPy\nWhat we wrote\n\n\n\n\nstats.zscore(x)\n(x - x.mean()) / x.std() (Lab 3)\n\n\nstats.iqr(x)\nq3 - q1 (Lab 2)\n\n\nstats.describe(x)\nmean, variance (N − 1), and skewness\n\n\n\n# ✏️ TODO 2 (▶ video 1:58): The z-scores of x with SciPy\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nprint(\"zscore:\", ___)\nprint(\"IQR of latency:\", stats.iqr(lat))\nd = stats.describe(lat)\nprint(f\"skewness = {d.skewness:.2f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nprint(\"zscore:\", stats.zscore(x))\nprint(\"IQR of latency:\", stats.iqr(lat))\nd = stats.describe(lat)\nprint(f\"skewness = {d.skewness:.2f}\")\n\n\n\nzscore: [-1.5 -0.5 -0.5 -0.5  0.   0.   1.   2. ]\nIQR of latency: 262.325\nskewness = 5.73",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#other-means-geometric-harmonic-and-trimmed",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#other-means-geometric-harmonic-and-trimmed",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "Other means: geometric, harmonic and trimmed",
+    "text": "Other means: geometric, harmonic and trimmed\nCheck the theory video’s examples: speedups of 2× and 0.5× · downloading 100 MB at 50 and at 10 MB/s.\nspeedups = [2, 0.5]\nprint(\"arithmetic:\", np.mean(speedups), \" geometric:\", stats.gmean(speedups))\n# ✏️ TODO 3 (▶ video 2:48): The harmonic mean of the download speeds\nspeeds = [50, 10]\nprint(\"arithmetic:\", np.mean(speeds), \" harmonic:\", ___)\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nprint(\"mean:\", small.mean(), \" median:\", np.median(small),\n      \" trimmed 20%:\", round(stats.trim_mean(small, 0.2), 2))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nspeedups = [2, 0.5]\nprint(\"arithmetic:\", np.mean(speedups), \" geometric:\", stats.gmean(speedups))\nspeeds = [50, 10]\nprint(\"arithmetic:\", np.mean(speeds), \" harmonic:\", stats.hmean(speeds))\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nprint(\"mean:\", small.mean(), \" median:\", np.median(small),\n      \" trimmed 20%:\", round(stats.trim_mean(small, 0.2), 2))\n\n\n\narithmetic: 1.25  geometric: 1.0\narithmetic: 30.0  harmonic: 16.666666666666664\nmean: 118.0  median: 14.0  trimmed 20%: 14.29",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#summary",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#summary",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "Summary",
+    "text": "Summary\n\ndescribe() and groupby().agg() summarise data in one call, but pandas’ std divides by N − 1\nstats.zscore and stats.iqr give the same results as our own code · stats.describe adds the skewness\nstats.gmean for ratios · stats.hmean for rates · stats.trim_mean, a middle way between the mean and the median\n\nExercise: run stats.describe on each endpoint’s latency (drop the timeouts first). Which endpoint is the most skewed?",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  }
+]

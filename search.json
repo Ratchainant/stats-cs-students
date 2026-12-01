@@ -1,0 +1,568 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "สถิติสำหรับวิทยาการคอมพิวเตอร์",
+    "section": "",
+    "text": "หน้าแรก",
+    "crumbs": [
+      "หน้าแรก"
+    ]
+  },
+  {
+    "objectID": "index.html#แตละตอนเรยนอยางไร",
+    "href": "index.html#แตละตอนเรยนอยางไร",
+    "title": "สถิติสำหรับวิทยาการคอมพิวเตอร์",
+    "section": "แต่ละตอนเรียนอย่างไร",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยปัญหาจากงาน CS แล้วค่อยๆ สร้างแนวคิดก่อนถึงสูตร\n\n\n💻\nLab — เขียน Python ทีละบรรทัดใน Jupyter ตรวจทุกสูตรด้วย simulation พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีสูตร ตัวอย่าง ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "crumbs": [
+      "หน้าแรก"
+    ]
+  },
+  {
+    "objectID": "index.html#เสนทางการเรยน",
+    "href": "index.html#เสนทางการเรยน",
+    "title": "สถิติสำหรับวิทยาการคอมพิวเตอร์",
+    "section": "เส้นทางการเรียน",
+    "text": "เส้นทางการเรียน\nหนึ่งตอนคือหนึ่งหัวข้อ ผู้สอนแต่ละท่านเลือกเองว่าคาบไหนเรียนตอนไหน ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\n1 สถิติเชิงพรรณนา ข้อมูลกองนี้บอกอะไรเรา\n\n\nEP01\nข้อมูลและการบรรยายข้อมูล พร้อมเรียน ▶ ประเภทตัวแปร · mean/median · std · p99 · box plot · z-score\n\n\nEP02\nความสัมพันธ์ระหว่างตัวแปร เร็วๆ นี้ scatter plot · correlation · correlation ≠ causation\n\n\n\n\n2 ความน่าจะเป็น จะพูดถึงความไม่แน่นอนให้แม่นยำได้อย่างไร\n\n\nEP03\nพื้นฐานความน่าจะเป็นและการนับ เร็วๆ นี้ sample space · event · axiom · การนับ\n\n\nEP04\nความน่าจะเป็นแบบมีเงื่อนไขและ Bayes เร็วๆ นี้ independence · Bayes’ rule · spam filter\n\n\nEP05\nตัวแปรสุ่มและค่าคาดหมาย เร็วๆ นี้ PMF · CDF · expectation · variance\n\n\n\n\n3 การแจกแจงความน่าจะเป็น จากปัญหารอบตัว สู่ distribution ทีละตัว\n\n\nEP06\nBernoulli เร็วๆ นี้ ผลแบบสองทางหนึ่งครั้ง · packet ถึงหรือไม่ถึง\n\n\nEP07\nBinomial เร็วๆ นี้ นับความสำเร็จใน n ครั้ง · bit error\n\n\nEP08\nCategorical และ Multinomial เร็วๆ นี้ มากกว่าสองหมวด · HTTP status\n\n\nEP09\nGeometric เร็วๆ นี้ retry จนสำเร็จครั้งแรก\n\n\nEP10\nNegative Binomial เร็วๆ นี้ รอจนสำเร็จครบ r ครั้ง · replica\n\n\nEP11\nHypergeometric เร็วๆ นี้ สุ่มแบบไม่ใส่คืน · QA\n\n\nEP12\nPoisson เร็วๆ นี้ นับเหตุการณ์ในช่วงเวลา · request ต่อวินาที\n\n\nEP13\nUniform (ต่อเนื่อง) เร็วๆ นี้ ตัวแปรสุ่มต่อเนื่อง · random number\n\n\nEP14\nExponential เร็วๆ นี้ เวลารอเหตุการณ์ถัดไป\n\n\nEP15\nGamma เร็วๆ นี้ เวลารอจนครบ k เหตุการณ์\n\n\nEP16\nNormal เร็วๆ นี้ ผลรวมของสิ่งเล็กๆ · กล่องเสริม Pareto\n\n\nEP17\nChi-square เร็วๆ นี้ ผลรวมของ Normal ยกกำลังสอง · hash\n\n\nEP18\nBeta เร็วๆ นี้ distribution ของความน่าจะเป็น\n\n\nEP19\nการแจกแจงร่วมและ covariance เร็วๆ นี้ joint · marginal · conditional · covariance\n\n\nEP20\nอสมการและทฤษฎีบทลิมิต เร็วๆ นี้ Markov · Chebyshev · LLN · CLT\n\n\nEP21\nMarkov chains เร็วๆ นี้ สถานะ · transition · stationary distribution\n\n\n\n\n4 สถิติเชิงอนุมาน จากตัวอย่าง จะสรุปถึงประชากรได้อย่างไร\n\n\nEP22\nตัวอย่างและประชากร เร็วๆ นี้ standard error · confidence interval · Student’s t\n\n\nEP23\nการทดสอบสมมติฐาน เร็วๆ นี้ p-value · t-test · chi-square test\n\n\nEP24\nการออกแบบการทดลอง เร็วๆ นี้ A/B testing · randomization · ANOVA · F\n\n\nEP25\nการประมาณโมเดลจากข้อมูล เร็วๆ นี้ MLE · Bayesian inference · bootstrap",
+    "crumbs": [
+      "หน้าแรก"
+    ]
+  },
+  {
+    "objectID": "index.html#สงทตองม",
+    "href": "index.html#สงทตองม",
+    "title": "สถิติสำหรับวิทยาการคอมพิวเตอร์",
+    "section": "สิ่งที่ต้องมี",
+    "text": "สิ่งที่ต้องมี\n\n\n🐍\nPython พื้นฐาน — เขียน variable, function และ loop ได้ ไม่ต้องมีพื้นฐานสถิติมาก่อน\n\n\n🌐\nBrowser — เปิด notebook ใน Google Colab ได้เลย ไม่ต้องติดตั้งอะไรบนเครื่อง\n\n\n🧮\nคณิตศาสตร์ ม.ปลาย — ผลรวม, ยกกำลัง และราก ส่วนที่เหลือสอนในวิชานี้",
+    "crumbs": [
+      "หน้าแรก"
+    ]
+  },
+  {
+    "objectID": "index.html#ตำรา",
+    "href": "index.html#ตำรา",
+    "title": "สถิติสำหรับวิทยาการคอมพิวเตอร์",
+    "section": "ตำรา",
+    "text": "ตำรา\nเนื้อหาอิงตำรา Probability and Statistics for Computer Science (Forsyth 2018) เป็นหลัก ร่วมกับ Introduction to Probability (Blitzstein และ Hwang 2019), All of Statistics (Wasserman 2004) และ Think Stats (Downey 2014)\n\n\n\n\n\n\nหมายเหตุเกี่ยวกับ license\n\n\n\nเนื้อหาบนเว็บนี้ วิดีโอ และข้อความใน notebook เผยแพร่ภายใต้ CC BY-NC-SA 4.0 ส่วน code ใน notebook ใช้ MIT\nThink Stats เผยแพร่ภายใต้ CC BY-NC-SA 4.0 ส่วนที่ดัดแปลงจากเล่มนี้จึงใช้ license เดียวกัน ตำราอีกสามเล่มสงวนลิขสิทธิ์ เว็บนี้อธิบายแนวคิดด้วยคำของเราเองและอ้างอิงหัวข้อ โดยไม่แปล ไม่คัดลอกข้อความ และไม่วาดภาพของตำราซ้ำ ข้อมูลใน lab ทั้งหมดจำลองขึ้นใหม่",
+    "crumbs": [
+      "หน้าแรก"
+    ]
+  },
+  {
+    "objectID": "index.html#เอกสารอางอง",
+    "href": "index.html#เอกสารอางอง",
+    "title": "สถิติสำหรับวิทยาการคอมพิวเตอร์",
+    "section": "เอกสารอ้างอิง",
+    "text": "เอกสารอ้างอิง\n\n\nBlitzstein, Joseph K., and Jessica Hwang. 2019. Introduction to\nProbability. 2nd ed. CRC Press. https://projects.iq.harvard.edu/stat110.\n\n\nDowney, Allen B. 2014. Think Stats: Exploratory Data Analysis.\n2nd ed. O’Reilly Media. https://greenteapress.com/thinkstats2/.\n\n\nForsyth, David. 2018. Probability and Statistics for Computer\nScience. Springer. https://doi.org/10.1007/978-3-319-64410-3.\n\n\nWasserman, Larry. 2004. All of Statistics: A Concise Course in\nStatistical Inference. Springer. https://doi.org/10.1007/978-0-387-21736-9.",
+    "crumbs": [
+      "หน้าแรก"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html",
+    "href": "ep01-describing-data/index.html",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้วผู้เรียนจะ",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#จดประสงคการเรยนร",
+    "href": "ep01-describing-data/index.html#จดประสงคการเรยนร",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "",
+    "text": "แยกประเภทตัวแปรได้ (nominal, ordinal, discrete, continuous) และเลือกวิธีสรุปที่เหมาะกับแต่ละประเภท\nคำนวณและตีความ mean กับ median และบอกได้ว่าเมื่อไรสองค่านี้ต่างกันมาก\nเลือก mean ให้ถูกกับข้อมูลที่เป็นอัตราส่วนหรืออัตราเร็ว (geometric, harmonic)\nคำนวณ variance และ standard deviation และอธิบายว่า std รับประกันอะไร (ขอบเขต 1/k^2)\nใช้ percentile, IQR และ p99 อธิบายหางของข้อมูล และอ่าน histogram กับ box plot\nใช้ z-score เทียบค่าข้ามกลุ่ม และเปรียบเทียบกฎหา outlier สองแบบ\nทำทั้งหมดนี้ด้วย pandas และ scipy.stats",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#ชวงน-api-ชาจง",
+    "href": "ep01-describing-data/index.html#ชวงน-api-ชาจง",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "“ช่วงนี้ API ช้าจัง”",
+    "text": "“ช่วงนี้ API ช้าจัง”\nเช้าวันหนึ่งเพื่อนในทีมทักมาว่า API ช้าลง เราเปิด log ดูแล้วพบว่าเมื่อวานมี request หนึ่งหมื่นครั้ง แต่ละบรรทัดบอก endpoint, status และเวลาตอบเป็นมิลลิวินาที อ่านทีละบรรทัดไม่มีใครทำไหว และต่อให้อ่านจบก็ยังตอบไม่ได้ว่าช้าจริงไหม สิ่งที่ต้องการคือตัวเลขไม่กี่ตัวกับภาพไม่กี่ภาพที่ตอบสามคำถาม: โดยทั่วไปเร็วแค่ไหน (ค่ากลาง), ต่างกันมากไหม (การกระจาย) และ ข้อมูลทั้งกองหน้าตาเป็นอย่างไร (รูปร่าง) การสรุปแบบนี้เรียกว่า สถิติเชิงพรรณนา (descriptive statistics)\n\n\n\n\n\n\nflowchart TB\n  L[\"log 10,000 บรรทัด\"] --&gt; C[\"โดยทั่วไปเร็วแค่ไหน?&lt;br/&gt;mean · median\"]\n  L --&gt; S[\"ต่างกันมากไหม?&lt;br/&gt;std · IQR · p99\"]\n  L --&gt; P[\"หน้าตาเป็นอย่างไร?&lt;br/&gt;histogram · box plot\"]\n\n\n คำถามสามข้อของตอนนี้ และเครื่องมือที่ตอบแต่ละข้อ",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#ขอมลและประเภทของตวแปร",
+    "href": "ep01-describing-data/index.html#ขอมลและประเภทของตวแปร",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "ข้อมูลและประเภทของตัวแปร",
+    "text": "ข้อมูลและประเภทของตัวแปร\nlog หนึ่งบรรทัดคือข้อมูลหนึ่งชิ้น (item) สิ่งที่บันทึกไว้ในบรรทัดนั้นแต่ละอย่างคือ ตัวแปร (variable) และประเภทของตัวแปรบอกว่าเราสรุปมันด้วยวิธีไหนได้ (Forsyth 2018, บทที่ 1)\n\n\n\nตารางที่ 1.1: ประเภทของตัวแปร\n\n\n\n\n\n\n\n\n\n\n\nประเภท\nความหมาย\nตัวอย่างใน log\nสรุปด้วย\n\n\n\n\nNominal\nกลุ่มที่ไม่มีลำดับ\nendpoint (/login, /search), HTTP status\nนับแต่ละกลุ่ม, bar chart\n\n\nOrdinal\nกลุ่มที่มีลำดับ แต่ระยะห่างไม่มีความหมาย\nความรุนแรงของ bug: low &lt; medium &lt; high\nนับ, median\n\n\nDiscrete\nตัวเลขที่ได้จากการนับ\nจำนวนครั้งที่ retry: 0, 1, 2\nmean, median, std\n\n\nContinuous\nตัวเลขที่ได้จากการวัด\nlatency 48.3 ms\nmean, median, std, histogram\n\n\n\n\n\n\nกับดัก: HTTP status เขียนเป็นตัวเลข แต่เป็นชื่อกลุ่ม ใน Lab 1 pandas เดาว่ามันเป็นตัวเลข และค่าเฉลี่ยของ status ออกมา 209.9 ซึ่งไม่มีความหมายอะไรเลย พอนับเป็นกลุ่มจึงเห็นว่ามี timeout 108 ครั้ง",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#คากลาง-mean-และ-median",
+    "href": "ep01-describing-data/index.html#คากลาง-mean-และ-median",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "ค่ากลาง: mean และ median",
+    "text": "ค่ากลาง: mean และ median\nMean คือผลรวมหารด้วยจำนวน และเป็น จุดสมดุล ของข้อมูล: ผลรวมของระยะห่างจาก mean ฝั่งซ้ายเท่ากับฝั่งขวาพอดี\n\\bar{x} = \\frac{1}{N}\\sum_{i=1}^{N} x_i\n\\sum_{i=1}^{N}(x_i - \\bar{x}) = 0\nMedian คือค่าตรงกลางเมื่อเรียงข้อมูล ครึ่งหนึ่งน้อยกว่า อีกครึ่งมากกว่า\nตัวอย่าง: response time เก้าครั้ง 12, 15, 14, 13, 16, 15, 14, 13, 950 ms ซึ่งครั้งสุดท้าย timeout ได้ mean 118 ms แต่ median 14 ms ค่าเดียวที่สุดโต่งดึง mean ไปไกลจนไม่ตรงกับ request ไหนเลย ขณะที่ median ยังอยู่กับกลุ่มใหญ่ median จึง ทนต่อ outlier (robust)\nmean กับ median ยังเป็นคำตอบของคำถามสองข้อที่ต่างกัน: ถ้าต้องเลือกตัวเลขตัวเดียว c แทนข้อมูลทั้งหมด mean ทำให้ squared error \\sum (x_i - c)^2 ต่ำสุด ส่วน median ทำให้ absolute error \\sum |x_i - c| ต่ำสุด (Lab 1 ตรวจทั้งสองข้อด้วยการลองทุกค่าของ c)",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#mean-แบบไหน-อตราสวนและอตราเรว",
+    "href": "ep01-describing-data/index.html#mean-แบบไหน-อตราสวนและอตราเรว",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "Mean แบบไหน? อัตราส่วนและอัตราเร็ว",
+    "text": "Mean แบบไหน? อัตราส่วนและอัตราเร็ว\nmean ธรรมดา (arithmetic) ไม่เหมาะกับข้อมูลทุกแบบ\n\nGeometric mean สำหรับอัตราส่วนที่คูณต่อกัน: ระบบหนึ่งเร็วขึ้น 2× ในงานหนึ่ง และช้าลงเหลือ 0.5× ในอีกงาน arithmetic mean ได้ 1.25 เหมือนเร็วขึ้น 25% แต่ geometric mean \\sqrt{2 \\times 0.5} = 1 บอกถูกว่าโดยรวมไม่เร็วขึ้นเลย\nHarmonic mean สำหรับอัตราเร็วที่ทำงานปริมาณเท่ากัน: ดาวน์โหลด 100 MB ที่ 50 MB/s แล้วอีก 100 MB ที่ 10 MB/s ใช้เวลา 2 + 10 = 12 วินาทีสำหรับ 200 MB คือ 16.67 MB/s ซึ่งเท่ากับ harmonic mean \\frac{2}{1/50 + 1/10} ไม่ใช่ arithmetic mean 30 MB/s\nTrimmed mean ตัดค่าที่สุดโต่งทั้งสองฝั่งออกก่อนเฉลี่ย ได้ค่าที่อยู่ระหว่าง mean กับ median",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#การกระจาย-variance-และ-standard-deviation",
+    "href": "ep01-describing-data/index.html#การกระจาย-variance-และ-standard-deviation",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "การกระจาย: variance และ standard deviation",
+    "text": "การกระจาย: variance และ standard deviation\nค่ากลางอย่างเดียวไม่พอ ข้อมูลสองชุดที่ mean เท่ากันอาจกระจายต่างกันมาก Variance คือค่าเฉลี่ยของระยะห่างจาก mean ยกกำลังสอง และ standard deviation (std) คือรากที่สองของมัน จึงมีหน่วยเดียวกับข้อมูล (Downey 2014, หมวด 2.7)\n\\sigma^2 = \\frac{1}{N}\\sum_{i=1}^{N}(x_i - \\bar{x})^2\n\\sigma = \\sqrt{\\sigma^2}\nตัวอย่าง: ข้อมูล 2, 4, 4, 4, 5, 5, 7, 9 มี mean 5, variance 4 และ std 2\nกับดัก N กับ N − 1: สูตรข้างบนหารด้วย N แต่เมื่อข้อมูลเป็นตัวอย่างจากประชากรที่ใหญ่กว่า มักหารด้วย N - 1 แทน (เหตุผลอยู่ในหมวด 4) numpy หารด้วย N โดยปริยาย ส่วน pandas หารด้วย N - 1 ข้อมูลชุดเดียวกันจึงได้ std 2 และ 2.14 ตามลำดับ ให้ตั้ง ddof ให้ตรงกับที่ต้องการเสมอ",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#std-รบประกนอะไร",
+    "href": "ep01-describing-data/index.html#std-รบประกนอะไร",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "std รับประกันอะไร",
+    "text": "std รับประกันอะไร\nstd บอกได้มากกว่า “ข้อมูลกระจายแค่ไหน” ไม่ว่าข้อมูลจะมีรูปร่างแบบไหน สัดส่วนของข้อมูลที่อยู่ห่างจาก mean ตั้งแต่ k std ขึ้นไป ไม่เกิน 1/k^2 (Forsyth 2018, บทที่ 1)\n\\frac{\\#\\{\\,i : |x_i - \\bar{x}| \\ge k\\sigma\\,\\}}{N} \\le \\frac{1}{k^2}\nพิสูจน์: ให้ r เป็นสัดส่วนของข้อมูลที่ห่างจาก mean ตั้งแต่ k\\sigma ขึ้นไป แต่ละตัวในกลุ่มนี้มี (x_i - \\bar{x})^2 \\ge k^2\\sigma^2 ส่วนตัวอื่นมีค่านี้ \\ge 0 ดังนั้น\n\\sigma^2 = \\frac{1}{N}\\sum_{i}(x_i - \\bar{x})^2 \\;\\ge\\; r \\cdot k^2\\sigma^2 \\quad\\Rightarrow\\quad r \\le \\frac{1}{k^2}\nเช่น ห่างจาก mean ตั้งแต่ 2 std ขึ้นไปได้ไม่เกิน 25% ของข้อมูล ขอบเขตนี้ใช้ได้กับข้อมูลทุกชุด แต่ก็หลวมมาก: ใน log จริงของ Lab 2 มีข้อมูลห่างขนาดนั้นแค่ 1.6%",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#percentile-iqr-และ-p99",
+    "href": "ep01-describing-data/index.html#percentile-iqr-และ-p99",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "Percentile, IQR และ p99",
+    "text": "Percentile, IQR และ p99\nPercentile ที่ p คือค่าที่ข้อมูล p% น้อยกว่าหรือเท่ากับมัน median คือ p50 ช่วงระหว่าง p25 (Q1) กับ p75 (Q3) เรียกว่า IQR ซึ่งเป็นการกระจายที่ทนต่อ outlier (Downey 2014, หมวด 4.2)\nในงาน web เรามักดู p95 และ p99 เพราะบอกว่าผู้ใช้กลุ่มที่โชคร้ายที่สุดรอนานแค่ไหน ใน Lab 2 latency มี p50 ≈ 189 ms, p95 ≈ 625 ms แต่ p99 กระโดดไปเกือบ 3,000 ms คือผู้ใช้หนึ่งเปอร์เซ็นต์ที่เจอ timeout ซึ่ง mean ไม่มีทางบอกเรื่องนี้ได้\npercentile มีมากกว่าหนึ่งนิยาม (ต่างกันตรงวิธี interpolate ระหว่างสองค่า) กับข้อมูลน้อยๆ แต่ละ library จึงอาจได้ค่าต่างกันเล็กน้อย",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#ดกอนเชอ-histogram-และ-box-plot",
+    "href": "ep01-describing-data/index.html#ดกอนเชอ-histogram-และ-box-plot",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "ดูก่อนเชื่อ: histogram และ box plot",
+    "text": "ดูก่อนเชื่อ: histogram และ box plot\nตัวเลขสรุปทุกตัวซ่อนบางอย่างไว้ ก่อนเชื่อตัวเลขให้วาดภาพก่อน\n\nHistogram นับข้อมูลในช่วงกว้างเท่ากัน (bin) latency ใน log มี หางยาวทางขวา (skewed): ไม่มีทางต่ำกว่า 0 แต่ช้าได้มาก และมีมากกว่าหนึ่งยอดเพราะสาม endpoint ปนกันอยู่ ลองหลายความกว้างของ bin เพราะ bin ที่กว้างเกินจะกลบรายละเอียด แคบเกินจะเห็นแต่ noise (Downey 2014, หมวด 2.1–2.2)\nBox plot วาด Q1, median และ Q3 เป็นกล่อง หนวดยื่นออกไปไม่เกิน 1.5 × IQR และจุดที่เลยออกไปคือ outlier เหมาะกับการเทียบหลายกลุ่ม: box plot แยก endpoint ชี้ไปที่ /search ทันที ว่าทั้งช้ากว่าและกระจายกว่า endpoint อื่น",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#standardization-เทยบขามกลม",
+    "href": "ep01-describing-data/index.html#standardization-เทยบขามกลม",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "Standardization: เทียบข้ามกลุ่ม",
+    "text": "Standardization: เทียบข้ามกลุ่ม\n80 ms ที่ /login กับ 400 ms ที่ /search อันไหนผิดปกติกว่า? เทียบตรงๆ ไม่ได้เพราะสอง endpoint มีค่ากลางและการกระจายต่างกัน z-score วัดว่าค่าหนึ่งห่างจาก mean ของกลุ่มตัวเองกี่ std\nz = \\frac{x - \\bar{x}}{\\sigma}\nถ้า /login มี mean 50 ms std 10 ms และ /search มี mean 300 ms std 100 ms (ตัวเลขสมมติ) 80 ms ที่ /login มี z = 3 แต่ 400 ms ที่ /search มี z = 1 ค่าที่ดูน้อยกว่าจึงผิดปกติกว่ามาก (Downey 2014, หมวด 4.6)\nระวัง: outlier ดัน std ของตัวเองให้สูงขึ้น ในตัวอย่างเก้าค่าข้างบน 950 ms ได้ z แค่ 2.83 เพราะมันทำให้ std กลายเป็นราว 294 ms",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#ผลทเหนใน-lab",
+    "href": "ep01-describing-data/index.html#ผลทเหนใน-lab",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "ผลที่เห็นใน Lab",
+    "text": "ผลที่เห็นใน Lab\n\nLab 1 — ทำความรู้จักข้อมูล: จำลอง log หนึ่งหมื่น request ด้วย seed คงที่ pandas เดาว่า status เป็นตัวเลข และ mean ของมันได้ 209.9 ซึ่งไม่มีความหมาย นับเป็นกลุ่มแล้วเห็น timeout 108 ครั้ง latency มี mean 257 ms แต่ median 189 ms หางทางขวาดึง mean ไปไกล และเมื่อลองทุกค่าของ c squared error ต่ำสุดที่ mean ส่วน absolute error ต่ำสุดที่ median\n\n\nLab 2 — การกระจายและภาพ: np.std ได้ 2 แต่ pd.Series.std ได้ 2.14 จากข้อมูลชุดเดียวกัน (หาร N กับ N - 1) latency มี p50 ≈ 189, p95 ≈ 625 และ p99 เกือบ 3,000 ms ขอบเขต 1/k^2 เป็นจริงทุกครั้งแต่หลวม: ที่ 2 std มีข้อมูลแค่ 1.6% ขณะที่ขอบเขตยอมให้ 25% histogram มีหางยาวและหลายยอด box plot ชี้ไปที่ /search\n\n\nLab 3 — Standard score และ outlier: z ของ timeout 950 ms ได้แค่ 2.83 ใน log หนึ่งหมื่น request ทั้งกฎ |z| &gt; 3 และกฎของ box plot จับ timeout ได้ครบ 108 ครั้ง แต่กฎ z แจ้งผิด (request ปกติที่ถูกจับ) แค่ 4 ครั้ง ส่วนกฎ box plot แจ้งผิด 295 ครั้ง เพราะ latency มีหางยาวโดยธรรมชาติ ไม่มีกฎไหนดีที่สุดเสมอ\n\n\nLab 4 — ทำซ้ำด้วย pandas และ SciPy: describe() ให้ mean 257.2, median 188.6 และ std 341.8 ตรงกับ Lab 1–2 scipy.stats.describe ให้ skewness 5.73 ยืนยันหางยาวทางขวา geometric mean ของ speedup ได้ 1 harmonic mean ของความเร็วได้ 16.67 และ trimmed mean ของเก้าค่าที่มี timeout ได้ 14.29 ใกล้ median",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#lab",
+    "href": "ep01-describing-data/index.html#lab",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 1.2: notebook ของ EP01 (ตรึง numpy 2.5.4, pandas 3.1.1, matplotlib 3.11.2, scipy 1.18.1)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n🇬🇧 English\n\n\n\n\nLab 1 — ทำความรู้จักข้อมูล\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 2 — การกระจายและภาพ\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 3 — Standard score และ outlier\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 4 — ทำซ้ำด้วย pandas และ SciPy\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\n\n\n\n\nข้อมูลทั้งหมดจำลองด้วย seed คงที่ ผลลัพธ์ข้างบนมาจากการรันจริง",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#คำถามทบทวน",
+    "href": "ep01-describing-data/index.html#คำถามทบทวน",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nทำไมค่าเฉลี่ยของ HTTP status code จึงไม่มีความหมาย และควรสรุปข้อมูลแบบนี้อย่างไร?\nใน log ของ Lab 1 mean ของ latency (257 ms) มากกว่า median (189 ms) มาก บอกอะไรเกี่ยวกับรูปร่างของข้อมูล?\nระบบเร็วขึ้น 3× ในงานหนึ่ง และช้าลงเหลือ 1/3× ในอีกงาน ควรสรุปด้วย mean แบบไหน และได้เท่าไร?\nข้อมูลชุดหนึ่งมี mean 100 และ std 10 อย่างมากกี่เปอร์เซ็นต์ที่อยู่นอกช่วง 70–130 ไม่ว่าข้อมูลจะมีรูปร่างแบบไหน?\nทำไมทีม web จึงดู p99 แทน mean ของ latency?\nทำไม z ของ timeout 950 ms ในตัวอย่างเก้าค่าจึงได้แค่ 2.83 ทั้งที่มันห่างจากค่าอื่นมาก?\nใน Lab 3 กฎ box plot แจ้งผิด 295 ครั้ง ส่วนกฎ |z| &gt; 3 แจ้งผิด 4 ครั้ง ทำไมกฎ box plot จึงแจ้งผิดมากกว่ากับ latency?",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#อานเพม",
+    "href": "ep01-describing-data/index.html#อานเพม",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "อ่านเพิ่ม",
+    "text": "อ่านเพิ่ม\n\nThink Stats บทที่ 2 (distributions, histogram, mean, variance) และ §4.2, §4.6 (percentile) — อ่านฟรี CC BY-NC-SA 4.0 (Downey 2014)\nProbability and Statistics for Computer Science บทที่ 1 (first tools for looking at data) (Forsyth 2018)",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/index.html#อางอง",
+    "href": "ep01-describing-data/index.html#อางอง",
+    "title": "EP01 ข้อมูลและการบรรยายข้อมูล",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nDowney, Allen B. 2014. Think Stats: Exploratory Data Analysis. 2nd พิมพ์ครั้งที่. O’Reilly Media. https://greenteapress.com/thinkstats2/.\n\n\nForsyth, David. 2018. Probability and Statistics for Computer Science. Springer. https://doi.org/10.1007/978-3-319-64410-3.",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 ข้อมูลและการบรรยายข้อมูล</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html",
+    "title": "Lab 1 — Meet the Data",
+    "section": "",
+    "text": "เตรียมตัว\nEP01 · Describing Data · คลิปก่อนหน้า: EP01 ทฤษฎี\nเปิด log ของ API จำลอง 10,000 request ดูว่าตัวแปรแต่ละตัวเป็นประเภทอะไร แล้วคำนวณค่ากลาง (mean, median, mode) ด้วยตัวเอง",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#เตรยมตว",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#เตรยมตว",
+    "title": "Lab 1 — Meet the Data",
+    "section": "",
+    "text": "ใช้ 4 package: NumPy (ตัวเลขและการสุ่ม), pandas (ตาราง), matplotlib (กราฟ), SciPy (สถิติ ใช้ใน Lab 4)\nตรึงเวอร์ชันไว้ให้ตรงกับวิดีโอ: numpy==2.5.4, pandas==3.1.1, matplotlib==3.11.2, scipy==1.18.1\nรันบน Colab ได้ทันที ไม่ต้องติดตั้งอะไรบนเครื่อง (ถ้า Colab ขอให้ restart runtime หลังติดตั้ง ให้กด restart แล้วรันต่อจาก cell ถัดไป)\n\n%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nprint(np.__version__, pd.__version__)",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#ขอมลจำลอง-log-ของ-api",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#ขอมลจำลอง-log-ของ-api",
+    "title": "Lab 1 — Meet the Data",
+    "section": "ข้อมูลจำลอง: log ของ API",
+    "text": "ข้อมูลจำลอง: log ของ API\nฟังก์ชัน make_log สร้าง log 10,000 request แบบสุ่ม โดยตรึง seed ไว้ ทุกคนจึงได้ข้อมูลชุดเดียวกัน วิธีสุ่มข้างในคือสิ่งที่เราจะเรียนในหมวดที่ 3 ตอนนี้ให้มองว่าเป็น log ที่ได้มาจากระบบจริง\ndef make_log(n=10_000, seed=42):\n    \"\"\"A simulated API log: one row per request.\"\"\"\n    rng = np.random.default_rng(seed)\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.55, 0.15])\n    typical = pd.Series({\"/login\": 50, \"/search\": 300, \"/checkout\": 150})[endpoint].to_numpy()\n    spread = pd.Series({\"/login\": 0.3, \"/search\": 0.5, \"/checkout\": 0.4})[endpoint].to_numpy()\n    latency = typical * np.exp(rng.normal(0, spread))\n    timeout = rng.random(n) &lt; 0.01                 # about 1% of requests time out near 3 s\n    latency[timeout] = 3000 + rng.normal(0, 20, timeout.sum())\n    status = rng.choice([200, 404, 500], size=n, p=[0.97, 0.02, 0.01])\n    status[timeout] = 504\n    retries = rng.poisson(0.2, size=n) + timeout\n    return pd.DataFrame({\"endpoint\": endpoint, \"status\": status,\n                         \"retries\": retries, \"latency_ms\": latency.round(1)})\ndf = make_log()\ndf.head()\n[3]:\n    endpoint    status  retries latency_ms\n0   /search 200 0   117.0\n1   /search 200 0   528.0\n2   /checkout   504 2   2998.2\n3   /search 200 0   236.7\n4   /login  200 0   58.5",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#ตวแปรแตละตวเปนประเภทอะไร",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#ตวแปรแตละตวเปนประเภทอะไร",
+    "title": "Lab 1 — Meet the Data",
+    "section": "ตัวแปรแต่ละตัวเป็นประเภทอะไร",
+    "text": "ตัวแปรแต่ละตัวเป็นประเภทอะไร\npandas เดาชนิดของแต่ละคอลัมน์ให้ แต่มันดูแค่ว่าค่าเป็นตัวเลขหรือข้อความ ไม่รู้ว่าตัวเลขนั้นหมายถึงอะไร\ndf.dtypes\n[4]:\nendpoint          str\nstatus          int64\nretries         int64\nlatency_ms    float64\ndtype: object\ndf[\"status\"].mean()\n[5]:\nnp.float64(209.9168)\ndf[\"status\"] = df[\"status\"].astype(\"category\")\ndf[\"endpoint\"] = df[\"endpoint\"].astype(\"category\")\n\n# ✏️ TODO 1 (▶ วิดีโอ 2:37): นับจำนวน request ของแต่ละ status แล้วเรียงตามชื่อกลุ่ม\n\ncounts = df[\"status\"].___().sort_index()\nprint(counts)\ncounts.plot.bar(title=\"HTTP status\")\nplt.ylabel(\"requests\");\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndf[\"status\"] = df[\"status\"].astype(\"category\")\ndf[\"endpoint\"] = df[\"endpoint\"].astype(\"category\")\n\ncounts = df[\"status\"].value_counts().sort_index()\nprint(counts)\ncounts.plot.bar(title=\"HTTP status\")\nplt.ylabel(\"requests\");\n\n\n\nstatus\n200    9612\n404     184\n500      96\n504     108\nName: count, dtype: int64",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#คากลาง-ตรวจตวอยางในคลปทฤษฎกอน",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#คากลาง-ตรวจตวอยางในคลปทฤษฎกอน",
+    "title": "Lab 1 — Meet the Data",
+    "section": "ค่ากลาง: ตรวจตัวอย่างในคลิปทฤษฎีก่อน",
+    "text": "ค่ากลาง: ตรวจตัวอย่างในคลิปทฤษฎีก่อน\nresponse time 9 ครั้งที่มี timeout หนึ่งครั้ง: 12, 15, 14, 13, 16, 15, 14, 13, 950\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nprint(\"mean   =\", small.mean())\n# ✏️ TODO 2 (▶ วิดีโอ 3:08): หา median ของ small\nprint(\"median =\", ___)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nprint(\"mean   =\", small.mean())\nprint(\"median =\", np.median(small))\n\n\n\nmean   = 118.0\nmedian = 14.0\n# ✏️ TODO 3 (▶ วิดีโอ 3:19): หา mean และ median ของ latency\nlat = df[\"latency_ms\"]\nprint(f\"mean   = {lat.___():.1f} ms\")\nprint(f\"median = {lat.___():.1f} ms\")\nprint(\"mode of endpoint:\", df[\"endpoint\"].mode()[0])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nlat = df[\"latency_ms\"]\nprint(f\"mean   = {lat.mean():.1f} ms\")\nprint(f\"median = {lat.median():.1f} ms\")\nprint(\"mode of endpoint:\", df[\"endpoint\"].mode()[0])\n\n\n\nmean   = 257.2 ms\nmedian = 188.6 ms\nmode of endpoint: /search",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#mean-คอตวแทนททำให-squared-error-ตำทสด",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#mean-คอตวแทนททำให-squared-error-ตำทสด",
+    "title": "Lab 1 — Meet the Data",
+    "section": "mean คือตัวแทนที่ทำให้ squared error ต่ำที่สุด",
+    "text": "mean คือตัวแทนที่ทำให้ squared error ต่ำที่สุด\nไล่ค่า c ไปทั่วช่วง แล้ววัด \\sum_i (x_i - c)^2 ดูว่าต่ำสุดที่ไหน (และเทียบกับ \\sum_i |x_i - c|)\ncs = np.linspace(0, 200, 2001)\n# ✏️ TODO 4 (▶ วิดีโอ 3:59): ผลรวมของระยะห่างยกกำลังสองจาก c\nsq_err = [___ for c in cs]\nabs_err = [np.abs(small - c).sum() for c in cs]\n# ✏️ TODO 5 (▶ วิดีโอ 4:06): หาตำแหน่งที่ squared error ต่ำสุด\nprint(\"lowest squared error at c =\", cs[___])\nprint(\"lowest absolute error at c =\", cs[np.argmin(abs_err)])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ncs = np.linspace(0, 200, 2001)\nsq_err = [((small - c) ** 2).sum() for c in cs]\nabs_err = [np.abs(small - c).sum() for c in cs]\nprint(\"lowest squared error at c =\", cs[np.argmin(sq_err)])\nprint(\"lowest absolute error at c =\", cs[np.argmin(abs_err)])\n\n\n\nlowest squared error at c = 118.0\nlowest absolute error at c = 14.0",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab1-meet-the-data.html#สรป",
+    "href": "ep01-describing-data/ep01-lab1-meet-the-data.html#สรป",
+    "title": "Lab 1 — Meet the Data",
+    "section": "สรุป",
+    "text": "สรุป\n\npandas เดาว่า status เป็นตัวเลข แต่มันคือ nominal: ใช้ astype(\"category\"), value_counts() และ bar chart\nmean(), median() ของ pandas และ np.median() · mode() ใช้ได้กับข้อมูลเชิงกลุ่ม\nmean ทำให้ squared error ต่ำสุด, median ทำให้ absolute error ต่ำสุด\n\nแบบฝึกหัด: หา mean และ median ของ latency_ms แยกตาม endpoint ด้วย df.groupby(\"endpoint\")[\"latency_ms\"].agg([\"mean\", \"median\"]) endpoint ไหนที่ mean กับ median ต่างกันมากที่สุด เพราะอะไร",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab 1 — Meet the Data</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "",
+    "text": "เตรียมตัว\nEP01 · Describing Data · คลิปก่อนหน้า: Lab 1 Meet the Data\nวัดการกระจายของ latency ด้วย variance, std, percentile และ IQR ตรวจขอบเขต 1/k^2 กับข้อมูลจริง แล้วดูข้อมูลด้วย histogram และ box plot\nเวอร์ชันของ package และเหตุผลที่ตรึงไว้ อยู่ใน Lab 1 · รันบน Colab ได้ทันที",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#เตรยมตว",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#เตรยมตว",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\ndef make_log(n=10_000, seed=42):\n    \"\"\"A simulated API log: one row per request.\"\"\"\n    rng = np.random.default_rng(seed)\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.55, 0.15])\n    typical = pd.Series({\"/login\": 50, \"/search\": 300, \"/checkout\": 150})[endpoint].to_numpy()\n    spread = pd.Series({\"/login\": 0.3, \"/search\": 0.5, \"/checkout\": 0.4})[endpoint].to_numpy()\n    latency = typical * np.exp(rng.normal(0, spread))\n    timeout = rng.random(n) &lt; 0.01                 # about 1% of requests time out near 3 s\n    latency[timeout] = 3000 + rng.normal(0, 20, timeout.sum())\n    status = rng.choice([200, 404, 500], size=n, p=[0.97, 0.02, 0.01])\n    status[timeout] = 504\n    retries = rng.poisson(0.2, size=n) + timeout\n    return pd.DataFrame({\"endpoint\": endpoint, \"status\": status,\n                         \"retries\": retries, \"latency_ms\": latency.round(1)})\n\ndf = make_log()\nlat = df[\"latency_ms\"]",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#variance-และ-std-กบดก-n-กบ-n-1",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#variance-และ-std-กบดก-n-กบ-n-1",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Variance และ std: กับดัก N กับ N − 1",
+    "text": "Variance และ std: กับดัก N กับ N − 1\nข้อมูลจากคลิปทฤษฎี 2, 4, 4, 4, 5, 5, 7, 9 มี variance 4 และ std 2 (หารด้วย N)\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nprint(\"numpy  var, std:\", x.var(), x.std())\nprint(\"pandas std:\", pd.Series(x).std())\nnumpy  var, std: 4.0 2.0\npandas std: 2.138089935299395\n# ✏️ TODO 1 (▶ วิดีโอ 1:22): ให้ pandas หารด้วย N (ไม่ใช่ N − 1)\nprint(\"pandas std, ddof=0:\", pd.Series(x).std(___))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nprint(\"pandas std, ddof=0:\", pd.Series(x).std(ddof=0))\n\n\n\npandas std, ddof=0: 2.0",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#percentile-นยามมหลายแบบ",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#percentile-นยามมหลายแบบ",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Percentile: นิยามมีหลายแบบ",
+    "text": "Percentile: นิยามมีหลายแบบ\nคลิปทฤษฎีแบ่งครึ่งข้อมูลได้ Q_1 = 4, Q_3 = 6 · np.percentile ใช้การประมาณค่าเชิงเส้นเป็นค่าเริ่มต้น\nprint(\"linear  :\", np.percentile(x, [25, 75]))\n# ✏️ TODO 2 (▶ วิดีโอ 1:54): ใช้วิธี midpoint แทนค่าเริ่มต้น\nprint(\"midpoint:\", np.percentile(x, [25, 75], method=___))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nprint(\"linear  :\", np.percentile(x, [25, 75]))\nprint(\"midpoint:\", np.percentile(x, [25, 75], method=\"midpoint\"))\n\n\n\nlinear  : [4.  5.5]\nmidpoint: [4. 6.]\nprint(\"linear  :\", np.percentile(lat, [25, 75]))\nprint(\"midpoint:\", np.percentile(lat, [25, 75], method=\"midpoint\"))\nlinear  : [ 66.2   328.525]\nmidpoint: [ 66.2  328.55]",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#p50-p95-p99-และ-iqr-ของ-latency",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#p50-p95-p99-และ-iqr-ของ-latency",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "p50, p95, p99 และ IQR ของ latency",
+    "text": "p50, p95, p99 และ IQR ของ latency\n# ✏️ TODO 3 (▶ วิดีโอ 2:26): หา p50, p95, p99 ด้วย quantile (สัดส่วน 0–1)\np50, p95, p99 = lat.quantile([___, ___, ___])\nq1, q3 = lat.quantile([0.25, 0.75])\nprint(f\"std = {lat.std(ddof=0):.1f} ms\")\nprint(f\"p50 = {p50:.1f}  p95 = {p95:.1f}  p99 = {p99:.1f} ms\")\nprint(f\"IQR = {q3 - q1:.1f} ms\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\np50, p95, p99 = lat.quantile([0.50, 0.95, 0.99])\nq1, q3 = lat.quantile([0.25, 0.75])\nprint(f\"std = {lat.std(ddof=0):.1f} ms\")\nprint(f\"p50 = {p50:.1f}  p95 = {p95:.1f}  p99 = {p99:.1f} ms\")\nprint(f\"IQR = {q3 - q1:.1f} ms\")\n\n\n\nstd = 341.8 ms\np50 = 188.6  p95 = 625.2  p99 = 2969.9 ms\nIQR = 262.3 ms",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#ตรวจขอบเขต-1k²-กบขอมลจรง",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#ตรวจขอบเขต-1k²-กบขอมลจรง",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "ตรวจขอบเขต 1/k² กับข้อมูลจริง",
+    "text": "ตรวจขอบเขต 1/k² กับข้อมูลจริง\nสัดส่วนของข้อมูลที่ห่างจาก mean ตั้งแต่ k std ต้องไม่เกิน 1/k^2\ndist = (lat - lat.mean()).abs() / lat.std(ddof=0)\n# ✏️ TODO 4 (▶ วิดีโอ 3:15): สัดส่วนของข้อมูลที่ห่างจาก mean ตั้งแต่ k std\nfor k in [1.5, 2, 3, 5]:\n    share = ___\n    print(f\"k = {k}: share = {share:.4f}   bound 1/k² = {1 / k**2:.4f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndist = (lat - lat.mean()).abs() / lat.std(ddof=0)\nfor k in [1.5, 2, 3, 5]:\n    share = (dist &gt;= k).mean()\n    print(f\"k = {k}: share = {share:.4f}   bound 1/k² = {1 / k**2:.4f}\")\n\n\n\nk = 1.5: share = 0.0263   bound 1/k² = 0.4444\nk = 2: share = 0.0159   bound 1/k² = 0.2500\nk = 3: share = 0.0113   bound 1/k² = 0.1111\nk = 5: share = 0.0108   bound 1/k² = 0.0400",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#histogram-ลองหลายความกวางของ-bin",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#histogram-ลองหลายความกวางของ-bin",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Histogram: ลองหลายความกว้างของ bin",
+    "text": "Histogram: ลองหลายความกว้างของ bin\nfig, axes = plt.subplots(1, 3, figsize=(13, 3.5))\nfor ax, bins in zip(axes, [10, 60, 600]):\n    ax.hist(lat, bins=bins)\n    ax.set_title(f\"{bins} bins\")\n    ax.set_xlabel(\"latency (ms)\")\n\nok = df.loc[df[\"status\"] != 504, \"latency_ms\"]\nfig, ax = plt.subplots()\nax.hist(ok, bins=80)\nax.axvline(ok.mean(), color=\"C1\", linestyle=\"--\", label=f\"mean = {ok.mean():.0f}\")\nax.axvline(ok.median(), color=\"C2\", label=f\"median = {ok.median():.0f}\")\nax.set_xlabel(\"latency (ms)\")\nax.legend();",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#box-plot-แยกตาม-endpoint",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#box-plot-แยกตาม-endpoint",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "Box plot แยกตาม endpoint",
+    "text": "Box plot แยกตาม endpoint\n# ✏️ TODO 5 (▶ วิดีโอ 4:33): แยก latency ออกเป็นกลุ่มตาม endpoint\nnames = [\"/login\", \"/checkout\", \"/search\"]\ngroups = [ok[___] for e in names]\nfig, ax = plt.subplots()\nax.boxplot(groups, tick_labels=names)\nax.set_ylabel(\"latency (ms)\");\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nnames = [\"/login\", \"/checkout\", \"/search\"]\ngroups = [ok[df[\"endpoint\"] == e] for e in names]\nfig, ax = plt.subplots()\nax.boxplot(groups, tick_labels=names)\nax.set_ylabel(\"latency (ms)\");",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#สรป",
+    "href": "ep01-describing-data/ep01-lab2-spread-and-pictures.html#สรป",
+    "title": "Lab 2 — Spread and Pictures",
+    "section": "สรุป",
+    "text": "สรุป\n\nnumpy หาร N แต่ pandas หาร N − 1 เป็นค่าเริ่มต้น: ใช้ ddof ให้ตรงกับที่ต้องการ\nนิยามของ percentile ต่างกันได้ตอนข้อมูลน้อย · p99 เห็น timeout ที่ mean และ std บอกไม่ได้\nขอบเขต 1/k^2 เป็นจริงเสมอ แต่หลวมมาก\nhistogram: ลองหลาย bin · box plot: เทียบหลายกลุ่ม\n\nแบบฝึกหัด: วาด histogram ของ ok เฉพาะ endpoint /search แล้วดูว่ายังมีสองยอดอยู่ไหม ถ้าไม่มี แปลว่าอะไร",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 2 — Spread and Pictures</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "",
+    "text": "เตรียมตัว\nEP01 · Describing Data · คลิปก่อนหน้า: Lab 2 Spread and Pictures\nstandardize latency แยกตาม endpoint ดูว่า outlier บัง std ของตัวเองได้อย่างไร แล้วเทียบกฎ |z| &gt; 3 กับกฎของ box plot บน log จริง\nเวอร์ชันของ package และเหตุผลที่ตรึงไว้ อยู่ใน Lab 1 · รันบน Colab ได้ทันที",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#เตรยมตว",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#เตรยมตว",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\ndef make_log(n=10_000, seed=42):\n    \"\"\"A simulated API log: one row per request.\"\"\"\n    rng = np.random.default_rng(seed)\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.55, 0.15])\n    typical = pd.Series({\"/login\": 50, \"/search\": 300, \"/checkout\": 150})[endpoint].to_numpy()\n    spread = pd.Series({\"/login\": 0.3, \"/search\": 0.5, \"/checkout\": 0.4})[endpoint].to_numpy()\n    latency = typical * np.exp(rng.normal(0, spread))\n    timeout = rng.random(n) &lt; 0.01                 # about 1% of requests time out near 3 s\n    latency[timeout] = 3000 + rng.normal(0, 20, timeout.sum())\n    status = rng.choice([200, 404, 500], size=n, p=[0.97, 0.02, 0.01])\n    status[timeout] = 504\n    retries = rng.poisson(0.2, size=n) + timeout\n    return pd.DataFrame({\"endpoint\": endpoint, \"status\": status,\n                         \"retries\": retries, \"latency_ms\": latency.round(1)})\n\ndf = make_log()",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#z-score-ตรวจตวอยางในคลปทฤษฎ",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#z-score-ตรวจตวอยางในคลปทฤษฎ",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "z-score: ตรวจตัวอย่างในคลิปทฤษฎี",
+    "text": "z-score: ตรวจตัวอย่างในคลิปทฤษฎี\nz = (x - \\text{mean}) / \\text{std} · ข้อมูล 2, 4, 4, 4, 5, 5, 7, 9: ค่า 9 มี z = 2\n# ✏️ TODO 1 (▶ วิดีโอ 0:50): คำนวณ z-score ของทุกค่าใน x\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nz = ___\nprint(z)\nprint(\"mean of z:\", z.mean(), \" std of z:\", z.std())\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nz = (x - x.mean()) / x.std()\nprint(z)\nprint(\"mean of z:\", z.mean(), \" std of z:\", z.std())\n\n\n\n[-1.5 -0.5 -0.5 -0.5  0.   0.   1.   2. ]\nmean of z: 0.0  std of z: 1.0",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#outlier-บง-std-ของตวเอง",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#outlier-บง-std-ของตวเอง",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "Outlier บัง std ของตัวเอง",
+    "text": "Outlier บัง std ของตัวเอง\nresponse time 9 ครั้ง 12, 15, 14, 13, 16, 15, 14, 13, 950: ค่า 950 ผิดปกติชัดเจน แต่ z-score ของมันเป็นเท่าไร\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nz_small = (small - small.mean()) / small.std()\nprint(f\"std = {small.std():.1f}   z of 950 = {z_small[-1]:.2f}\")\nstd = 294.2   z of 950 = 2.83",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#standardize-แยกตาม-endpoint",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#standardize-แยกตาม-endpoint",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "Standardize แยกตาม endpoint",
+    "text": "Standardize แยกตาม endpoint\nแต่ละค่าต้องเทียบกับค่าปกติของ กลุ่มตัวเอง · groupby(...).transform(...) คืนค่าสถิติของกลุ่มให้ทุกแถว\ng = df.groupby(\"endpoint\")[\"latency_ms\"]\n# ✏️ TODO 2 (▶ วิดีโอ 1:56): ค่า mean ของกลุ่ม endpoint ให้ทุกแถว\nmean_g = g.___(\"mean\")\nstd_g = g.transform(lambda s: s.std(ddof=0))\n# ✏️ TODO 3 (▶ วิดีโอ 2:06): z-score ของแต่ละแถว เทียบกับกลุ่มของตัวเอง\ndf[\"z\"] = ___\ndf.groupby(\"endpoint\")[\"z\"].agg([\"mean\", \"std\"]).round(3)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ng = df.groupby(\"endpoint\")[\"latency_ms\"]\nmean_g = g.transform(\"mean\")\nstd_g = g.transform(lambda s: s.std(ddof=0))\ndf[\"z\"] = (df[\"latency_ms\"] - mean_g) / std_g\ndf.groupby(\"endpoint\")[\"z\"].agg([\"mean\", \"std\"]).round(3)\n\n\n\n[5]:\n    mean    std\nendpoint        \n/checkout   -0.0    1.0\n/login  0.0 1.0\n/search -0.0    1.0",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#กฎ-z-3-กบกฎของ-box-plot",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#กฎ-z-3-กบกฎของ-box-plot",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "กฎ |z| > 3 กับกฎของ box plot",
+    "text": "กฎ |z| &gt; 3 กับกฎของ box plot\nใน log นี้เรารู้คำตอบ: request ที่ status เป็น 504 คือ timeout ตรวจว่าแต่ละกฎจับ timeout ได้กี่ครั้ง และจับ request ปกติผิดกี่ครั้ง\n# ✏️ TODO 4 (▶ วิดีโอ 2:34): กฎ |z| &gt; 3\nis_timeout = df[\"status\"] == 504\nflag_z = ___\n\nq1, q3 = g.transform(lambda s: s.quantile(0.25)), g.transform(lambda s: s.quantile(0.75))\niqr = q3 - q1\nflag_box = (df[\"latency_ms\"] &lt; q1 - 1.5 * iqr) | (df[\"latency_ms\"] &gt; q3 + 1.5 * iqr)\n\nprint(\"timeouts:\", is_timeout.sum())\nfor name, flag in [(\"|z| &gt; 3\", flag_z), (\"box plot\", flag_box)]:\n    print(f\"{name:9s} caught {(flag & is_timeout).sum():3d} timeouts, \"\n          f\"flagged {(flag & ~is_timeout).sum():3d} normal requests\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nis_timeout = df[\"status\"] == 504\nflag_z = df[\"z\"].abs() &gt; 3\n\nq1, q3 = g.transform(lambda s: s.quantile(0.25)), g.transform(lambda s: s.quantile(0.75))\niqr = q3 - q1\nflag_box = (df[\"latency_ms\"] &lt; q1 - 1.5 * iqr) | (df[\"latency_ms\"] &gt; q3 + 1.5 * iqr)\n\nprint(\"timeouts:\", is_timeout.sum())\nfor name, flag in [(\"|z| &gt; 3\", flag_z), (\"box plot\", flag_box)]:\n    print(f\"{name:9s} caught {(flag & is_timeout).sum():3d} timeouts, \"\n          f\"flagged {(flag & ~is_timeout).sum():3d} normal requests\")\n\n\n\ntimeouts: 108\n|z| &gt; 3   caught 108 timeouts, flagged   4 normal requests\nbox plot  caught 108 timeouts, flagged 295 normal requests",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab3-standard-scores.html#สรป",
+    "href": "ep01-describing-data/ep01-lab3-standard-scores.html#สรป",
+    "title": "Lab 3 — Standard Scores and Outliers",
+    "section": "สรุป",
+    "text": "สรุป\n\nz-score มี mean 0 และ std 1 เสมอ · groupby(...).transform(...) ช่วย standardize แยกกลุ่ม\noutlier ดัน std ให้ใหญ่ขึ้นจนบังตัวเองได้ เมื่อข้อมูลน้อย (950 ms → z ≈ 2.83)\nกับ log นี้: |z| &gt; 3 จับ timeout ครบและผิดน้อย · กฎ box plot จับครบแต่ผิดเยอะกับข้อมูลหางยาว\n\nแบบฝึกหัด: เปลี่ยนเกณฑ์ของกฎ z จาก 3 เป็น 2 แล้วนับใหม่ จับ request ปกติผิดเพิ่มขึ้นเท่าไร",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 3 — Standard Scores and Outliers</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "",
+    "text": "เตรียมตัว\nEP01 · Describing Data · คลิปก่อนหน้า: Lab 3 Standard Scores and Outliers\nทำสิ่งที่เราเขียนเองใน Lab 1–3 ด้วยคำสั่งสำเร็จรูปของ pandas และ scipy.stats แล้วตรวจ geometric mean, harmonic mean และ trimmed mean กับตัวอย่างในคลิปทฤษฎี\nเวอร์ชันของ package และเหตุผลที่ตรึงไว้ อยู่ใน Lab 1 · รันบน Colab ได้ทันที",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#เตรยมตว",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#เตรยมตว",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\nfrom scipy import stats\ndef make_log(n=10_000, seed=42):\n    \"\"\"A simulated API log: one row per request.\"\"\"\n    rng = np.random.default_rng(seed)\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.55, 0.15])\n    typical = pd.Series({\"/login\": 50, \"/search\": 300, \"/checkout\": 150})[endpoint].to_numpy()\n    spread = pd.Series({\"/login\": 0.3, \"/search\": 0.5, \"/checkout\": 0.4})[endpoint].to_numpy()\n    latency = typical * np.exp(rng.normal(0, spread))\n    timeout = rng.random(n) &lt; 0.01                 # about 1% of requests time out near 3 s\n    latency[timeout] = 3000 + rng.normal(0, 20, timeout.sum())\n    status = rng.choice([200, 404, 500], size=n, p=[0.97, 0.02, 0.01])\n    status[timeout] = 504\n    retries = rng.poisson(0.2, size=n) + timeout\n    return pd.DataFrame({\"endpoint\": endpoint, \"status\": status,\n                         \"retries\": retries, \"latency_ms\": latency.round(1)})\n\ndf = make_log()\nlat = df[\"latency_ms\"]",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#describe-สรปทงคอลมนในคำสงเดยว",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#describe-สรปทงคอลมนในคำสงเดยว",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "describe(): สรุปทั้งคอลัมน์ในคำสั่งเดียว",
+    "text": "describe(): สรุปทั้งคอลัมน์ในคำสั่งเดียว\n\n\n\nใน describe()\nที่เราเขียนเอง\n\n\n\n\nmean, 50%\nlat.mean(), lat.median() (Lab 1)\n\n\nstd\nlat.std(ddof=0) (Lab 2) — แต่ describe() หาร N − 1\n\n\n25%, 75%\nlat.quantile([0.25, 0.75]) (Lab 2)\n\n\n\nlat.describe().round(1)\n[3]:\ncount    10000.0\nmean       257.2\nstd        341.8\nmin         15.6\n25%         66.2\n50%        188.6\n75%        328.5\nmax       3045.1\nName: latency_ms, dtype: float64",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#groupby.agg-หลายสถต-หลายกลม-ในตารางเดยว",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#groupby.agg-หลายสถต-หลายกลม-ในตารางเดยว",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "groupby().agg(): หลายสถิติ หลายกลุ่ม ในตารางเดียว",
+    "text": "groupby().agg(): หลายสถิติ หลายกลุ่ม ในตารางเดียว\n# ✏️ TODO 1 (▶ วิดีโอ 1:26): สรุป mean, median และ p99 ของ latency แยกตาม endpoint\nsummary = df.groupby(\"endpoint\")[\"latency_ms\"].___(\n    mean=\"mean\", median=\"median\", p99=lambda s: s.quantile(0.99))\nsummary.round(1)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nsummary = df.groupby(\"endpoint\")[\"latency_ms\"].agg(\n    mean=\"mean\", median=\"median\", p99=lambda s: s.quantile(0.99))\nsummary.round(1)\n\n\n\n[4]:\n    mean    median  p99\nendpoint            \n/checkout   200.7   150.8   2983.6\n/login  84.5    50.2    2957.1\n/search 368.2   303.0   2944.1",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#scipy.stats",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#scipy.stats",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "scipy.stats",
+    "text": "scipy.stats\n\n\n\nใน SciPy\nที่เราเขียนเอง\n\n\n\n\nstats.zscore(x)\n(x - x.mean()) / x.std() (Lab 3)\n\n\nstats.iqr(x)\nq3 - q1 (Lab 2)\n\n\nstats.describe(x)\nmean, variance (N − 1), และ skewness\n\n\n\n# ✏️ TODO 2 (▶ วิดีโอ 1:58): z-score ของ x ด้วย SciPy\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nprint(\"zscore:\", ___)\nprint(\"IQR of latency:\", stats.iqr(lat))\nd = stats.describe(lat)\nprint(f\"skewness = {d.skewness:.2f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nx = np.array([2, 4, 4, 4, 5, 5, 7, 9])\nprint(\"zscore:\", stats.zscore(x))\nprint(\"IQR of latency:\", stats.iqr(lat))\nd = stats.describe(lat)\nprint(f\"skewness = {d.skewness:.2f}\")\n\n\n\nzscore: [-1.5 -0.5 -0.5 -0.5  0.   0.   1.   2. ]\nIQR of latency: 262.325\nskewness = 5.73",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#mean-แบบอน-geometric-harmonic-และ-trimmed",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#mean-แบบอน-geometric-harmonic-และ-trimmed",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "mean แบบอื่น: geometric, harmonic และ trimmed",
+    "text": "mean แบบอื่น: geometric, harmonic และ trimmed\nตรวจตัวอย่างจากคลิปทฤษฎี: speedup 2× กับ 0.5× · ดาวน์โหลด 100 MB ที่ 50 และ 10 MB/s\nspeedups = [2, 0.5]\nprint(\"arithmetic:\", np.mean(speedups), \" geometric:\", stats.gmean(speedups))\n# ✏️ TODO 3 (▶ วิดีโอ 2:48): harmonic mean ของความเร็วดาวน์โหลด\nspeeds = [50, 10]\nprint(\"arithmetic:\", np.mean(speeds), \" harmonic:\", ___)\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nprint(\"mean:\", small.mean(), \" median:\", np.median(small),\n      \" trimmed 20%:\", round(stats.trim_mean(small, 0.2), 2))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nspeedups = [2, 0.5]\nprint(\"arithmetic:\", np.mean(speedups), \" geometric:\", stats.gmean(speedups))\nspeeds = [50, 10]\nprint(\"arithmetic:\", np.mean(speeds), \" harmonic:\", stats.hmean(speeds))\nsmall = np.array([12, 15, 14, 13, 16, 15, 14, 13, 950])\nprint(\"mean:\", small.mean(), \" median:\", np.median(small),\n      \" trimmed 20%:\", round(stats.trim_mean(small, 0.2), 2))\n\n\n\narithmetic: 1.25  geometric: 1.0\narithmetic: 30.0  harmonic: 16.666666666666664\nmean: 118.0  median: 14.0  trimmed 20%: 14.29",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep01-describing-data/ep01-lab4-pandas-scipy.html#สรป",
+    "href": "ep01-describing-data/ep01-lab4-pandas-scipy.html#สรป",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "สรุป",
+    "text": "สรุป\n\ndescribe() และ groupby().agg() สรุปข้อมูลได้ในคำสั่งเดียว แต่ std ของ pandas หาร N − 1\nstats.zscore, stats.iqr ให้ผลเดียวกับที่เราเขียนเอง · stats.describe ให้ skewness เพิ่ม\nstats.gmean สำหรับอัตราส่วน · stats.hmean สำหรับอัตรา · stats.trim_mean ทางสายกลางระหว่าง mean กับ median\n\nแบบฝึกหัด: ใช้ stats.describe กับ latency ของแต่ละ endpoint (ตัด timeout ออกก่อน) endpoint ไหนเบ้มากที่สุด",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  }
+]
