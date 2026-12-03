@@ -108,3 +108,5 @@
 
 /* long bare URLs (textbook links) break instead of widening the page on a phone */
 main a { overflow-wrap: anywhere; }
+/* long inline code (a formula in a lab's text) breaks too, instead of widening a lab page on a phone */
+main :not(pre) > code { overflow-wrap: anywhere; white-space: normal; }

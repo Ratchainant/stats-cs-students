@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Statistics for Computer Science",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — hand-drawn animation that opens with a problem from CS work and builds the idea before the formula\n\n\n💻\nLabs — write Python line by line in Jupyter and check every formula with a simulation, with a ✏️ starter notebook (fill in only the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video, and this site’s page with the formulas, examples, real lab results and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01’s Thai audio is coming soon) · every lab notebook comes in English and Thai",
+    "text": "How each episode works\n\n\n🎬\nTheory video — hand-drawn animation that opens with a problem from CS work and builds the idea before the formula\n\n\n💻\nLabs — write Python line by line in Jupyter and check every formula with a simulation, with a ✏️ starter notebook (fill in only the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video, and this site’s page with the formulas, examples, real lab results and review questions\n\n\nEvery video has English and Thai audio and subtitles (Thai audio for EP01–EP02 is coming soon) · every lab notebook comes in English and Thai",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Statistics for Computer Science",
     "section": "Learning path",
-    "text": "Learning path\nOne episode is one topic; each instructor decides which episodes a class covers. Episodes not out yet will appear in the playlist.\n\n\n\n1 Descriptive Statistics What is this pile of data telling us?\n\n\nEP01\nDescribing Data ready ▶ variable types · mean/median · std · p99 · box plots · z-scores\n\n\nEP02\nRelationships between Variables coming soon scatter plots · correlation · correlation ≠ causation\n\n\n\n\n2 Probability How do we talk precisely about uncertainty?\n\n\nEP03\nProbability and Counting coming soon sample spaces · events · axioms · counting\n\n\nEP04\nConditional Probability and Bayes coming soon independence · Bayes’ rule · spam filters\n\n\nEP05\nRandom Variables and Expectation coming soon PMF · CDF · expectation · variance\n\n\n\n\n3 Probability Distributions From everyday problems to one distribution at a time\n\n\nEP06\nBernoulli coming soon one yes/no outcome · did the packet arrive?\n\n\nEP07\nBinomial coming soon successes in n trials · bit errors\n\n\nEP08\nCategorical and Multinomial coming soon more than two outcomes · HTTP status\n\n\nEP09\nGeometric coming soon retry until the first success\n\n\nEP10\nNegative Binomial coming soon wait for r successes · replicas\n\n\nEP11\nHypergeometric coming soon sampling without replacement · QA\n\n\nEP12\nPoisson coming soon events per interval · requests per second\n\n\nEP13\nContinuous Uniform coming soon continuous random variables · random numbers\n\n\nEP14\nExponential coming soon waiting for the next event\n\n\nEP15\nGamma coming soon waiting for k events\n\n\nEP16\nNormal coming soon sums of many small things · Pareto box\n\n\nEP17\nChi-square coming soon sums of squared normals · hashes\n\n\nEP18\nBeta coming soon a distribution over probabilities\n\n\nEP19\nJoint Distributions and Covariance coming soon joint · marginal · conditional · covariance\n\n\nEP20\nInequalities and Limit Theorems coming soon Markov · Chebyshev · LLN · CLT\n\n\nEP21\nMarkov Chains coming soon states · transitions · stationary distribution\n\n\n\n\n4 Inferential Statistics How do we go from a sample to the population?\n\n\nEP22\nSamples and Populations coming soon standard error · confidence intervals · Student’s t\n\n\nEP23\nHypothesis Testing coming soon p-values · t-tests · chi-square tests\n\n\nEP24\nDesigning Experiments coming soon A/B testing · randomization · ANOVA · F\n\n\nEP25\nEstimating Models from Data coming soon MLE · Bayesian inference · bootstrap",
+    "text": "Learning path\nOne episode is one topic; each instructor decides which episodes a class covers. Episodes not out yet will appear in the playlist.\n\n\n\n1 Descriptive Statistics What is this pile of data telling us?\n\n\nEP01\nDescribing Data ready ▶ variable types · mean/median · std · p99 · box plots · z-scores\n\n\nEP02\nRelationships Between Variables ready ▶ contingency tables · time series · scatter plots · r · correlation ≠ causation\n\n\n\n\n2 Probability How do we talk precisely about uncertainty?\n\n\nEP03\nProbability and Counting coming soon sample spaces · events · axioms · counting\n\n\nEP04\nConditional Probability and Bayes coming soon independence · Bayes’ rule · spam filters\n\n\nEP05\nRandom Variables and Expectation coming soon PMF · CDF · expectation · variance\n\n\n\n\n3 Probability Distributions From everyday problems to one distribution at a time\n\n\nEP06\nBernoulli coming soon one yes/no outcome · did the packet arrive?\n\n\nEP07\nBinomial coming soon successes in n trials · bit errors\n\n\nEP08\nCategorical and Multinomial coming soon more than two outcomes · HTTP status\n\n\nEP09\nGeometric coming soon retry until the first success\n\n\nEP10\nNegative Binomial coming soon wait for r successes · replicas\n\n\nEP11\nHypergeometric coming soon sampling without replacement · QA\n\n\nEP12\nPoisson coming soon events per interval · requests per second\n\n\nEP13\nContinuous Uniform coming soon continuous random variables · random numbers\n\n\nEP14\nExponential coming soon waiting for the next event\n\n\nEP15\nGamma coming soon waiting for k events\n\n\nEP16\nNormal coming soon sums of many small things · Pareto box\n\n\nEP17\nChi-square coming soon sums of squared normals · hashes\n\n\nEP18\nBeta coming soon a distribution over probabilities\n\n\nEP19\nJoint Distributions and Covariance coming soon joint · marginal · conditional · covariance\n\n\nEP20\nInequalities and Limit Theorems coming soon Markov · Chebyshev · LLN · CLT\n\n\nEP21\nMarkov Chains coming soon states · transitions · stationary distribution\n\n\n\n\n4 Inferential Statistics How do we go from a sample to the population?\n\n\nEP22\nSamples and Populations coming soon standard error · confidence intervals · Student’s t\n\n\nEP23\nHypothesis Testing coming soon p-values · t-tests · chi-square tests\n\n\nEP24\nDesigning Experiments coming soon A/B testing · randomization · ANOVA · F\n\n\nEP25\nEstimating Models from Data coming soon MLE · Bayesian inference · bootstrap",
     "crumbs": [
       "Home"
     ]
@@ -563,6 +563,468 @@
     "crumbs": [
       "1 · Descriptive Statistics (EP01–EP02)",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html",
+    "href": "ep02-relationships/index.html",
+    "title": "EP02 Relationships Between Variables",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP you will be able to",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#learning-objectives",
+    "href": "ep02-relationships/index.html#learning-objectives",
+    "title": "EP02 Relationships Between Variables",
+    "section": "",
+    "text": "Pick a tool for a pair of variables from the types of both: contingency table, side-by-side box plots, time series or scatter plot.\nRead a contingency table by shares within a row rather than raw counts, and know when a heat map misleads.\nDescribe a time series by its trend and seasonality.\nRead a scatter plot for direction, strength, form and anything unusual.\nDerive the correlation coefficient r from z-scores, compute it by hand, and state its properties.\nExplain regression to the mean, and what r^2 says about prediction.\nRecognise the four traps of correlation: only straight lines, outliers, confounders and Simpson’s paradox, and use Spearman’s rank correlation.\nDo all of this with pandas and scipy.stats.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#is-it-slow-because-its-busy",
+    "href": "ep02-relationships/index.html#is-it-slow-because-its-busy",
+    "title": "EP02 Relationships Between Variables",
+    "section": "“Is it slow because it’s busy?”",
+    "text": "“Is it slow because it’s busy?”\nIn EP01 we learned to describe the API’s response times: the centre, the spread and the shape. But in the next morning’s meeting, the team’s questions were about two variables at once: does latency go up when more users are online? Which endpoint fails more often? What time of day is the system slowest? This EP finds a tool for each question, and, just as important, learns what a relationship we see can tell us, and what it can’t.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#pick-the-tool-by-both-types",
+    "href": "ep02-relationships/index.html#pick-the-tool-by-both-types",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Pick the tool by both types",
+    "text": "Pick the tool by both types\nAs in EP01, the type of a variable decides the tools, but now we look at the types of both variables (Forsyth 2018, Ch. 2).\n\n\n\nTable 6.1: Choosing a tool for two variables\n\n\n\n\n\n\n\n\n\n\n\nVariable 1\nVariable 2\nTool\nTeam question\n\n\n\n\ncategorical\ncategorical\ncontingency table, heat map\nwhich endpoint fails more often?\n\n\ncategorical\nnumerical\nbox plots side by side (EP01)\n\n\n\nnumerical\ntime\ntime series\nwhat time of day is slowest?\n\n\nnumerical\nnumerical\nscatter plot, correlation r\ndoes latency rise with users?",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#contingency-tables-counts-vs-shares",
+    "href": "ep02-relationships/index.html#contingency-tables-counts-vs-shares",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Contingency tables: counts vs shares",
+    "text": "Contingency tables: counts vs shares\nCounting requests by endpoint and status at the same time gives a contingency table: each cell is the number of times that pair occurred.\nThe trap: raw counts mix up “fails often” with “is called often”. In the theory video’s example, /search has the most 500 errors (60), but it was called 6,000 times, a rate of 1%; /checkout had 30 errors in 1,000 calls, 3%, three times as often. Compare shares within each row, not raw counts. In Lab 1’s simulated log the same thing happens: search has the most 500s (69), but checkout fails 3.02% of the time and search only 1.15%.\nA heat map colours each cell by its value, which makes a big table quick to read. But one very large column, like status 200 at almost 100%, washes out the colour of every other column; Lab 1 shows it and fixes it by drawing only the error columns.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#time-series-trend-and-seasonality",
+    "href": "ep02-relationships/index.html#time-series-trend-and-seasonality",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Time series: trend and seasonality",
+    "text": "Time series: trend and seasonality\nWhen one variable is time, plot the values in time order as a line: a time series. A pattern that repeats on a cycle, like a peak every lunchtime and every evening, is seasonality; a slow rise or fall over a long stretch, like traffic growing every month, is a trend.\nDrawing the number of users on the same picture (with a second y-axis) shows its peaks lining up with latency’s. That makes us suspect a relationship, but doesn’t say how strong it is. The next tools answer that.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#scatter-plots-four-things-to-look-for",
+    "href": "ep02-relationships/index.html#scatter-plots-four-things-to-look-for",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Scatter plots: four things to look for",
+    "text": "Scatter plots: four things to look for\nWith two numerical variables, the first tool is always the scatter plot: one dot per item (Downey 2014, sec. 7.1). Look for four things:\n\nDirection: as x goes up, does y tend to go up (positive), go down (negative), or neither?\nStrength: do the dots hug a line or spread into a cloud?\nForm: is the trend straight or curved?\nAnything unusual: points far from the rest, or groups that split apart.\n\nWith thousands of points, the dots pile into a blob: make them see-through (alpha), and colour each group (each endpoint) differently, because the relationship inside a group can look very different from the whole.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#designing-a-number-the-correlation-coefficient",
+    "href": "ep02-relationships/index.html#designing-a-number-the-correlation-coefficient",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Designing a number: the correlation coefficient",
+    "text": "Designing a number: the correlation coefficient\nSometimes we want one number to report or compare. Let’s design it. Turn both variables into z-scores (EP01): the units are gone and the centre is at (0, 0). The two zero lines cut the plane into four corners. With a positive relationship, points tend to be high-high or low-low, so the product z_x z_y is mostly positive; with a negative one it is mostly negative; with none, the products cancel. Let every point vote with its product and average the votes:\nr = \\frac{1}{N}\\sum_{i=1}^{N} z_{x,i}\\, z_{y,i}, \\qquad z_{x,i} = \\frac{x_i - \\bar{x}}{\\sigma_x}\nThis is Pearson’s correlation coefficient r (Downey 2014, secs. 7.3–7.5).\n\n\n\n\n\n\nflowchart TB\n  A[\"x and y\"] --&gt; Z[\"z-scores&lt;br/&gt;no units, centre at 0\"]\n  Z --&gt; P[\"one product per point&lt;br/&gt;z_x · z_y\"]\n  P --&gt; R[\"average of the products = r\"]\n\n\n From two variables to r \n\n\n\nWorked example: over five time slots, users (hundreds) x = 1, 2, 3, 4, 5 and latency (ms) y = 50, 70, 60, 90, 80. The means are 3 and 70, the stds \\sqrt{2} and \\sqrt{200}. The products of the z-scores are 2, 0, 0, 1, 1, which add up to 4, so r = 4/5 = 0.8. Lab 2 writes this as a one-line function and gets 0.8, matching numpy to every digit.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#properties-of-r",
+    "href": "ep02-relationships/index.html#properties-of-r",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Properties of r",
+    "text": "Properties of r\n\nBounded: -1 \\le r \\le 1, and r = \\pm 1 only when every point lies on one straight line. The closer to 0, the rounder the cloud.\nSymmetric: the correlation of x with y equals that of y with x.\nNo units: changing units or adding a constant leaves r unchanged, because z-scores already removed them. Multiplying by a negative number flips the sign. Lab 2 checks it: r = 0.1674 in milliseconds, in seconds plus 5 and with users × 100, and -0.1674 with a minus sign.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#r-and-prediction",
+    "href": "ep02-relationships/index.html#r-and-prediction",
+    "title": "EP02 Relationships Between Variables",
+    "section": "r and prediction",
+    "text": "r and prediction\nSuppose we predict z_y from z_x with a straight line \\hat{z}_y = a\\, z_x. Measured by the mean squared error, the best slope is exactly a = r, and the error left over is 1 - r^2.\n\nRegression to the mean: since |r| \\le 1, the prediction is always closer to the mean. In a slot with users 2 std above average and r = 0.8, predict latency only 1.6 std above average, not 2.\nr^2 is the share of y’s variance that a straight line in x explains: r = 0.8 explains 64%, but r = 0.3, which sounds decent, only 9%.\n\nLab 2 checks both on the per-minute data: r = 0.81, the best of 2,001 slopes is exactly 0.81, and the smallest error, 0.3437, equals 1 - r^2.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#four-traps",
+    "href": "ep02-relationships/index.html#four-traps",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Four traps",
+    "text": "Four traps\n\n1. r sees only straight lines\nA thread pool that is too small makes requests queue; one that is too large makes threads fight over resources. Latency against pool size is a U shape: a very clear relationship, yet r \\approx 0, because the falling left half and rising right half cancel. Simplest case: y = x^2 for x = -2, \\dots, 2 gives r = 0 exactly (Downey 2014, sec. 7.6). An r near 0 means no straight-line relationship, not no relationship.\n\n\n2. One outlier\nr is built from the mean and std, which are sensitive to outliers (EP01). Seven unrelated points have r \\approx -0.04; add one far-away point (30, 30) and r jumps to 0.95. Spearman’s rank correlation turns values into ranks first, then computes r on the ranks: however far away a point is, it is just the last rank. Here Spearman gives only 0.31. And for data that rise in order but not along a line (y = 1, 2, 3, 4, 100), Spearman gives exactly 1, Pearson only 0.72 (Downey 2014, sec. 7.7).\n\n\n3. Correlation is not causation\nLog lines per minute correlate strongly with latency, so “write fewer logs and it gets faster”? Both could be driven by traffic: more users mean more requests, more log lines, and slower responses. A third variable that drives both is a confounder. When x and y are related, there are at least four explanations: x causes y; y causes x; a third variable causes both; or chance. If the confounder is known and measured, hold it fixed: split the data into groups of similar traffic and look at r inside each group. A confounder nobody measured can still be hiding; the strongest method is a randomised experiment (EP24).\n\n\n4. Simpson’s paradox\nTwo server versions, measured by the share of requests answered in time:\n\n\n\nTable 6.2: A wins both groups but loses overall\n\n\n\n\n\nVersion\nLight\nHeavy\nOverall\n\n\n\n\nA\n90/100 = 90%\n300/500 = 60%\n390/600 = 65%\n\n\nB\n400/500 = 80%\n50/100 = 50%\n450/600 = 75%\n\n\n\n\n\n\nA is better for both light and heavy requests, yet loses overall, because A was given the heavy requests 500 times out of 600. Request type is a confounder. When data split into groups of different sizes, always look within each group too, and decide which picture to trust from how the data were produced.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#what-the-labs-found",
+    "href": "ep02-relationships/index.html#what-the-labs-found",
+    "title": "EP02 Relationships Between Variables",
+    "section": "What the labs found",
+    "text": "What the labs found\n\nLab 1 — Tables and Time: a simulated day of traffic (a per-minute table and 10,000 requests, fixed seed). pd.crosstab says search has the most 500s (69), but with normalize=\"index\" checkout fails 3.02% of the time and search 1.15%. The heat map’s 200 column washes out the rest; a bar chart of 404 and 500 shows checkout’s 500s and login’s 404s. The time series with twinx has latency and users peaking together: slowest hour 20:00 (235.5 ms), fastest 8:00 (136.4 ms).\n\n\nLab 2 — Scatter and r by Hand: our corr (mean of the products of z-scores) gives products 2, 0, 0, 1, 1 and r = 0.8, equal to np.corrcoef. On 10,000 requests, r = 0.1674 in every unit. With alpha and one colour per endpoint, the scatter shows three bands; r within an endpoint is about 0.25–0.3, above the overall 0.167. Per minute r = 0.81; the best slope is exactly r and the smallest error 0.3437 = 1 - r^2.\n\n\nLab 3 — Correlation Traps: y = x^2 gives r = 0; the U-shaped thread pool 0.009. One outlier moves r from −0.04 to 0.95. Logs vs latency per minute: $r = $ 0.779, but within 12 groups of similar traffic (pd.qcut) the average is only 0.07: traffic is the confounder. Simpson: A wins 90 vs 80 and 60 vs 50 but loses 65 vs 75% overall.\n\n\nLab 4 — The Same with pandas and SciPy: Series.corr gives 0.1674, the same as ours (pandas divides by N - 1, which cancels inside r). df.corr() gives every pair: payload vs latency 0.551 overall but almost 0 within each endpoint, so the endpoint is a confounder. stats.pearsonr gives 0.8101 per minute. stats.spearmanr on the outlier data gives 0.31 (Pearson 0.95), which is just our corr on rank(); on data in order but not on a line, Spearman 1 vs Pearson 0.72.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#lab",
+    "href": "ep02-relationships/index.html#lab",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 6.3: EP02 notebooks (pinned: numpy 2.5.4, pandas 3.1.1, matplotlib 3.11.2, scipy 1.18.1)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n🇹🇭 Thai\n\n\n\n\nLab 1 — Tables and Time\nanswers + outputs\nColab\nColab\nstarter · solution\n\n\nLab 2 — Scatter and r by Hand\nanswers + outputs\nColab\nColab\nstarter · solution\n\n\nLab 3 — Correlation Traps\nanswers + outputs\nColab\nColab\nstarter · solution\n\n\nLab 4 — The Same with pandas and SciPy\nanswers + outputs\nColab\nColab\nstarter · solution\n\n\n\n\n\n\nAll data are simulated with a fixed seed; every result above comes from a real run.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#review-questions",
+    "href": "ep02-relationships/index.html#review-questions",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Review questions",
+    "text": "Review questions\n\nSearch has the most 500 errors but checkout fails more often. How can both be true, and which number should decide what to fix first?\nWhy can a heat map of a contingency table hide the cells you care about?\nCompute r by hand for x = 1, 2, 3 and y = 2, 6, 4.\nLatency is converted from milliseconds to seconds. What happens to r? What if users is multiplied by -1?\nr = 0.8 between users and latency. In a slot with users 1 std below average, what latency z-score do you predict, and how much of latency’s variance does the line explain?\nA U-shaped relationship has r \\approx 0. Why?\nLogs and latency have r = 0.779, but within groups of similar traffic about 0.07. What does this say, and what still can’t we conclude?\nExplain how version A can beat B in every group and still lose overall.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#further-reading",
+    "href": "ep02-relationships/index.html#further-reading",
+    "title": "EP02 Relationships Between Variables",
+    "section": "Further reading",
+    "text": "Further reading\n\nThink Stats Ch. 7 (scatter plots, correlation, Spearman, correlation and causation) — free, CC BY-NC-SA 4.0 (Downey 2014)\nProbability and Statistics for Computer Science Ch. 2 (looking at relationships) (Forsyth 2018)",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#references",
+    "href": "ep02-relationships/index.html#references",
+    "title": "EP02 Relationships Between Variables",
+    "section": "References",
+    "text": "References\n\n\nDowney, Allen B. 2014. Think Stats: Exploratory Data Analysis. 2nd ed. O’Reilly Media. https://greenteapress.com/thinkstats2/.\n\n\nForsyth, David. 2018. Probability and Statistics for Computer Science. Springer. https://doi.org/10.1007/978-3-319-64410-3.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 Relationships Between Variables</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html",
+    "title": "Lab 1 — Tables and Time",
+    "section": "",
+    "text": "Setup\nEP02 · Relationships Between Variables · Previous video: EP02 theory\nOpen a new simulated API log that also records the time and the number of users, and answer two of the team’s questions: which endpoint fails more often (a contingency table), and what time of day is slowest (a time series).",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#setup",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#setup",
+    "title": "Lab 1 — Tables and Time",
+    "section": "",
+    "text": "Four packages: NumPy (numbers and randomness), pandas (tables), matplotlib (plots), SciPy (statistics, used in Lab 4)\nPinned to match the video: numpy==2.5.4, pandas==3.1.1, matplotlib==3.11.2, scipy==1.18.1\nRuns on Colab as is (if Colab asks to restart the runtime after installing, restart and carry on from the next cell)\n\n%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nprint(np.__version__, pd.__version__)",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#simulated-data-a-log-at-two-levels",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#simulated-data-a-log-at-two-levels",
+    "title": "Lab 1 — Tables and Time",
+    "section": "Simulated data: a log at two levels",
+    "text": "Simulated data: a log at two levels\nmake_data uses a fixed seed, so everyone gets the same data, and returns two tables:\n\nminutes: one row per minute over one day (1,440 minutes) — concurrent users, log lines, mean latency\nreq: one row per request, 10,000 of them — time, endpoint, status, users at that moment, payload size, latency\n\ndef make_data(seed=42):\n    \"\"\"Simulated API data: a per-minute summary and a per-request log.\"\"\"\n    rng = np.random.default_rng(seed)\n    hour = np.arange(1440) / 60\n    users = (300 + 400 * np.exp(-(hour - 12) ** 2 / 4)      # lunchtime peak\n             + 500 * np.exp(-(hour - 20) ** 2 / 6)          # evening peak\n             + rng.normal(0, 40, hour.size)).round()\n    log_lines = (8 * users + rng.normal(0, 400, hour.size)).round()    # driven by traffic only\n    mean_latency = 80 * (1 + users / 400) + rng.normal(0, 25, hour.size)  # driven by traffic only\n    minutes = pd.DataFrame({\"hour\": hour, \"users\": users, \"log_lines\": log_lines,\n                            \"mean_latency_ms\": mean_latency.round(1)})\n    n = 10_000\n    minute = rng.integers(0, 1440, n)\n    u = users[minute]\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.60, 0.10])\n    pick = lambda d: pd.Series(d)[endpoint].to_numpy()\n    payload = pick({\"/login\": 2, \"/search\": 40, \"/checkout\": 15}) * np.exp(rng.normal(0, 0.5, n))\n    latency = pick({\"/login\": 50, \"/search\": 300, \"/checkout\": 150}) * (1 + u / 1000) * np.exp(rng.normal(0, 0.35, n))\n    p500 = pick({\"/login\": 0.002, \"/search\": 0.01, \"/checkout\": 0.03})\n    p404 = pick({\"/login\": 0.023, \"/search\": 0.01, \"/checkout\": 0.01})\n    r = rng.random(n)\n    status = np.where(r &lt; p500, 500, np.where(r &lt; p500 + p404, 404, 200))\n    req = pd.DataFrame({\"hour\": (minute / 60).round(2), \"endpoint\": endpoint, \"status\": status,\n                        \"users\": u, \"payload_kb\": payload.round(1), \"latency_ms\": latency.round(1)})\n    return minutes, req\nminutes, req = make_data()\nreq.head()\n[3]:\n    hour    endpoint    status  users   payload_kb  latency_ms\n0   8.50    /search 200 256.0   83.6    464.8\n1   14.20   /search 200 457.0   34.2    433.9\n2   6.10    /login  200 270.0   2.7 105.1\n3   9.10    /search 200 357.0   41.3    575.6\n4   13.03   /search 200 678.0   38.3    381.1",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#categorical-categorical-a-contingency-table",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#categorical-categorical-a-contingency-table",
+    "title": "Lab 1 — Tables and Time",
+    "section": "Categorical × categorical: a contingency table",
+    "text": "Categorical × categorical: a contingency table\nQuestion: which endpoint fails more often? Count the requests by endpoint and status at the same time.\n# ✏️ TODO 1 (▶ video 1:47): Build the contingency table of endpoint and status\ncounts = pd.crosstab(___, ___)\ncounts\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ncounts = pd.crosstab(req[\"endpoint\"], req[\"status\"])\ncounts\n\n\n\n[4]:\nstatus  200 404 500\nendpoint            \n/checkout   953 11  30\n/login  2914    63  7\n/search 5907    46  69\n# ✏️ TODO 2 (▶ video 2:07): Turn the counts into shares within each row\nrates = pd.crosstab(req[\"endpoint\"], req[\"status\"], normalize=___) * 100\nrates.round(2)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nrates = pd.crosstab(req[\"endpoint\"], req[\"status\"], normalize=\"index\") * 100\nrates.round(2)\n\n\n\n[5]:\nstatus  200 404 500\nendpoint            \n/checkout   95.88   1.11    3.02\n/login  97.65   2.11    0.23\n/search 98.09   0.76    1.15\nfig, ax = plt.subplots(figsize=(5, 3))\nim = ax.imshow(rates.values, cmap=\"Blues\")\nax.set_xticks(range(rates.shape[1]), labels=rates.columns)\nax.set_yticks(range(rates.shape[0]), labels=rates.index)\nfor i in range(rates.shape[0]):\n    for j in range(rates.shape[1]):\n        v = rates.values[i, j]\n        ax.text(j, i, f\"{v:.1f}%\", ha=\"center\", va=\"center\", color=\"white\" if v &gt; 50 else \"black\")\nfig.colorbar(im)\nax.set_title(\"Share of requests per endpoint (%)\");\n\nrates[[404, 500]].plot.bar(rot=0, title=\"Error rate per endpoint (%)\")\nplt.ylabel(\"% of requests\");",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#numerical-time-a-time-series",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#numerical-time-a-time-series",
+    "title": "Lab 1 — Tables and Time",
+    "section": "Numerical × time: a time series",
+    "text": "Numerical × time: a time series\nQuestion: what time of day is slowest? Plot the mean latency per minute in time order, with the number of users on top.\nfig, ax1 = plt.subplots(figsize=(10, 4))\nax1.plot(minutes[\"hour\"], minutes[\"mean_latency_ms\"], lw=0.6)\nax1.set_xlabel(\"hour of day\")\nax1.set_ylabel(\"mean latency (ms)\")\nax1.set_xticks(range(0, 25, 2))\n# ✏️ TODO 3 (▶ video 3:29): Make a second vertical axis and plot the users\nax2 = ___\nax2.plot(minutes[\"hour\"], minutes[\"users\"], color=\"C1\", lw=1.5)\nax2.set_ylabel(\"concurrent users\", color=\"C1\")\nax1.set_title(\"Latency and traffic over one day\");\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nfig, ax1 = plt.subplots(figsize=(10, 4))\nax1.plot(minutes[\"hour\"], minutes[\"mean_latency_ms\"], lw=0.6)\nax1.set_xlabel(\"hour of day\")\nax1.set_ylabel(\"mean latency (ms)\")\nax1.set_xticks(range(0, 25, 2))\nax2 = ax1.twinx()\nax2.plot(minutes[\"hour\"], minutes[\"users\"], color=\"C1\", lw=1.5)\nax2.set_ylabel(\"concurrent users\", color=\"C1\")\nax1.set_title(\"Latency and traffic over one day\");\n\n\n\n\n# ✏️ TODO 4 (▶ video 3:53): Compute the mean latency of each hour\nby_hour = minutes.groupby(___)[\"mean_latency_ms\"].___()\nprint(\"slowest hour :\", by_hour.idxmax(), \"-&gt;\", round(by_hour.max(), 1), \"ms\")\nprint(\"fastest hour :\", by_hour.idxmin(), \"-&gt;\", round(by_hour.min(), 1), \"ms\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nby_hour = minutes.groupby(minutes[\"hour\"].astype(int))[\"mean_latency_ms\"].mean()\nprint(\"slowest hour :\", by_hour.idxmax(), \"-&gt;\", round(by_hour.max(), 1), \"ms\")\nprint(\"fastest hour :\", by_hour.idxmin(), \"-&gt;\", round(by_hour.min(), 1), \"ms\")\n\n\n\nslowest hour : 20 -&gt; 235.5 ms\nfastest hour : 8 -&gt; 136.4 ms",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#summary",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#summary",
+    "title": "Lab 1 — Tables and Time",
+    "section": "Summary",
+    "text": "Summary\n\npd.crosstab counts every pair of categories · don’t read raw counts: compare shares within a row with normalize=\"index\"\na heat map (imshow) reads faster than numbers, but a very large column washes out the rest; for errors, plot only the error columns\na time series + twinx() puts two variables with different units in one picture · groupby(...).mean() + idxmax() tells you when it’s slowest\n\nExercise: run pd.crosstab(req[\"endpoint\"], req[\"status\"], normalize=\"columns\") and read the 500 column. What question does it answer, and how is it different from normalize=\"index\"?",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "",
+    "text": "Setup\nEP02 · Relationships Between Variables · Previous video: Lab 1\nWrite our own corr from the product of z-scores, check it on the five-slot example (r = 0.8) and against np.corrcoef, change the units, draw a scatter plot of users against latency, and check that the best prediction is ŷ = r·x̂.\nSame packages and versions as Lab 1 (numpy==2.5.4, pandas==3.1.1, matplotlib==3.11.2, scipy==1.18.1); runs on Colab as is.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#setup",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#setup",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nprint(np.__version__, pd.__version__)",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#simulated-data",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#simulated-data",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "Simulated data",
+    "text": "Simulated data\nThe same make_data as Lab 1 (fixed seed): minutes, one row per minute over a day, and req, 10,000 requests.\ndef make_data(seed=42):\n    \"\"\"Simulated API data: a per-minute summary and a per-request log.\"\"\"\n    rng = np.random.default_rng(seed)\n    hour = np.arange(1440) / 60\n    users = (300 + 400 * np.exp(-(hour - 12) ** 2 / 4)      # lunchtime peak\n             + 500 * np.exp(-(hour - 20) ** 2 / 6)          # evening peak\n             + rng.normal(0, 40, hour.size)).round()\n    log_lines = (8 * users + rng.normal(0, 400, hour.size)).round()    # driven by traffic only\n    mean_latency = 80 * (1 + users / 400) + rng.normal(0, 25, hour.size)  # driven by traffic only\n    minutes = pd.DataFrame({\"hour\": hour, \"users\": users, \"log_lines\": log_lines,\n                            \"mean_latency_ms\": mean_latency.round(1)})\n    n = 10_000\n    minute = rng.integers(0, 1440, n)\n    u = users[minute]\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.60, 0.10])\n    pick = lambda d: pd.Series(d)[endpoint].to_numpy()\n    payload = pick({\"/login\": 2, \"/search\": 40, \"/checkout\": 15}) * np.exp(rng.normal(0, 0.5, n))\n    latency = pick({\"/login\": 50, \"/search\": 300, \"/checkout\": 150}) * (1 + u / 1000) * np.exp(rng.normal(0, 0.35, n))\n    p500 = pick({\"/login\": 0.002, \"/search\": 0.01, \"/checkout\": 0.03})\n    p404 = pick({\"/login\": 0.023, \"/search\": 0.01, \"/checkout\": 0.01})\n    r = rng.random(n)\n    status = np.where(r &lt; p500, 500, np.where(r &lt; p500 + p404, 404, 200))\n    req = pd.DataFrame({\"hour\": (minute / 60).round(2), \"endpoint\": endpoint, \"status\": status,\n                        \"users\": u, \"payload_kb\": payload.round(1), \"latency_ms\": latency.round(1)})\n    return minutes, req\n\nminutes, req = make_data()",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-by-hand-the-product-of-z-scores",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-by-hand-the-product-of-z-scores",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "r by hand: the product of z-scores",
+    "text": "r by hand: the product of z-scores\nr = \\frac{1}{N}\\sum_i \\hat{x}_i \\hat{y}_i with \\hat{x}_i = (x_i - \\bar{x}) / \\text{std}(x) — check it on the five-slot example from the theory video.\n# ✏️ TODO 1 (▶ video 0:55): Turn the values into z-scores\ndef standardize(v):\n    v = np.asarray(v, dtype=float)\n    return ___\n\n# ✏️ TODO 2 (▶ video 1:06): r is the mean of the products of the z-scores\n\ndef corr(a, b):\n    return ___\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef standardize(v):\n    v = np.asarray(v, dtype=float)\n    return (v - v.mean()) / v.std()\n\ndef corr(a, b):\n    return np.mean(standardize(a) * standardize(b))\n\n\n\nx = np.array([1, 2, 3, 4, 5])          # users, hundreds\ny = np.array([50, 70, 60, 90, 80])     # latency, ms\nprint(\"x̂ =\", standardize(x).round(2))\nprint(\"ŷ =\", standardize(y).round(2))\nprint(\"x̂·ŷ =\", (standardize(x) * standardize(y)).round(2) + 0.0)   # + 0.0 turns -0.0 into 0.0\nprint(\"r, our corr   =\", round(corr(x, y), 4))\nprint(\"r, np.corrcoef =\", round(np.corrcoef(x, y)[0, 1], 4))\nx̂ = [-1.41 -0.71  0.    0.71  1.41]\nŷ = [-1.41  0.   -0.71  1.41  0.71]\nx̂·ŷ = [2. 0. 0. 1. 1.]\nr, our corr   = 0.8\nr, np.corrcoef = 0.8",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-doesnt-depend-on-units",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-doesnt-depend-on-units",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "r doesn’t depend on units",
+    "text": "r doesn’t depend on units\nOn the 10,000 real requests: change latency to seconds, add a constant, multiply users by 100, and flip the sign.\nu, lat = req[\"users\"], req[\"latency_ms\"]\nprint(\"users vs latency (ms)       :\", round(corr(u, lat), 4))\nprint(\"users vs latency (s) + 5    :\", round(corr(u, lat / 1000 + 5), 4))\nprint(\"users × 100 vs latency (ms) :\", round(corr(u * 100, lat), 4))\nprint(\"−users vs latency (ms)      :\", round(corr(-u, lat), 4))\nusers vs latency (ms)       : 0.1674\nusers vs latency (s) + 5    : 0.1674\nusers × 100 vs latency (ms) : 0.1674\n−users vs latency (ms)      : -0.1674",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#scatter-plot-users-vs-latency",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#scatter-plot-users-vs-latency",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "Scatter plot: users vs latency",
+    "text": "Scatter plot: users vs latency\nr = 0.167 looks low, even though the time series in Lab 1 rose and fell together. Always look at the picture first.\nfig, axes = plt.subplots(1, 2, figsize=(12, 4))\naxes[0].scatter(u, lat, s=4)\naxes[0].set_title(\"alpha = 1 (overplotting)\")\naxes[1].scatter(u, lat, s=4, alpha=0.08)\naxes[1].set_title(\"alpha = 0.08\")\nfor ax in axes:\n    ax.set_xlabel(\"concurrent users\")\n    ax.set_ylabel(\"latency (ms)\")\nplt.tight_layout()\n\nfig, ax = plt.subplots()\nfor e in [\"/login\", \"/checkout\", \"/search\"]:\n    s = req[req[\"endpoint\"] == e]\n    ax.scatter(s[\"users\"], s[\"latency_ms\"], s=4, alpha=0.15, label=e)\nax.set_xlabel(\"concurrent users\")\nax.set_ylabel(\"latency (ms)\")\nax.set_ylim(0, 1500)\nax.legend(markerscale=4);\n\n# ✏️ TODO 3 (▶ video 3:05): Compute r between users and latency within each endpoint\nprint(\"all requests :\", round(corr(u, lat), 3))\nfor e, g in req.groupby(\"endpoint\"):\n    print(f\"{e:13}:\", round(___, 3))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nprint(\"all requests :\", round(corr(u, lat), 3))\nfor e, g in req.groupby(\"endpoint\"):\n    print(f\"{e:13}:\", round(corr(g[\"users\"], g[\"latency_ms\"]), 3))\n\n\n\nall requests : 0.167\n/checkout    : 0.246\n/login       : 0.305\n/search      : 0.296",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-and-prediction",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-and-prediction",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "r and prediction",
+    "text": "r and prediction\nOn the per-minute data: try every slope a in ŷ ≈ a·x̂, find the a with the smallest mean squared error, and compare with r and 1 − r².\nzx = standardize(minutes[\"users\"])\nzy = standardize(minutes[\"mean_latency_ms\"])\nr = corr(minutes[\"users\"], minutes[\"mean_latency_ms\"])\n\n# ✏️ TODO 4 (▶ video 3:49): The mean squared error when predicting zy with a·zx\n\nslopes = np.linspace(-1, 1, 2001)\nmse = [___ for a in slopes]\nprint(f\"r                  = {r:.4f}\")\nprint(f\"best slope a       = {slopes[np.argmin(mse)]:.4f}\")\nprint(f\"smallest MSE       = {min(mse):.4f}\")\nprint(f\"1 - r^2            = {1 - r**2:.4f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nzx = standardize(minutes[\"users\"])\nzy = standardize(minutes[\"mean_latency_ms\"])\nr = corr(minutes[\"users\"], minutes[\"mean_latency_ms\"])\n\nslopes = np.linspace(-1, 1, 2001)\nmse = [np.mean((zy - a * zx) ** 2) for a in slopes]\nprint(f\"r                  = {r:.4f}\")\nprint(f\"best slope a       = {slopes[np.argmin(mse)]:.4f}\")\nprint(f\"smallest MSE       = {min(mse):.4f}\")\nprint(f\"1 - r^2            = {1 - r**2:.4f}\")\n\n\n\nr                  = 0.8101\nbest slope a       = 0.8100\nsmallest MSE       = 0.3437\n1 - r^2            = 0.3437",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#summary",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#summary",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "Summary",
+    "text": "Summary\n\ncorr(a, b) = mean(standardize(a) * standardize(b)) matches np.corrcoef · r doesn’t change with units, and flips sign when multiplied by a negative\nscatter plots: use alpha when there are many dots, and colour by group · r within an endpoint (≈ 0.25–0.3) is higher than overall (0.167)\nr depends on the level of the data: per minute, r = 0.81 · the best slope is r, and the error left is 1 − r²\n\nExercise: compute corr(req[\"payload_kb\"], req[\"latency_ms\"]) over all requests, then per endpoint. Why are the two so different? (Hint: draw a scatter plot coloured by endpoint.)",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "",
+    "text": "Setup\nEP02 · Relationships Between Variables · Previous video: Lab 2\nTry all four traps of correlation in code: r sees only straight lines, a single outlier, a confounder, and Simpson’s paradox.\nSame packages and versions as Lab 1; runs on Colab as is · make_data, standardize and corr come from Labs 1–2.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#setup",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#setup",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\ndef make_data(seed=42):\n    \"\"\"Simulated API data: a per-minute summary and a per-request log.\"\"\"\n    rng = np.random.default_rng(seed)\n    hour = np.arange(1440) / 60\n    users = (300 + 400 * np.exp(-(hour - 12) ** 2 / 4)      # lunchtime peak\n             + 500 * np.exp(-(hour - 20) ** 2 / 6)          # evening peak\n             + rng.normal(0, 40, hour.size)).round()\n    log_lines = (8 * users + rng.normal(0, 400, hour.size)).round()    # driven by traffic only\n    mean_latency = 80 * (1 + users / 400) + rng.normal(0, 25, hour.size)  # driven by traffic only\n    minutes = pd.DataFrame({\"hour\": hour, \"users\": users, \"log_lines\": log_lines,\n                            \"mean_latency_ms\": mean_latency.round(1)})\n    n = 10_000\n    minute = rng.integers(0, 1440, n)\n    u = users[minute]\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.60, 0.10])\n    pick = lambda d: pd.Series(d)[endpoint].to_numpy()\n    payload = pick({\"/login\": 2, \"/search\": 40, \"/checkout\": 15}) * np.exp(rng.normal(0, 0.5, n))\n    latency = pick({\"/login\": 50, \"/search\": 300, \"/checkout\": 150}) * (1 + u / 1000) * np.exp(rng.normal(0, 0.35, n))\n    p500 = pick({\"/login\": 0.002, \"/search\": 0.01, \"/checkout\": 0.03})\n    p404 = pick({\"/login\": 0.023, \"/search\": 0.01, \"/checkout\": 0.01})\n    r = rng.random(n)\n    status = np.where(r &lt; p500, 500, np.where(r &lt; p500 + p404, 404, 200))\n    req = pd.DataFrame({\"hour\": (minute / 60).round(2), \"endpoint\": endpoint, \"status\": status,\n                        \"users\": u, \"payload_kb\": payload.round(1), \"latency_ms\": latency.round(1)})\n    return minutes, req\n\ndef standardize(v):\n    v = np.asarray(v, dtype=float)\n    return (v - v.mean()) / v.std()\n\ndef corr(a, b):\n    return np.mean(standardize(a) * standardize(b))\n\nminutes, req = make_data()",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#trap-1-r-sees-only-straight-lines",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#trap-1-r-sees-only-straight-lines",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "Trap 1: r sees only straight lines",
+    "text": "Trap 1: r sees only straight lines\nThread pool size: too few threads and requests queue, too many and they fight over resources → latency is U-shaped.\nxs = np.array([-2, -1, 0, 1, 2])\nprint(\"y = x² :  r =\", corr(xs, xs ** 2))\ny = x² :  r = 0.0\nrng = np.random.default_rng(7)\npool = np.repeat(np.arange(8, 80, 8), 20)             # 9 pool sizes, 20 runs each\npool_latency = 40 + 0.03 * (pool - 40) ** 2 + rng.normal(0, 8, pool.size)\n\nr_pool = corr(pool, pool_latency)\nfig, ax = plt.subplots()\nax.scatter(pool, pool_latency, s=10, alpha=0.5)\nax.set_xlabel(\"thread pool size\")\nax.set_ylabel(\"latency (ms)\")\nax.set_title(f\"Clear U-shape, yet r = {r_pool:.3f}\")\nprint(\"thread pool: r =\", round(r_pool, 3))\nthread pool: r = 0.009",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#trap-2-a-single-outlier",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#trap-2-a-single-outlier",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "Trap 2: a single outlier",
+    "text": "Trap 2: a single outlier\nThe seven unrelated points from the theory video, then one extra point at (30, 30).\na = np.array([1, 2, 3, 4, 5, 6, 7])\nb = np.array([1, 4, 7, 6, 5, 3, 2])\na_out, b_out = np.append(a, 30), np.append(b, 30)\n\n# ✏️ TODO 1 (▶ video 1:43): Compute r without and with the outlier\n\nfig, ax = plt.subplots()\nax.scatter(a_out, b_out)\nax.set_title(f\"r without the outlier = {___:.2f}, with it = {___:.2f}\")\nprint(\"without:\", round(corr(a, b), 2), \" with:\", round(corr(a_out, b_out), 2))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\na = np.array([1, 2, 3, 4, 5, 6, 7])\nb = np.array([1, 4, 7, 6, 5, 3, 2])\na_out, b_out = np.append(a, 30), np.append(b, 30)\n\nfig, ax = plt.subplots()\nax.scatter(a_out, b_out)\nax.set_title(f\"r without the outlier = {corr(a, b):.2f}, with it = {corr(a_out, b_out):.2f}\")\nprint(\"without:\", round(corr(a, b), 2), \" with:\", round(corr(a_out, b_out), 2))\n\n\n\nwithout: -0.04  with: 0.95",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#trap-3-a-confounder",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#trap-3-a-confounder",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "Trap 3: a confounder",
+    "text": "Trap 3: a confounder\nIn make_data, both log_lines and mean_latency_ms are made from users (traffic) only. Logs have no effect on latency at all.\nprint(\"r(log lines, latency) =\", round(corr(minutes[\"log_lines\"], minutes[\"mean_latency_ms\"]), 3))\nr(log lines, latency) = 0.779\n# ✏️ TODO 2 (▶ video 2:34): Split the minutes into 12 groups by number of users\nminutes[\"users_bin\"] = ___\n# ✏️ TODO 3 (▶ video 2:44): Compute r between logs and latency within each group\nwithin = minutes.groupby(\"users_bin\", observed=True).apply(\n    lambda g: ___, include_groups=False)\nprint(within.round(3).to_string())\nprint(\"mean r within groups =\", round(within.mean(), 3))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nminutes[\"users_bin\"] = pd.qcut(minutes[\"users\"], 12)\nwithin = minutes.groupby(\"users_bin\", observed=True).apply(\n    lambda g: corr(g[\"log_lines\"], g[\"mean_latency_ms\"]), include_groups=False)\nprint(within.round(3).to_string())\nprint(\"mean r within groups =\", round(within.mean(), 3))\n\n\n\nusers_bin\n(191.999, 269.0]      0.034\n(269.0, 294.0]       -0.036\n(294.0, 312.0]        0.113\n(312.0, 331.0]        0.118\n(331.0, 353.583]      0.047\n(353.583, 382.5]      0.027\n(382.5, 429.417]      0.013\n(429.417, 499.333]    0.111\n(499.333, 582.0]      0.124\n(582.0, 659.0]        0.155\n(659.0, 729.0]        0.085\n(729.0, 890.0]        0.054\nmean r within groups = 0.071",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#trap-4-simpsons-paradox",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#trap-4-simpsons-paradox",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "Trap 4: Simpson’s paradox",
+    "text": "Trap 4: Simpson’s paradox\nCompare two server versions by the share of requests answered in time (the numbers from the theory video).\nsimpson = pd.DataFrame({\n    \"version\": [\"A\", \"A\", \"B\", \"B\"],\n    \"request_type\": [\"light\", \"heavy\", \"light\", \"heavy\"],\n    \"in_time\": [90, 300, 400, 50],\n    \"total\": [100, 500, 500, 100],\n})\nrate = simpson.pivot(index=\"version\", columns=\"request_type\", values=\"in_time\") \\\n     / simpson.pivot(index=\"version\", columns=\"request_type\", values=\"total\") * 100\n# ✏️ TODO 4 (▶ video 3:36): The overall rate: add up the counts first, then divide\noverall = simpson.groupby(\"version\")[[\"in_time\", \"total\"]].___()\nrate[\"overall\"] = overall[\"in_time\"] / overall[\"total\"] * 100\nrate.round(1)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nsimpson = pd.DataFrame({\n    \"version\": [\"A\", \"A\", \"B\", \"B\"],\n    \"request_type\": [\"light\", \"heavy\", \"light\", \"heavy\"],\n    \"in_time\": [90, 300, 400, 50],\n    \"total\": [100, 500, 500, 100],\n})\nrate = simpson.pivot(index=\"version\", columns=\"request_type\", values=\"in_time\") \\\n     / simpson.pivot(index=\"version\", columns=\"request_type\", values=\"total\") * 100\noverall = simpson.groupby(\"version\")[[\"in_time\", \"total\"]].sum()\nrate[\"overall\"] = overall[\"in_time\"] / overall[\"total\"] * 100\nrate.round(1)\n\n\n\n[7]:\nrequest_type    heavy   light   overall\nversion         \nA   60.0    90.0    65.0\nB   50.0    80.0    75.0",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#summary",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#summary",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "Summary",
+    "text": "Summary\n\ny = x² and the U-shaped thread pool give r ≈ 0 despite a clear relationship → r ≈ 0 only means no straight-line relationship\na single outlier moves r from −0.04 to 0.95\nlogs vs latency: r = 0.779, but holding traffic fixed with pd.qcut + groupby leaves ≈ 0.07 → traffic is the confounder\nSimpson: A wins every group yet loses overall, because the groups are different sizes\n\nExercise: make 30 points with a high r (d = c + noise), then add one point that drags r close to zero or below. Where must that point be?",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "",
+    "text": "Setup\nEP02 · Relationships Between Variables · Previous video: Lab 3\nRedo what we wrote in Labs 2–3 with single calls in pandas and SciPy: .corr(), scipy.stats.pearsonr, groupby, and use spearmanr (r on the ranks) to fix the outlier trap.\nSame packages and versions as Lab 1; runs on Colab as is · make_data and our own corr come from Labs 1–2, for comparison.",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html#setup",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html#setup",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\nimport numpy as np\nimport pandas as pd\n\ndef make_data(seed=42):\n    \"\"\"Simulated API data: a per-minute summary and a per-request log.\"\"\"\n    rng = np.random.default_rng(seed)\n    hour = np.arange(1440) / 60\n    users = (300 + 400 * np.exp(-(hour - 12) ** 2 / 4)      # lunchtime peak\n             + 500 * np.exp(-(hour - 20) ** 2 / 6)          # evening peak\n             + rng.normal(0, 40, hour.size)).round()\n    log_lines = (8 * users + rng.normal(0, 400, hour.size)).round()    # driven by traffic only\n    mean_latency = 80 * (1 + users / 400) + rng.normal(0, 25, hour.size)  # driven by traffic only\n    minutes = pd.DataFrame({\"hour\": hour, \"users\": users, \"log_lines\": log_lines,\n                            \"mean_latency_ms\": mean_latency.round(1)})\n    n = 10_000\n    minute = rng.integers(0, 1440, n)\n    u = users[minute]\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.60, 0.10])\n    pick = lambda d: pd.Series(d)[endpoint].to_numpy()\n    payload = pick({\"/login\": 2, \"/search\": 40, \"/checkout\": 15}) * np.exp(rng.normal(0, 0.5, n))\n    latency = pick({\"/login\": 50, \"/search\": 300, \"/checkout\": 150}) * (1 + u / 1000) * np.exp(rng.normal(0, 0.35, n))\n    p500 = pick({\"/login\": 0.002, \"/search\": 0.01, \"/checkout\": 0.03})\n    p404 = pick({\"/login\": 0.023, \"/search\": 0.01, \"/checkout\": 0.01})\n    r = rng.random(n)\n    status = np.where(r &lt; p500, 500, np.where(r &lt; p500 + p404, 404, 200))\n    req = pd.DataFrame({\"hour\": (minute / 60).round(2), \"endpoint\": endpoint, \"status\": status,\n                        \"users\": u, \"payload_kb\": payload.round(1), \"latency_ms\": latency.round(1)})\n    return minutes, req\n\ndef standardize(v):\n    v = np.asarray(v, dtype=float)\n    return (v - v.mean()) / v.std()\n\ndef corr(a, b):\n    return np.mean(standardize(a) * standardize(b))\n\nminutes, req = make_data()",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html#pandas-.corr",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html#pandas-.corr",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "pandas: .corr()",
+    "text": "pandas: .corr()\nSeries.corr gives r for two columns · DataFrame.corr gives r for every pair in one call.\n# ✏️ TODO 1 (▶ video 0:39): Compute r with the pandas method\nprint(\"ours   :\", round(corr(req[\"users\"], req[\"latency_ms\"]), 4))\nprint(\"pandas :\", round(___, 4))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nprint(\"ours   :\", round(corr(req[\"users\"], req[\"latency_ms\"]), 4))\nprint(\"pandas :\", round(req[\"users\"].corr(req[\"latency_ms\"]), 4))\n\n\n\nours   : 0.1674\npandas : 0.1674\nreq[[\"users\", \"payload_kb\", \"latency_ms\"]].corr().round(3)\n[3]:\n    users   payload_kb  latency_ms\nusers   1.000   0.009   0.167\npayload_kb  0.009   1.000   0.551\nlatency_ms  0.167   0.551   1.000\n# ✏️ TODO 2 (▶ video 1:28): Compute r between payload and latency within each endpoint\nreq.groupby(\"endpoint\").apply(\n    lambda g: ___, include_groups=False).round(3)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nreq.groupby(\"endpoint\").apply(\n    lambda g: g[\"payload_kb\"].corr(g[\"latency_ms\"]), include_groups=False).round(3)\n\n\n\n[4]:\nendpoint\n/checkout   -0.009\n/login       0.014\n/search     -0.009\ndtype: float64",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html#scipy-pearsonr-and-spearmanr",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html#scipy-pearsonr-and-spearmanr",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "SciPy: pearsonr and spearmanr",
+    "text": "SciPy: pearsonr and spearmanr\npearsonr is the same r (plus a p-value, which we’ll meet in EP23) · spearmanr is r computed on the ranks instead of the values.\nfrom scipy import stats\nres = stats.pearsonr(minutes[\"users\"], minutes[\"mean_latency_ms\"])\nprint(\"pearsonr :\", round(res.statistic, 4))\nprint(\"ours     :\", round(corr(minutes[\"users\"], minutes[\"mean_latency_ms\"]), 4))\npearsonr : 0.8101\nours     : 0.8101\n# ✏️ TODO 3 (▶ video 2:20): Compute the Spearman correlation\na_out = np.array([1, 2, 3, 4, 5, 6, 7, 30])\nb_out = np.array([1, 4, 7, 6, 5, 3, 2, 30])\nprint(\"Pearson  :\", round(stats.pearsonr(a_out, b_out).statistic, 2))\nprint(\"Spearman :\", round(___, 2))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\na_out = np.array([1, 2, 3, 4, 5, 6, 7, 30])\nb_out = np.array([1, 4, 7, 6, 5, 3, 2, 30])\nprint(\"Pearson  :\", round(stats.pearsonr(a_out, b_out).statistic, 2))\nprint(\"Spearman :\", round(stats.spearmanr(a_out, b_out).statistic, 2))\n\n\n\nPearson  : 0.95\nSpearman : 0.31\n# ✏️ TODO 4 (▶ video 2:42): Turn the values into ranks\nra, rb = pd.Series(a_out).___(), pd.Series(b_out).___()\nprint(\"ranks a :\", ra.tolist())\nprint(\"ranks b :\", rb.tolist())\nprint(\"our corr of the ranks :\", round(corr(ra, rb), 2))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nra, rb = pd.Series(a_out).rank(), pd.Series(b_out).rank()\nprint(\"ranks a :\", ra.tolist())\nprint(\"ranks b :\", rb.tolist())\nprint(\"our corr of the ranks :\", round(corr(ra, rb), 2))\n\n\n\nranks a : [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0]\nranks b : [1.0, 4.0, 7.0, 6.0, 5.0, 3.0, 2.0, 8.0]\nour corr of the ranks : 0.31\nx5, y5 = [1, 2, 3, 4, 5], [1, 2, 3, 4, 100]\nprint(\"Pearson  :\", round(stats.pearsonr(x5, y5).statistic, 2))\nprint(\"Spearman :\", round(stats.spearmanr(x5, y5).statistic, 2))\nPearson  : 0.72\nSpearman : 1.0",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html#summary-our-code-the-library",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html#summary-our-code-the-library",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "Summary: our code ↔︎ the library",
+    "text": "Summary: our code ↔︎ the library\n\n\n\n\n\n\n\nWhat we wrote (Labs 2–3)\npandas / SciPy\n\n\n\n\ncorr(a, b)\na.corr(b) · stats.pearsonr(a, b).statistic\n\n\ncorr over every pair\ndf.corr()\n\n\nfor e, g in req.groupby(...) + corr\nreq.groupby(...).apply(lambda g: g[x].corr(g[y]))\n\n\ncorr of the ranks\nstats.spearmanr(a, b).statistic · df.corr(method=\"spearman\")\n\n\n\n\npayload vs latency: r = 0.551 overall, but ≈ 0 within each endpoint → the endpoint is a confounder\nan outlier pushes Pearson to 0.95 but Spearman stays at 0.31 · data in order but not on a line: Pearson 0.72, Spearman 1\n\nExercise: try minutes[[\"users\", \"log_lines\", \"mean_latency_ms\"]].corr(method=\"spearman\") and compare it with Pearson. Which value changes the most, and why?",
+    "crumbs": [
+      "1 · Descriptive Statistics (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
     ]
   }
 ]

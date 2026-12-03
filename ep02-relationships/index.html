@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="th" xml:lang="th"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>EP02 ความสัมพันธ์ระหว่างตัวแปร – สถิติสำหรับวิทยาการคอมพิวเตอร์</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../ep02-relationships/ep02-lab1-tables-and-time.html" rel="next">
+<link href="../ep01-describing-data/ep01-lab4-pandas-scipy.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-7835d1f0ca29b4e891ee73374c94434a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600&amp;display=swap" rel="stylesheet">
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../assets/home.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep01-describing-data/index.html">หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)</a></li><li class="breadcrumb-item"><a href="../ep02-relationships/index.html"><span class="chapter-title">EP02 ความสัมพันธ์ระหว่างตัวแปร</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">สถิติสำหรับวิทยาการคอมพิวเตอร์</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">หน้าแรก</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP01 ข้อมูลและการบรรยายข้อมูล</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/ep01-lab1-meet-the-data.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Meet the Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/ep01-lab2-spread-and-pictures.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Spread and Pictures</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/ep01-lab3-standard-scores.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Standard Scores and Outliers</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-describing-data/ep01-lab4-pandas-scipy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — The Same with pandas and SciPy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-relationships/index.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">EP02 ความสัมพันธ์ระหว่างตัวแปร</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-relationships/ep02-lab1-tables-and-time.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Tables and Time</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-relationships/ep02-lab2-scatter-and-r.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Scatter and r by Hand</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-relationships/ep02-lab3-correlation-traps.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Correlation Traps</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-relationships/ep02-lab4-pandas-scipy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — The Same with pandas and SciPy</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">สารบัญ</h2>
+   
+  <ul>
+  <li><a href="#จดประสงคการเรยนร" id="toc-จดประสงคการเรยนร" class="nav-link active" data-scroll-target="#จดประสงคการเรยนร">จุดประสงค์การเรียนรู้</a></li>
+  <li><a href="#ชาเพราะคนใชเยอะหรอเปลา" id="toc-ชาเพราะคนใชเยอะหรอเปลา" class="nav-link" data-scroll-target="#ชาเพราะคนใชเยอะหรอเปลา">“ช้าเพราะคนใช้เยอะหรือเปล่า”</a></li>
+  <li><a href="#เลอกเครองมอจากประเภทของทงสองตวแปร" id="toc-เลอกเครองมอจากประเภทของทงสองตวแปร" class="nav-link" data-scroll-target="#เลอกเครองมอจากประเภทของทงสองตวแปร">เลือกเครื่องมือจากประเภทของทั้งสองตัวแปร</a></li>
+  <li><a href="#ตารางไขว-จำนวนดบกบสดสวน" id="toc-ตารางไขว-จำนวนดบกบสดสวน" class="nav-link" data-scroll-target="#ตารางไขว-จำนวนดบกบสดสวน">ตารางไขว้: จำนวนดิบกับสัดส่วน</a></li>
+  <li><a href="#time-series-trend-และ-seasonality" id="toc-time-series-trend-และ-seasonality" class="nav-link" data-scroll-target="#time-series-trend-และ-seasonality">Time series: trend และ seasonality</a></li>
+  <li><a href="#scatter-plot-สสงทตองด" id="toc-scatter-plot-สสงทตองด" class="nav-link" data-scroll-target="#scatter-plot-สสงทตองด">Scatter plot: สี่สิ่งที่ต้องดู</a></li>
+  <li><a href="#ออกแบบตวเลข-correlation-coefficient" id="toc-ออกแบบตวเลข-correlation-coefficient" class="nav-link" data-scroll-target="#ออกแบบตวเลข-correlation-coefficient">ออกแบบตัวเลข: correlation coefficient</a></li>
+  <li><a href="#สมบตของ-r" id="toc-สมบตของ-r" class="nav-link" data-scroll-target="#สมบตของ-r">สมบัติของ r</a></li>
+  <li><a href="#r-กบการทำนาย" id="toc-r-กบการทำนาย" class="nav-link" data-scroll-target="#r-กบการทำนาย">r กับการทำนาย</a></li>
+  <li><a href="#กบดกสขอ" id="toc-กบดกสขอ" class="nav-link" data-scroll-target="#กบดกสขอ">กับดักสี่ข้อ</a>
+  <ul class="collapse">
+  <li><a href="#r-เหนแคเสนตรง" id="toc-r-เหนแคเสนตรง" class="nav-link" data-scroll-target="#r-เหนแคเสนตรง">1. r เห็นแค่เส้นตรง</a></li>
+  <li><a href="#outlier-จดเดยว" id="toc-outlier-จดเดยว" class="nav-link" data-scroll-target="#outlier-จดเดยว">2. Outlier จุดเดียว</a></li>
+  <li><a href="#correlation-ไมใช-causation" id="toc-correlation-ไมใช-causation" class="nav-link" data-scroll-target="#correlation-ไมใช-causation">3. Correlation ไม่ใช่ causation</a></li>
+  <li><a href="#simpsons-paradox" id="toc-simpsons-paradox" class="nav-link" data-scroll-target="#simpsons-paradox">4. Simpson’s paradox</a></li>
+  </ul></li>
+  <li><a href="#ผลจาก-lab" id="toc-ผลจาก-lab" class="nav-link" data-scroll-target="#ผลจาก-lab">ผลจาก lab</a></li>
+  <li><a href="#lab" id="toc-lab" class="nav-link" data-scroll-target="#lab">Lab</a></li>
+  <li><a href="#คำถามทบทวน" id="toc-คำถามทบทวน" class="nav-link" data-scroll-target="#คำถามทบทวน">คำถามทบทวน</a></li>
+  <li><a href="#อานเพมเตม" id="toc-อานเพมเตม" class="nav-link" data-scroll-target="#อานเพมเตม">อ่านเพิ่มเติม</a></li>
+  <li><a href="#อางอง" id="toc-อางอง" class="nav-link" data-scroll-target="#อางอง">อ้างอิง</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep01-describing-data/index.html">หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)</a></li><li class="breadcrumb-item"><a href="../ep02-relationships/index.html"><span class="chapter-title">EP02 ความสัมพันธ์ระหว่างตัวแปร</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">EP02 ความสัมพันธ์ระหว่างตัวแปร</span></h1>
+<p class="subtitle lead">Think Stats §7.1–7.7 · Forsyth บทที่ 2 · ตารางไขว้ · time series · scatter plot · correlation coefficient r · r กับการทำนาย · กับดักสี่ข้อของ correlation</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">เคล็ดลับ</span>🎬 วิดีโอและ notebook
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>วิดีโอ:</strong> ทฤษฎี (≈13 นาที) → Lab 1–4 (4–6 นาที) → สรุป (≈4 นาที) ใน playlist <a href="https://www.youtube.com/playlist?list=PLAI5lOlFBXaU"><em>Statistics for Computer Science</em></a> บน<a href="https://www.youtube.com/@cogito-space">ช่อง Cogito-Space</a> บรรยายโดย ดร.ศุภร คนธภักดี ตอนนี้เป็นเสียงภาษาอังกฤษพร้อมซับไทยและอังกฤษ (เปลี่ยนได้ที่ ⚙️) เสียงภาษาไทยกำลังตามมา</li>
+<li><strong>Notebook:</strong> ทุก lab มี ✏️ starter (เติม TODO เอง) และ ✅ เฉลย อยู่ในตาราง <a href="#lab">Lab</a></li>
+<li><strong>ต้องมี:</strong> Google Colab หรือ Python 3.10+ กับ <code>numpy</code>, <code>pandas</code>, <code>matplotlib</code>, <code>scipy</code> (Lab 1 อธิบายการติดตั้ง)</li>
+</ul>
+</div>
+</div>
+<section id="จดประสงคการเรยนร" class="level2">
+<h2 class="anchored" data-anchor-id="จดประสงคการเรยนร">จุดประสงค์การเรียนรู้</h2>
+<p>จบ EP นี้แล้วผู้เรียนจะ</p>
+<ol type="1">
+<li>เลือกเครื่องมือสำหรับตัวแปรคู่หนึ่งจากประเภทของทั้งสองตัว: ตารางไขว้, box plot วางเทียบกัน, time series หรือ scatter plot</li>
+<li>อ่านตารางไขว้ด้วยสัดส่วนในแถวแทนจำนวนดิบ และรู้ว่าเมื่อไร heat map ทำให้เข้าใจผิด</li>
+<li>อธิบาย time series ด้วย trend และ seasonality</li>
+<li>อ่าน scatter plot จากทิศทาง ความแน่น รูปแบบ และสิ่งผิดปกติ</li>
+<li>สร้าง correlation coefficient <span class="math inline">r</span> จาก z-score คำนวณด้วยมือ และบอกสมบัติของมันได้</li>
+<li>อธิบาย regression to the mean และสิ่งที่ <span class="math inline">r^2</span> บอกเรื่องการทำนาย</li>
+<li>รู้ทันกับดักสี่ข้อของ correlation: เห็นแค่เส้นตรง, outlier, confounder และ Simpson’s paradox และใช้ Spearman’s rank correlation ได้</li>
+<li>ทำทั้งหมดนี้ด้วย <code>pandas</code> และ <code>scipy.stats</code></li>
+</ol>
+</section>
+<section id="ชาเพราะคนใชเยอะหรอเปลา" class="level2">
+<h2 class="anchored" data-anchor-id="ชาเพราะคนใชเยอะหรอเปลา">“ช้าเพราะคนใช้เยอะหรือเปล่า”</h2>
+<p>ใน EP01 เราบรรยาย response time ของ API ได้ครบแล้ว ทั้งค่ากลาง การกระจาย และรูปร่าง แต่ในห้องประชุมเช้าวันถัดมา คำถามของทีมเกี่ยวกับตัวแปร <strong>สองตัว</strong> พร้อมกัน: ผู้ใช้ออนไลน์เยอะขึ้นแล้ว latency สูงขึ้นไหม endpoint ไหน error บ่อยกว่า ช่วงไหนของวันที่ระบบช้าที่สุด EP นี้หาเครื่องมือตอบแต่ละคำถาม และที่สำคัญไม่แพ้กันคือเรียนรู้ว่าความสัมพันธ์ที่เห็นบอกอะไรเราได้ และบอกอะไรไม่ได้</p>
+</section>
+<section id="เลอกเครองมอจากประเภทของทงสองตวแปร" class="level2">
+<h2 class="anchored" data-anchor-id="เลอกเครองมอจากประเภทของทงสองตวแปร">เลือกเครื่องมือจากประเภทของทั้งสองตัวแปร</h2>
+<p>เหมือน EP01 ประเภทของตัวแปรเป็นตัวกำหนดเครื่องมือ แต่คราวนี้ต้องดูประเภทของตัวแปร <strong>ทั้งสองตัว</strong> <span class="citation" data-cites="forsyth2018probability">(<a href="../index.html#ref-forsyth2018probability" role="doc-biblioref">Forsyth 2018, บทที่ 2</a>)</span></p>
+<div id="tbl-tools" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-tools-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+ตารางที่&nbsp;6.1: เลือกเครื่องมือสำหรับตัวแปรสองตัว
+</figcaption>
+<div aria-describedby="tbl-tools-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ตัวแปรที่ 1</th>
+<th>ตัวแปรที่ 2</th>
+<th>เครื่องมือ</th>
+<th>คำถามของทีม</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>categorical</td>
+<td>categorical</td>
+<td>ตารางไขว้ (contingency table), heat map</td>
+<td>endpoint ไหน error บ่อยกว่า</td>
+</tr>
+<tr class="even">
+<td>categorical</td>
+<td>ตัวเลข</td>
+<td>box plot วางเทียบกัน (EP01)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>ตัวเลข</td>
+<td>เวลา</td>
+<td>time series</td>
+<td>ช่วงไหนของวันช้าที่สุด</td>
+</tr>
+<tr class="even">
+<td>ตัวเลข</td>
+<td>ตัวเลข</td>
+<td>scatter plot, correlation <span class="math inline">r</span></td>
+<td>latency สูงขึ้นตามจำนวนผู้ใช้ไหม</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="ตารางไขว-จำนวนดบกบสดสวน" class="level2">
+<h2 class="anchored" data-anchor-id="ตารางไขว-จำนวนดบกบสดสวน">ตารางไขว้: จำนวนดิบกับสัดส่วน</h2>
+<p>นับ request ตาม endpoint <strong>และ</strong> status ไปพร้อมกัน จะได้ <strong>ตารางไขว้</strong> (contingency table) แต่ละช่องคือจำนวนครั้งที่คู่นั้นเกิดขึ้น</p>
+<p><strong>กับดัก:</strong> จำนวนดิบปน “error บ่อย” กับ “ถูกเรียกบ่อย” เข้าด้วยกัน ในตัวอย่างของคลิปทฤษฎี <code>/search</code> มี error 500 มากที่สุด (60 ครั้ง) แต่ถูกเรียก 6,000 ครั้ง คิดเป็น <strong>1%</strong> ส่วน <code>/checkout</code> error 30 ครั้งจาก 1,000 ครั้ง คิดเป็น <strong>3%</strong> บ่อยกว่าสามเท่า ต้องเทียบ <strong>สัดส่วนในแต่ละแถว</strong> ไม่ใช่จำนวนดิบ ใน log จำลองของ Lab 1 ก็เกิดแบบเดียวกัน: search มี 500 มากที่สุด (69 ครั้ง) แต่ checkout error <strong>3.02%</strong> ของเวลา ส่วน search แค่ <strong>1.15%</strong></p>
+<p><strong>Heat map</strong> ระบายสีแต่ละช่องตามค่า ทำให้อ่านตารางใหญ่ได้เร็ว แต่ถ้ามีคอลัมน์หนึ่งค่าสูงมาก เช่น status 200 ที่เกือบ 100% สีของคอลัมน์อื่นจะจางจนแยกไม่ออก Lab 1 แสดงให้เห็น แล้วแก้ด้วยการวาดเฉพาะคอลัมน์ error</p>
+</section>
+<section id="time-series-trend-และ-seasonality" class="level2">
+<h2 class="anchored" data-anchor-id="time-series-trend-และ-seasonality">Time series: trend และ seasonality</h2>
+<p>เมื่อตัวแปรหนึ่งเป็นเวลา ให้วาดค่าตามลำดับเวลาเป็นเส้น เรียกว่า <strong>time series</strong> รูปแบบที่วนซ้ำเป็นรอบ เช่น ขึ้นสูงทุกช่วงเที่ยงและช่วงเย็น เรียกว่า <strong>seasonality</strong> ส่วนการขึ้นหรือลงช้า ๆ ในช่วงยาว เช่น traffic ที่โตขึ้นทุกเดือน เรียกว่า <strong>trend</strong></p>
+<p>วาดจำนวนผู้ใช้ลงบนภาพเดียวกัน (ใช้แกน y ที่สอง) จะเห็นยอดของสองเส้นตรงกัน ภาพนี้ทำให้เรา <strong>สงสัย</strong> ว่าสองตัวแปรสัมพันธ์กัน แต่ยังไม่บอกว่าแน่นแค่ไหน เครื่องมือถัดไปตอบคำถามนั้น</p>
+</section>
+<section id="scatter-plot-สสงทตองด" class="level2">
+<h2 class="anchored" data-anchor-id="scatter-plot-สสงทตองด">Scatter plot: สี่สิ่งที่ต้องดู</h2>
+<p>เมื่อตัวแปรเป็นตัวเลขทั้งคู่ เครื่องมือแรกคือ <strong>scatter plot</strong> เสมอ: ข้อมูลหนึ่งชิ้นคือจุดหนึ่งจุด <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014, หมวด 7.1</a>)</span> ให้ดูสี่อย่าง</p>
+<ol type="1">
+<li><strong>ทิศทาง:</strong> เมื่อ <span class="math inline">x</span> เพิ่ม <span class="math inline">y</span> มีแนวโน้มเพิ่ม (บวก) ลด (ลบ) หรือไม่มีแนวโน้ม</li>
+<li><strong>ความแน่น:</strong> จุดเกาะเป็นเส้น หรือกระจายเป็นก้อนเมฆ</li>
+<li><strong>รูปแบบ:</strong> แนวโน้มเป็นเส้นตรง หรือโค้ง</li>
+<li><strong>สิ่งผิดปกติ:</strong> จุดที่อยู่ไกลจากกลุ่ม หรือจุดที่แยกเป็นกลุ่ม ๆ</li>
+</ol>
+<p>เมื่อมีจุดเป็นพัน จุดจะทับกันเป็นก้อนทึบ ให้ทำจุดโปร่งแสง (<code>alpha</code>) และระบายสีแยกตามกลุ่ม (แต่ละ endpoint) เพราะความสัมพันธ์ภายในกลุ่มอาจต่างจากภาพรวมมาก</p>
+</section>
+<section id="ออกแบบตวเลข-correlation-coefficient" class="level2">
+<h2 class="anchored" data-anchor-id="ออกแบบตวเลข-correlation-coefficient">ออกแบบตัวเลข: correlation coefficient</h2>
+<p>บางครั้งเราอยากได้ตัวเลขตัวเดียวไว้รายงานหรือเปรียบเทียบ ลองออกแบบเอง เปลี่ยนตัวแปรทั้งสองเป็น <strong>z-score</strong> (EP01) หน่วยจะหายไปและจุดศูนย์กลางอยู่ที่ <span class="math inline">(0, 0)</span> เส้นศูนย์สองเส้นแบ่งระนาบเป็นสี่มุม ถ้าความสัมพันธ์เป็นบวก จุดมักอยู่สูงคู่สูงหรือต่ำคู่ต่ำ ผลคูณ <span class="math inline">z_x z_y</span> จึงเป็นบวกเป็นส่วนใหญ่ ถ้าเป็นลบ ผลคูณจะเป็นลบเป็นส่วนใหญ่ ถ้าไม่สัมพันธ์กัน ผลคูณจะหักล้างกัน ให้ทุกจุดโหวตด้วยผลคูณของตัวเอง แล้วหาค่าเฉลี่ยของโหวต</p>
+<p><span class="math display">r = \frac{1}{N}\sum_{i=1}^{N} z_{x,i}\, z_{y,i}, \qquad z_{x,i} = \frac{x_i - \bar{x}}{\sigma_x}</span></p>
+<p>นี่คือ <strong>Pearson’s correlation coefficient</strong> <span class="math inline">r</span> <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014, หมวด 7.3–7.5</a>)</span></p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TB
+  A["x และ y"] --&gt; Z["z-score&lt;br/&gt;ไม่มีหน่วย ศูนย์กลางที่ 0"]
+  Z --&gt; P["ผลคูณหนึ่งค่าต่อจุด&lt;br/&gt;z_x · z_y"]
+  P --&gt; R["ค่าเฉลี่ยของผลคูณ = r"]
+</pre>
+</div>
+<p></p><figcaption> จากตัวแปรสองตัวสู่ r</figcaption> </figure><p></p>
+</div>
+</div>
+</div>
+<p><strong>ตัวอย่างคำนวณ:</strong> ห้าช่วงเวลา จำนวนผู้ใช้ (ร้อยคน) <span class="math inline">x = 1, 2, 3, 4, 5</span> และ latency (ms) <span class="math inline">y = 50, 70, 60, 90, 80</span> ค่าเฉลี่ยคือ 3 และ 70 std คือ <span class="math inline">\sqrt{2}</span> และ <span class="math inline">\sqrt{200}</span> ผลคูณของ z-score คือ <span class="math inline">2, 0, 0, 1, 1</span> รวมได้ 4 จึงได้ <span class="math inline">r = 4/5 = 0.8</span> Lab 2 เขียนเป็นฟังก์ชันบรรทัดเดียวแล้วได้ 0.8 ตรงกับ <code>numpy</code> ทุกหลัก</p>
+</section>
+<section id="สมบตของ-r" class="level2">
+<h2 class="anchored" data-anchor-id="สมบตของ-r">สมบัติของ r</h2>
+<ul>
+<li><strong>มีขอบเขต:</strong> <span class="math inline">-1 \le r \le 1</span> และ <span class="math inline">r = \pm 1</span> ก็ต่อเมื่อทุกจุดอยู่บนเส้นตรงเส้นเดียว ยิ่งใกล้ 0 จุดยิ่งกระจายเป็นก้อนกลม</li>
+<li><strong>สมมาตร:</strong> correlation ของ <span class="math inline">x</span> กับ <span class="math inline">y</span> เท่ากับของ <span class="math inline">y</span> กับ <span class="math inline">x</span></li>
+<li><strong>ไม่ขึ้นกับหน่วย:</strong> เปลี่ยนหน่วยหรือบวกค่าคงที่ <span class="math inline">r</span> ไม่เปลี่ยน เพราะ z-score ตัดหน่วยออกไปแล้ว คูณด้วยจำนวนลบจะกลับเครื่องหมาย Lab 2 ตรวจแล้ว: <span class="math inline">r = 0.1674</span> ทั้งหน่วยมิลลิวินาที วินาทีบวก 5 และผู้ใช้คูณ 100 ส่วนใส่เครื่องหมายลบได้ <span class="math inline">-0.1674</span></li>
+</ul>
+</section>
+<section id="r-กบการทำนาย" class="level2">
+<h2 class="anchored" data-anchor-id="r-กบการทำนาย">r กับการทำนาย</h2>
+<p>สมมติเราทำนาย <span class="math inline">z_y</span> จาก <span class="math inline">z_x</span> ด้วยเส้นตรง <span class="math inline">\hat{z}_y = a\, z_x</span> ถ้าวัดด้วย mean squared error ความชันที่ดีที่สุดคือ <span class="math inline">a = r</span> พอดี และ error ที่เหลือคือ <span class="math inline">1 - r^2</span></p>
+<ul>
+<li><strong>Regression to the mean:</strong> เพราะ <span class="math inline">|r| \le 1</span> ค่าที่ทำนายจึงใกล้ค่าเฉลี่ยกว่าเสมอ ช่วงที่ผู้ใช้มากกว่าเฉลี่ย 2 std และ <span class="math inline">r = 0.8</span> ควรทายว่า latency สูงกว่าเฉลี่ยแค่ <span class="math inline">1.6</span> std ไม่ใช่ 2</li>
+<li><strong><span class="math inline">r^2</span></strong> คือสัดส่วนของ variance ของ <span class="math inline">y</span> ที่เส้นตรงของ <span class="math inline">x</span> อธิบายได้: <span class="math inline">r = 0.8</span> อธิบายได้ 64% แต่ <span class="math inline">r = 0.3</span> ที่ฟังดูพอใช้ได้ อธิบายได้แค่ 9%</li>
+</ul>
+<p>Lab 2 ตรวจทั้งสองข้อกับข้อมูลรายนาที: <span class="math inline">r = 0.81</span> ความชันที่ดีที่สุดจากสองพันหนึ่งค่าคือ 0.81 พอดี และ error ต่ำสุด <strong>0.3437</strong> เท่ากับ <span class="math inline">1 - r^2</span></p>
+</section>
+<section id="กบดกสขอ" class="level2">
+<h2 class="anchored" data-anchor-id="กบดกสขอ">กับดักสี่ข้อ</h2>
+<section id="r-เหนแคเสนตรง" class="level3">
+<h3 class="anchored" data-anchor-id="r-เหนแคเสนตรง">1. r เห็นแค่เส้นตรง</h3>
+<p>thread pool ที่เล็กเกินไปทำให้ request ต่อคิว ที่ใหญ่เกินไปทำให้ thread แย่งทรัพยากรกัน latency เทียบกับขนาด pool จึงเป็น <strong>รูปตัว U</strong> ความสัมพันธ์ชัดมาก แต่ <span class="math inline">r \approx 0</span> เพราะครึ่งซ้ายที่ลดลงกับครึ่งขวาที่เพิ่มขึ้นหักล้างกัน ตัวอย่างที่ง่ายที่สุด: <span class="math inline">y = x^2</span> เมื่อ <span class="math inline">x = -2, \dots, 2</span> ได้ <span class="math inline">r = 0</span> พอดี <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014, หมวด 7.6</a>)</span> <span class="math inline">r</span> ใกล้ 0 แปลว่า <strong>ไม่มีความสัมพันธ์แบบเส้นตรง</strong> ไม่ใช่ไม่มีความสัมพันธ์</p>
+</section>
+<section id="outlier-จดเดยว" class="level3">
+<h3 class="anchored" data-anchor-id="outlier-จดเดยว">2. Outlier จุดเดียว</h3>
+<p><span class="math inline">r</span> สร้างจาก mean และ std ซึ่งไวต่อ outlier (EP01) เจ็ดจุดที่ไม่สัมพันธ์กันได้ <span class="math inline">r \approx -0.04</span> เพิ่มจุดไกล ๆ <span class="math inline">(30, 30)</span> เข้าไปจุดเดียว <span class="math inline">r</span> กระโดดเป็น <span class="math inline">0.95</span> <strong>Spearman’s rank correlation</strong> เปลี่ยนค่าเป็นอันดับก่อน แล้วคำนวณ <span class="math inline">r</span> บนอันดับ จุดจะไกลแค่ไหนก็เป็นแค่อันดับสุดท้าย ข้อมูลชุดนี้ Spearman ได้แค่ <span class="math inline">0.31</span> และข้อมูลที่เพิ่มขึ้นตามกันแต่ไม่เป็นเส้นตรง (<span class="math inline">y = 1, 2, 3, 4, 100</span>) Spearman ได้ 1 พอดี ส่วน Pearson ได้แค่ <span class="math inline">0.72</span> <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014, หมวด 7.7</a>)</span></p>
+</section>
+<section id="correlation-ไมใช-causation" class="level3">
+<h3 class="anchored" data-anchor-id="correlation-ไมใช-causation">3. Correlation ไม่ใช่ causation</h3>
+<p>จำนวนบรรทัด log ต่อนาทีสัมพันธ์กับ latency สูงมาก แปลว่า “เขียน log น้อยลงแล้วระบบจะเร็วขึ้น” หรือเปล่า ทั้งสองอย่างอาจมาจาก traffic: ผู้ใช้มากขึ้น request ก็มากขึ้น log ก็มากขึ้น และระบบก็ช้าลง ตัวแปรที่สามที่เป็นเหตุของทั้งคู่เรียกว่า <strong>confounder</strong> เมื่อ <span class="math inline">x</span> กับ <span class="math inline">y</span> สัมพันธ์กัน มีคำอธิบายอย่างน้อยสี่แบบ: <span class="math inline">x</span> เป็นเหตุของ <span class="math inline">y</span>, <span class="math inline">y</span> เป็นเหตุของ <span class="math inline">x</span>, ตัวแปรที่สามเป็นเหตุของทั้งคู่ หรือเป็นเพราะบังเอิญ ถ้ารู้จัก confounder และวัดไว้แล้ว ให้ตรึงมันไว้: แบ่งข้อมูลเป็นกลุ่มที่ traffic ใกล้เคียงกัน แล้วดู <span class="math inline">r</span> ภายในแต่ละกลุ่ม แต่ confounder ที่ไม่มีใครวัดไว้ก็ยังซ่อนอยู่ได้เสมอ วิธีที่หนักแน่นที่สุดคือการทดลองแบบสุ่ม (EP24)</p>
+</section>
+<section id="simpsons-paradox" class="level3">
+<h3 class="anchored" data-anchor-id="simpsons-paradox">4. Simpson’s paradox</h3>
+<p>เซิร์ฟเวอร์สองเวอร์ชัน วัดด้วยสัดส่วนของ request ที่ตอบทันเวลา</p>
+<div id="tbl-simpson" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-simpson-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+ตารางที่&nbsp;6.2: A ชนะทั้งสองกลุ่ม แต่แพ้เมื่อรวม
+</figcaption>
+<div aria-describedby="tbl-simpson-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>เวอร์ชัน</th>
+<th>เบา</th>
+<th>หนัก</th>
+<th>รวม</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>90/100 = <strong>90%</strong></td>
+<td>300/500 = <strong>60%</strong></td>
+<td>390/600 = 65%</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>400/500 = 80%</td>
+<td>50/100 = 50%</td>
+<td>450/600 = <strong>75%</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>A ดีกว่าทั้ง request เบาและหนัก แต่แพ้เมื่อรวม เพราะ A ได้ request หนัก 500 ครั้งจาก 600 ประเภทของ request จึงเป็น confounder อีกตัว เมื่อข้อมูลแบ่งเป็นกลุ่มที่ขนาดต่างกัน ต้องดู <strong>ภายในแต่ละกลุ่ม</strong> ด้วยเสมอ และการตัดสินว่าจะเชื่อภาพไหนขึ้นกับความเข้าใจกลไกที่สร้างข้อมูล</p>
+</section>
+</section>
+<section id="ผลจาก-lab" class="level2">
+<h2 class="anchored" data-anchor-id="ผลจาก-lab">ผลจาก lab</h2>
+<blockquote class="blockquote">
+<p><strong>Lab 1 — ตารางและเวลา:</strong> traffic จำลองหนึ่งวัน (ตารางรายนาทีกับ request หนึ่งหมื่นรายการ seed คงที่) <code>pd.crosstab</code> บอกว่า search มี 500 มากที่สุด (<strong>69</strong> ครั้ง) แต่ใส่ <code>normalize="index"</code> แล้ว checkout error <strong>3.02%</strong> ส่วน search <strong>1.15%</strong> heat map มีคอลัมน์ 200 กลบคอลัมน์อื่น กราฟแท่งของ 404 กับ 500 เห็น 500 ของ checkout และ 404 ของ login ชัด time series ที่ใช้ <code>twinx</code> แสดง latency กับจำนวนผู้ใช้ขึ้นสูงพร้อมกัน ชั่วโมงที่ช้าที่สุดคือ <strong>20:00</strong> (235.5 ms) เร็วที่สุดคือ <strong>8:00</strong> (136.4 ms)</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 2 — Scatter และ r ด้วยมือ:</strong> <code>corr</code> ที่เขียนเอง (ค่าเฉลี่ยของผลคูณ z-score) ได้ผลคูณ 2, 0, 0, 1, 1 และ <span class="math inline">r = 0.8</span> เท่ากับ <code>np.corrcoef</code> กับ request หนึ่งหมื่นรายการได้ <span class="math inline">r = 0.1674</span> ทุกหน่วย พอใส่ <code>alpha</code> และแยกสีตาม endpoint scatter แสดงสามแถบ <span class="math inline">r</span> ภายใน endpoint ราว <strong>0.25–0.3</strong> สูงกว่า <span class="math inline">r</span> รวม <strong>0.167</strong> ข้อมูลรายนาทีได้ <span class="math inline">r = 0.81</span> ความชันที่ดีที่สุดเท่ากับ <span class="math inline">r</span> พอดี และ error ต่ำสุด <strong>0.3437</strong> <span class="math inline">= 1 - r^2</span></p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 3 — กับดักของ correlation:</strong> <span class="math inline">y = x^2</span> ได้ <span class="math inline">r = 0</span> thread pool รูปตัว U ได้ <strong>0.009</strong> outlier จุดเดียวทำให้ <span class="math inline">r</span> เปลี่ยนจาก <strong>−0.04</strong> เป็น <strong>0.95</strong> log กับ latency รายนาทีได้ $r = $ <strong>0.779</strong> แต่ภายใน 12 กลุ่มที่ traffic ใกล้เคียงกัน (<code>pd.qcut</code>) เฉลี่ยเหลือแค่ <strong>0.07</strong> traffic คือ confounder Simpson: A ชนะ 90 ต่อ 80 และ 60 ต่อ 50 แต่แพ้เมื่อรวม <strong>65 ต่อ 75%</strong></p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 4 — ทำซ้ำด้วย pandas และ SciPy:</strong> <code>Series.corr</code> ได้ <strong>0.1674</strong> เท่ากับของเรา (pandas หารด้วย <span class="math inline">N - 1</span> ซึ่งตัดกันเองใน <span class="math inline">r</span>) <code>df.corr()</code> ได้ทุกคู่: payload กับ latency ได้ <strong>0.551</strong> เมื่อรวม แต่เกือบ 0 ภายในแต่ละ endpoint endpoint จึงเป็น confounder <code>stats.pearsonr</code> ได้ <strong>0.8101</strong> กับข้อมูลรายนาที <code>stats.spearmanr</code> กับข้อมูล outlier ได้ <strong>0.31</strong> (Pearson 0.95) ซึ่งก็คือ <code>corr</code> ของเราบน <code>rank()</code> และข้อมูลที่เรียงตามกันแต่ไม่เป็นเส้นตรงได้ Spearman <strong>1</strong> กับ Pearson <strong>0.72</strong></p>
+</blockquote>
+</section>
+<section id="lab" class="level2">
+<h2 class="anchored" data-anchor-id="lab">Lab</h2>
+<div id="tbl-labs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+ตารางที่&nbsp;6.3: Notebook ของ EP02 (ตรึงเวอร์ชัน: numpy 2.5.4, pandas 3.1.1, matplotlib 3.11.2, scipy 1.18.1)
+</figcaption>
+<div aria-describedby="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Lab</th>
+<th>📖 อ่านบนเว็บ</th>
+<th>✏️ Starter</th>
+<th>✅ เฉลย</th>
+<th>🇬🇧 English</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lab 1 — ตารางและเวลา</td>
+<td><a href="../ep02-relationships/ep02-lab1-tables-and-time.html">เฉลย + output</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab1-tables-and-time.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab1-tables-and-time.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab1-tables-and-time.en.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab1-tables-and-time.en.ipynb">solution</a></td>
+</tr>
+<tr class="even">
+<td>Lab 2 — Scatter และ r ด้วยมือ</td>
+<td><a href="../ep02-relationships/ep02-lab2-scatter-and-r.html">เฉลย + output</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab2-scatter-and-r.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab2-scatter-and-r.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab2-scatter-and-r.en.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab2-scatter-and-r.en.ipynb">solution</a></td>
+</tr>
+<tr class="odd">
+<td>Lab 3 — กับดักของ correlation</td>
+<td><a href="../ep02-relationships/ep02-lab3-correlation-traps.html">เฉลย + output</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab3-correlation-traps.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab3-correlation-traps.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab3-correlation-traps.en.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab3-correlation-traps.en.ipynb">solution</a></td>
+</tr>
+<tr class="even">
+<td>Lab 4 — ทำซ้ำด้วย pandas และ SciPy</td>
+<td><a href="../ep02-relationships/ep02-lab4-pandas-scipy.html">เฉลย + output</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab4-pandas-scipy.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab4-pandas-scipy.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab4-pandas-scipy.en.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/Ratchainant/stats-cs-students/blob/main/ep02-relationships/ep02-lab4-pandas-scipy.en.ipynb">solution</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>ข้อมูลทั้งหมดจำลองด้วย seed คงที่ ผลลัพธ์ทั้งหมดข้างบนมาจากการรันจริง</p>
+</section>
+<section id="คำถามทบทวน" class="level2">
+<h2 class="anchored" data-anchor-id="คำถามทบทวน">คำถามทบทวน</h2>
+<ol type="1">
+<li>search มี error 500 มากที่สุด แต่ checkout error บ่อยกว่า ทั้งสองข้อเป็นจริงพร้อมกันได้อย่างไร และควรใช้ตัวเลขไหนตัดสินว่าจะแก้อะไรก่อน</li>
+<li>ทำไม heat map ของตารางไขว้อาจซ่อนช่องที่เราสนใจ</li>
+<li>คำนวณ <span class="math inline">r</span> ด้วยมือเมื่อ <span class="math inline">x = 1, 2, 3</span> และ <span class="math inline">y = 2, 6, 4</span></li>
+<li>เปลี่ยน latency จากมิลลิวินาทีเป็นวินาที <span class="math inline">r</span> จะเป็นอย่างไร แล้วถ้าคูณจำนวนผู้ใช้ด้วย <span class="math inline">-1</span> ล่ะ</li>
+<li><span class="math inline">r = 0.8</span> ระหว่างจำนวนผู้ใช้กับ latency ในช่วงที่ผู้ใช้ต่ำกว่าเฉลี่ย 1 std ควรทาย z-score ของ latency เท่าไร และเส้นตรงอธิบาย variance ของ latency ได้กี่เปอร์เซ็นต์</li>
+<li>ความสัมพันธ์รูปตัว U ได้ <span class="math inline">r \approx 0</span> เพราะอะไร</li>
+<li>log กับ latency ได้ <span class="math inline">r = 0.779</span> แต่ภายในกลุ่มที่ traffic ใกล้เคียงกันเหลือราว 0.07 ข้อนี้บอกอะไร และอะไรที่เรายังสรุปไม่ได้</li>
+<li>อธิบายว่าเวอร์ชัน A ชนะ B ทุกกลุ่ม แต่แพ้เมื่อรวมได้อย่างไร</li>
+</ol>
+</section>
+<section id="อานเพมเตม" class="level2">
+<h2 class="anchored" data-anchor-id="อานเพมเตม">อ่านเพิ่มเติม</h2>
+<ul>
+<li><strong>Think Stats</strong> บทที่ 7 (scatter plot, correlation, Spearman, correlation กับ causation) — อ่านฟรี CC BY-NC-SA 4.0 <span class="citation" data-cites="downey2014thinkstats">(<a href="../index.html#ref-downey2014thinkstats" role="doc-biblioref">Downey 2014</a>)</span></li>
+<li><strong>Probability and Statistics for Computer Science</strong> บทที่ 2 (looking at relationships) <span class="citation" data-cites="forsyth2018probability">(<a href="../index.html#ref-forsyth2018probability" role="doc-biblioref">Forsyth 2018</a>)</span></li>
+</ul>
+</section>
+<section id="อางอง" class="level2">
+<h2 class="anchored" data-anchor-id="อางอง">อ้างอิง</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-downey2014thinkstats" class="csl-entry" role="listitem">
+Downey, Allen B. 2014. <em>Think Stats: Exploratory Data Analysis</em>. 2nd พิมพ์ครั้งที่. O’Reilly Media. <a href="https://greenteapress.com/thinkstats2/">https://greenteapress.com/thinkstats2/</a>.
+</div>
+<div id="ref-forsyth2018probability" class="csl-entry" role="listitem">
+Forsyth, David. 2018. <em>Probability and Statistics for Computer Science</em>. Springer. <a href="https://doi.org/10.1007/978-3-319-64410-3">https://doi.org/10.1007/978-3-319-64410-3</a>.
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<!-- Language switch: the Thai book is at the site root, the English book at /en/ with the same page paths. -->
+<style>
+  .lang-switch { display: inline-block; margin: .4rem 0 .2rem; padding: .15rem .6rem; border: 1px solid var(--bs-border-color, #dee2e6);
+                 border-radius: 999px; font-size: .85rem; text-decoration: none; }
+  .lang-switch:hover { background: var(--bs-tertiary-bg, #f1f3f5); }
+</style>
+<script>
+(function () {
+  var lib = document.querySelector('script[src*="site_libs/"], link[href*="site_libs/"]');
+  if (!lib) return;
+  var root = (lib.src || lib.href).split('site_libs/')[0];          // …/agentic-ai-students/  or  …/en/
+  var isEn = /\/en\/$/.test(root);
+  var page = location.href.split('#')[0].slice(root.length);        // ch19/19-1-workflow-patterns/index.html
+  var other = isEn ? root.replace(/en\/$/, '') + page : root + 'en/' + page;
+  var a = document.createElement('a');
+  a.className = 'lang-switch';
+  a.href = other;
+  a.lang = isEn ? 'th' : 'en';
+  a.textContent = isEn ? '🇹🇭 ภาษาไทย' : '🇬🇧 English';
+  var spot = document.querySelector('.sidebar-header') || document.querySelector('#title-block-header') || document.body;
+  spot.appendChild(a);
+  // A page that exists in one language only (e.g. the Thai coding demo) → link to the other book's home.
+  fetch(other, { method: 'HEAD' }).then(function (r) {
+    if (!r.ok) a.href = isEn ? root.replace(/en\/$/, '') : root + 'en/';
+  }).catch(function () {});
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../ep01-describing-data/ep01-lab4-pandas-scipy.html" class="pagination-link" aria-label="Lab 4 — The Same with pandas and SciPy">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Lab 4 — The Same with pandas and SciPy</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../ep02-relationships/ep02-lab1-tables-and-time.html" class="pagination-link" aria-label="Lab 1 — Tables and Time">
+        <span class="nav-page-text"><span class="chapter-title">Lab 1 — Tables and Time</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "สถิติสำหรับวิทยาการคอมพิวเตอร์",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยปัญหาจากงาน CS แล้วค่อยๆ สร้างแนวคิดก่อนถึงสูตร\n\n\n💻\nLab — เขียน Python ทีละบรรทัดใน Jupyter ตรวจทุกสูตรด้วย simulation พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีสูตร ตัวอย่าง ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยปัญหาจากงาน CS แล้วค่อยๆ สร้างแนวคิดก่อนถึงสูตร\n\n\n💻\nLab — เขียน Python ทีละบรรทัดใน Jupyter ตรวจทุกสูตรด้วย simulation พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีสูตร ตัวอย่าง ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP02 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "สถิติสำหรับวิทยาการคอมพิวเตอร์",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nหนึ่งตอนคือหนึ่งหัวข้อ ผู้สอนแต่ละท่านเลือกเองว่าคาบไหนเรียนตอนไหน ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\n1 สถิติเชิงพรรณนา ข้อมูลกองนี้บอกอะไรเรา\n\n\nEP01\nข้อมูลและการบรรยายข้อมูล พร้อมเรียน ▶ ประเภทตัวแปร · mean/median · std · p99 · box plot · z-score\n\n\nEP02\nความสัมพันธ์ระหว่างตัวแปร เร็วๆ นี้ scatter plot · correlation · correlation ≠ causation\n\n\n\n\n2 ความน่าจะเป็น จะพูดถึงความไม่แน่นอนให้แม่นยำได้อย่างไร\n\n\nEP03\nพื้นฐานความน่าจะเป็นและการนับ เร็วๆ นี้ sample space · event · axiom · การนับ\n\n\nEP04\nความน่าจะเป็นแบบมีเงื่อนไขและ Bayes เร็วๆ นี้ independence · Bayes’ rule · spam filter\n\n\nEP05\nตัวแปรสุ่มและค่าคาดหมาย เร็วๆ นี้ PMF · CDF · expectation · variance\n\n\n\n\n3 การแจกแจงความน่าจะเป็น จากปัญหารอบตัว สู่ distribution ทีละตัว\n\n\nEP06\nBernoulli เร็วๆ นี้ ผลแบบสองทางหนึ่งครั้ง · packet ถึงหรือไม่ถึง\n\n\nEP07\nBinomial เร็วๆ นี้ นับความสำเร็จใน n ครั้ง · bit error\n\n\nEP08\nCategorical และ Multinomial เร็วๆ นี้ มากกว่าสองหมวด · HTTP status\n\n\nEP09\nGeometric เร็วๆ นี้ retry จนสำเร็จครั้งแรก\n\n\nEP10\nNegative Binomial เร็วๆ นี้ รอจนสำเร็จครบ r ครั้ง · replica\n\n\nEP11\nHypergeometric เร็วๆ นี้ สุ่มแบบไม่ใส่คืน · QA\n\n\nEP12\nPoisson เร็วๆ นี้ นับเหตุการณ์ในช่วงเวลา · request ต่อวินาที\n\n\nEP13\nUniform (ต่อเนื่อง) เร็วๆ นี้ ตัวแปรสุ่มต่อเนื่อง · random number\n\n\nEP14\nExponential เร็วๆ นี้ เวลารอเหตุการณ์ถัดไป\n\n\nEP15\nGamma เร็วๆ นี้ เวลารอจนครบ k เหตุการณ์\n\n\nEP16\nNormal เร็วๆ นี้ ผลรวมของสิ่งเล็กๆ · กล่องเสริม Pareto\n\n\nEP17\nChi-square เร็วๆ นี้ ผลรวมของ Normal ยกกำลังสอง · hash\n\n\nEP18\nBeta เร็วๆ นี้ distribution ของความน่าจะเป็น\n\n\nEP19\nการแจกแจงร่วมและ covariance เร็วๆ นี้ joint · marginal · conditional · covariance\n\n\nEP20\nอสมการและทฤษฎีบทลิมิต เร็วๆ นี้ Markov · Chebyshev · LLN · CLT\n\n\nEP21\nMarkov chains เร็วๆ นี้ สถานะ · transition · stationary distribution\n\n\n\n\n4 สถิติเชิงอนุมาน จากตัวอย่าง จะสรุปถึงประชากรได้อย่างไร\n\n\nEP22\nตัวอย่างและประชากร เร็วๆ นี้ standard error · confidence interval · Student’s t\n\n\nEP23\nการทดสอบสมมติฐาน เร็วๆ นี้ p-value · t-test · chi-square test\n\n\nEP24\nการออกแบบการทดลอง เร็วๆ นี้ A/B testing · randomization · ANOVA · F\n\n\nEP25\nการประมาณโมเดลจากข้อมูล เร็วๆ นี้ MLE · Bayesian inference · bootstrap",
+    "text": "เส้นทางการเรียน\nหนึ่งตอนคือหนึ่งหัวข้อ ผู้สอนแต่ละท่านเลือกเองว่าคาบไหนเรียนตอนไหน ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\n1 สถิติเชิงพรรณนา ข้อมูลกองนี้บอกอะไรเรา\n\n\nEP01\nข้อมูลและการบรรยายข้อมูล พร้อมเรียน ▶ ประเภทตัวแปร · mean/median · std · p99 · box plot · z-score\n\n\nEP02\nความสัมพันธ์ระหว่างตัวแปร พร้อมเรียน ▶ ตารางไขว้ · time series · scatter plot · r · correlation ≠ causation\n\n\n\n\n2 ความน่าจะเป็น จะพูดถึงความไม่แน่นอนให้แม่นยำได้อย่างไร\n\n\nEP03\nพื้นฐานความน่าจะเป็นและการนับ เร็วๆ นี้ sample space · event · axiom · การนับ\n\n\nEP04\nความน่าจะเป็นแบบมีเงื่อนไขและ Bayes เร็วๆ นี้ independence · Bayes’ rule · spam filter\n\n\nEP05\nตัวแปรสุ่มและค่าคาดหมาย เร็วๆ นี้ PMF · CDF · expectation · variance\n\n\n\n\n3 การแจกแจงความน่าจะเป็น จากปัญหารอบตัว สู่ distribution ทีละตัว\n\n\nEP06\nBernoulli เร็วๆ นี้ ผลแบบสองทางหนึ่งครั้ง · packet ถึงหรือไม่ถึง\n\n\nEP07\nBinomial เร็วๆ นี้ นับความสำเร็จใน n ครั้ง · bit error\n\n\nEP08\nCategorical และ Multinomial เร็วๆ นี้ มากกว่าสองหมวด · HTTP status\n\n\nEP09\nGeometric เร็วๆ นี้ retry จนสำเร็จครั้งแรก\n\n\nEP10\nNegative Binomial เร็วๆ นี้ รอจนสำเร็จครบ r ครั้ง · replica\n\n\nEP11\nHypergeometric เร็วๆ นี้ สุ่มแบบไม่ใส่คืน · QA\n\n\nEP12\nPoisson เร็วๆ นี้ นับเหตุการณ์ในช่วงเวลา · request ต่อวินาที\n\n\nEP13\nUniform (ต่อเนื่อง) เร็วๆ นี้ ตัวแปรสุ่มต่อเนื่อง · random number\n\n\nEP14\nExponential เร็วๆ นี้ เวลารอเหตุการณ์ถัดไป\n\n\nEP15\nGamma เร็วๆ นี้ เวลารอจนครบ k เหตุการณ์\n\n\nEP16\nNormal เร็วๆ นี้ ผลรวมของสิ่งเล็กๆ · กล่องเสริม Pareto\n\n\nEP17\nChi-square เร็วๆ นี้ ผลรวมของ Normal ยกกำลังสอง · hash\n\n\nEP18\nBeta เร็วๆ นี้ distribution ของความน่าจะเป็น\n\n\nEP19\nการแจกแจงร่วมและ covariance เร็วๆ นี้ joint · marginal · conditional · covariance\n\n\nEP20\nอสมการและทฤษฎีบทลิมิต เร็วๆ นี้ Markov · Chebyshev · LLN · CLT\n\n\nEP21\nMarkov chains เร็วๆ นี้ สถานะ · transition · stationary distribution\n\n\n\n\n4 สถิติเชิงอนุมาน จากตัวอย่าง จะสรุปถึงประชากรได้อย่างไร\n\n\nEP22\nตัวอย่างและประชากร เร็วๆ นี้ standard error · confidence interval · Student’s t\n\n\nEP23\nการทดสอบสมมติฐาน เร็วๆ นี้ p-value · t-test · chi-square test\n\n\nEP24\nการออกแบบการทดลอง เร็วๆ นี้ A/B testing · randomization · ANOVA · F\n\n\nEP25\nการประมาณโมเดลจากข้อมูล เร็วๆ นี้ MLE · Bayesian inference · bootstrap",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -563,6 +563,468 @@
     "crumbs": [
       "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html",
+    "href": "ep02-relationships/index.html",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้วผู้เรียนจะ",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#จดประสงคการเรยนร",
+    "href": "ep02-relationships/index.html#จดประสงคการเรยนร",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "",
+    "text": "เลือกเครื่องมือสำหรับตัวแปรคู่หนึ่งจากประเภทของทั้งสองตัว: ตารางไขว้, box plot วางเทียบกัน, time series หรือ scatter plot\nอ่านตารางไขว้ด้วยสัดส่วนในแถวแทนจำนวนดิบ และรู้ว่าเมื่อไร heat map ทำให้เข้าใจผิด\nอธิบาย time series ด้วย trend และ seasonality\nอ่าน scatter plot จากทิศทาง ความแน่น รูปแบบ และสิ่งผิดปกติ\nสร้าง correlation coefficient r จาก z-score คำนวณด้วยมือ และบอกสมบัติของมันได้\nอธิบาย regression to the mean และสิ่งที่ r^2 บอกเรื่องการทำนาย\nรู้ทันกับดักสี่ข้อของ correlation: เห็นแค่เส้นตรง, outlier, confounder และ Simpson’s paradox และใช้ Spearman’s rank correlation ได้\nทำทั้งหมดนี้ด้วย pandas และ scipy.stats",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#ชาเพราะคนใชเยอะหรอเปลา",
+    "href": "ep02-relationships/index.html#ชาเพราะคนใชเยอะหรอเปลา",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "“ช้าเพราะคนใช้เยอะหรือเปล่า”",
+    "text": "“ช้าเพราะคนใช้เยอะหรือเปล่า”\nใน EP01 เราบรรยาย response time ของ API ได้ครบแล้ว ทั้งค่ากลาง การกระจาย และรูปร่าง แต่ในห้องประชุมเช้าวันถัดมา คำถามของทีมเกี่ยวกับตัวแปร สองตัว พร้อมกัน: ผู้ใช้ออนไลน์เยอะขึ้นแล้ว latency สูงขึ้นไหม endpoint ไหน error บ่อยกว่า ช่วงไหนของวันที่ระบบช้าที่สุด EP นี้หาเครื่องมือตอบแต่ละคำถาม และที่สำคัญไม่แพ้กันคือเรียนรู้ว่าความสัมพันธ์ที่เห็นบอกอะไรเราได้ และบอกอะไรไม่ได้",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#เลอกเครองมอจากประเภทของทงสองตวแปร",
+    "href": "ep02-relationships/index.html#เลอกเครองมอจากประเภทของทงสองตวแปร",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "เลือกเครื่องมือจากประเภทของทั้งสองตัวแปร",
+    "text": "เลือกเครื่องมือจากประเภทของทั้งสองตัวแปร\nเหมือน EP01 ประเภทของตัวแปรเป็นตัวกำหนดเครื่องมือ แต่คราวนี้ต้องดูประเภทของตัวแปร ทั้งสองตัว (Forsyth 2018, บทที่ 2)\n\n\n\nตารางที่ 6.1: เลือกเครื่องมือสำหรับตัวแปรสองตัว\n\n\n\n\n\n\n\n\n\n\n\nตัวแปรที่ 1\nตัวแปรที่ 2\nเครื่องมือ\nคำถามของทีม\n\n\n\n\ncategorical\ncategorical\nตารางไขว้ (contingency table), heat map\nendpoint ไหน error บ่อยกว่า\n\n\ncategorical\nตัวเลข\nbox plot วางเทียบกัน (EP01)\n\n\n\nตัวเลข\nเวลา\ntime series\nช่วงไหนของวันช้าที่สุด\n\n\nตัวเลข\nตัวเลข\nscatter plot, correlation r\nlatency สูงขึ้นตามจำนวนผู้ใช้ไหม",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#ตารางไขว-จำนวนดบกบสดสวน",
+    "href": "ep02-relationships/index.html#ตารางไขว-จำนวนดบกบสดสวน",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "ตารางไขว้: จำนวนดิบกับสัดส่วน",
+    "text": "ตารางไขว้: จำนวนดิบกับสัดส่วน\nนับ request ตาม endpoint และ status ไปพร้อมกัน จะได้ ตารางไขว้ (contingency table) แต่ละช่องคือจำนวนครั้งที่คู่นั้นเกิดขึ้น\nกับดัก: จำนวนดิบปน “error บ่อย” กับ “ถูกเรียกบ่อย” เข้าด้วยกัน ในตัวอย่างของคลิปทฤษฎี /search มี error 500 มากที่สุด (60 ครั้ง) แต่ถูกเรียก 6,000 ครั้ง คิดเป็น 1% ส่วน /checkout error 30 ครั้งจาก 1,000 ครั้ง คิดเป็น 3% บ่อยกว่าสามเท่า ต้องเทียบ สัดส่วนในแต่ละแถว ไม่ใช่จำนวนดิบ ใน log จำลองของ Lab 1 ก็เกิดแบบเดียวกัน: search มี 500 มากที่สุด (69 ครั้ง) แต่ checkout error 3.02% ของเวลา ส่วน search แค่ 1.15%\nHeat map ระบายสีแต่ละช่องตามค่า ทำให้อ่านตารางใหญ่ได้เร็ว แต่ถ้ามีคอลัมน์หนึ่งค่าสูงมาก เช่น status 200 ที่เกือบ 100% สีของคอลัมน์อื่นจะจางจนแยกไม่ออก Lab 1 แสดงให้เห็น แล้วแก้ด้วยการวาดเฉพาะคอลัมน์ error",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#time-series-trend-และ-seasonality",
+    "href": "ep02-relationships/index.html#time-series-trend-และ-seasonality",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "Time series: trend และ seasonality",
+    "text": "Time series: trend และ seasonality\nเมื่อตัวแปรหนึ่งเป็นเวลา ให้วาดค่าตามลำดับเวลาเป็นเส้น เรียกว่า time series รูปแบบที่วนซ้ำเป็นรอบ เช่น ขึ้นสูงทุกช่วงเที่ยงและช่วงเย็น เรียกว่า seasonality ส่วนการขึ้นหรือลงช้า ๆ ในช่วงยาว เช่น traffic ที่โตขึ้นทุกเดือน เรียกว่า trend\nวาดจำนวนผู้ใช้ลงบนภาพเดียวกัน (ใช้แกน y ที่สอง) จะเห็นยอดของสองเส้นตรงกัน ภาพนี้ทำให้เรา สงสัย ว่าสองตัวแปรสัมพันธ์กัน แต่ยังไม่บอกว่าแน่นแค่ไหน เครื่องมือถัดไปตอบคำถามนั้น",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#scatter-plot-สสงทตองด",
+    "href": "ep02-relationships/index.html#scatter-plot-สสงทตองด",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "Scatter plot: สี่สิ่งที่ต้องดู",
+    "text": "Scatter plot: สี่สิ่งที่ต้องดู\nเมื่อตัวแปรเป็นตัวเลขทั้งคู่ เครื่องมือแรกคือ scatter plot เสมอ: ข้อมูลหนึ่งชิ้นคือจุดหนึ่งจุด (Downey 2014, หมวด 7.1) ให้ดูสี่อย่าง\n\nทิศทาง: เมื่อ x เพิ่ม y มีแนวโน้มเพิ่ม (บวก) ลด (ลบ) หรือไม่มีแนวโน้ม\nความแน่น: จุดเกาะเป็นเส้น หรือกระจายเป็นก้อนเมฆ\nรูปแบบ: แนวโน้มเป็นเส้นตรง หรือโค้ง\nสิ่งผิดปกติ: จุดที่อยู่ไกลจากกลุ่ม หรือจุดที่แยกเป็นกลุ่ม ๆ\n\nเมื่อมีจุดเป็นพัน จุดจะทับกันเป็นก้อนทึบ ให้ทำจุดโปร่งแสง (alpha) และระบายสีแยกตามกลุ่ม (แต่ละ endpoint) เพราะความสัมพันธ์ภายในกลุ่มอาจต่างจากภาพรวมมาก",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#ออกแบบตวเลข-correlation-coefficient",
+    "href": "ep02-relationships/index.html#ออกแบบตวเลข-correlation-coefficient",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "ออกแบบตัวเลข: correlation coefficient",
+    "text": "ออกแบบตัวเลข: correlation coefficient\nบางครั้งเราอยากได้ตัวเลขตัวเดียวไว้รายงานหรือเปรียบเทียบ ลองออกแบบเอง เปลี่ยนตัวแปรทั้งสองเป็น z-score (EP01) หน่วยจะหายไปและจุดศูนย์กลางอยู่ที่ (0, 0) เส้นศูนย์สองเส้นแบ่งระนาบเป็นสี่มุม ถ้าความสัมพันธ์เป็นบวก จุดมักอยู่สูงคู่สูงหรือต่ำคู่ต่ำ ผลคูณ z_x z_y จึงเป็นบวกเป็นส่วนใหญ่ ถ้าเป็นลบ ผลคูณจะเป็นลบเป็นส่วนใหญ่ ถ้าไม่สัมพันธ์กัน ผลคูณจะหักล้างกัน ให้ทุกจุดโหวตด้วยผลคูณของตัวเอง แล้วหาค่าเฉลี่ยของโหวต\nr = \\frac{1}{N}\\sum_{i=1}^{N} z_{x,i}\\, z_{y,i}, \\qquad z_{x,i} = \\frac{x_i - \\bar{x}}{\\sigma_x}\nนี่คือ Pearson’s correlation coefficient r (Downey 2014, หมวด 7.3–7.5)\n\n\n\n\n\n\nflowchart TB\n  A[\"x และ y\"] --&gt; Z[\"z-score&lt;br/&gt;ไม่มีหน่วย ศูนย์กลางที่ 0\"]\n  Z --&gt; P[\"ผลคูณหนึ่งค่าต่อจุด&lt;br/&gt;z_x · z_y\"]\n  P --&gt; R[\"ค่าเฉลี่ยของผลคูณ = r\"]\n\n\n จากตัวแปรสองตัวสู่ r \n\n\n\nตัวอย่างคำนวณ: ห้าช่วงเวลา จำนวนผู้ใช้ (ร้อยคน) x = 1, 2, 3, 4, 5 และ latency (ms) y = 50, 70, 60, 90, 80 ค่าเฉลี่ยคือ 3 และ 70 std คือ \\sqrt{2} และ \\sqrt{200} ผลคูณของ z-score คือ 2, 0, 0, 1, 1 รวมได้ 4 จึงได้ r = 4/5 = 0.8 Lab 2 เขียนเป็นฟังก์ชันบรรทัดเดียวแล้วได้ 0.8 ตรงกับ numpy ทุกหลัก",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#สมบตของ-r",
+    "href": "ep02-relationships/index.html#สมบตของ-r",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "สมบัติของ r",
+    "text": "สมบัติของ r\n\nมีขอบเขต: -1 \\le r \\le 1 และ r = \\pm 1 ก็ต่อเมื่อทุกจุดอยู่บนเส้นตรงเส้นเดียว ยิ่งใกล้ 0 จุดยิ่งกระจายเป็นก้อนกลม\nสมมาตร: correlation ของ x กับ y เท่ากับของ y กับ x\nไม่ขึ้นกับหน่วย: เปลี่ยนหน่วยหรือบวกค่าคงที่ r ไม่เปลี่ยน เพราะ z-score ตัดหน่วยออกไปแล้ว คูณด้วยจำนวนลบจะกลับเครื่องหมาย Lab 2 ตรวจแล้ว: r = 0.1674 ทั้งหน่วยมิลลิวินาที วินาทีบวก 5 และผู้ใช้คูณ 100 ส่วนใส่เครื่องหมายลบได้ -0.1674",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#r-กบการทำนาย",
+    "href": "ep02-relationships/index.html#r-กบการทำนาย",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "r กับการทำนาย",
+    "text": "r กับการทำนาย\nสมมติเราทำนาย z_y จาก z_x ด้วยเส้นตรง \\hat{z}_y = a\\, z_x ถ้าวัดด้วย mean squared error ความชันที่ดีที่สุดคือ a = r พอดี และ error ที่เหลือคือ 1 - r^2\n\nRegression to the mean: เพราะ |r| \\le 1 ค่าที่ทำนายจึงใกล้ค่าเฉลี่ยกว่าเสมอ ช่วงที่ผู้ใช้มากกว่าเฉลี่ย 2 std และ r = 0.8 ควรทายว่า latency สูงกว่าเฉลี่ยแค่ 1.6 std ไม่ใช่ 2\nr^2 คือสัดส่วนของ variance ของ y ที่เส้นตรงของ x อธิบายได้: r = 0.8 อธิบายได้ 64% แต่ r = 0.3 ที่ฟังดูพอใช้ได้ อธิบายได้แค่ 9%\n\nLab 2 ตรวจทั้งสองข้อกับข้อมูลรายนาที: r = 0.81 ความชันที่ดีที่สุดจากสองพันหนึ่งค่าคือ 0.81 พอดี และ error ต่ำสุด 0.3437 เท่ากับ 1 - r^2",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#กบดกสขอ",
+    "href": "ep02-relationships/index.html#กบดกสขอ",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "กับดักสี่ข้อ",
+    "text": "กับดักสี่ข้อ\n\n1. r เห็นแค่เส้นตรง\nthread pool ที่เล็กเกินไปทำให้ request ต่อคิว ที่ใหญ่เกินไปทำให้ thread แย่งทรัพยากรกัน latency เทียบกับขนาด pool จึงเป็น รูปตัว U ความสัมพันธ์ชัดมาก แต่ r \\approx 0 เพราะครึ่งซ้ายที่ลดลงกับครึ่งขวาที่เพิ่มขึ้นหักล้างกัน ตัวอย่างที่ง่ายที่สุด: y = x^2 เมื่อ x = -2, \\dots, 2 ได้ r = 0 พอดี (Downey 2014, หมวด 7.6) r ใกล้ 0 แปลว่า ไม่มีความสัมพันธ์แบบเส้นตรง ไม่ใช่ไม่มีความสัมพันธ์\n\n\n2. Outlier จุดเดียว\nr สร้างจาก mean และ std ซึ่งไวต่อ outlier (EP01) เจ็ดจุดที่ไม่สัมพันธ์กันได้ r \\approx -0.04 เพิ่มจุดไกล ๆ (30, 30) เข้าไปจุดเดียว r กระโดดเป็น 0.95 Spearman’s rank correlation เปลี่ยนค่าเป็นอันดับก่อน แล้วคำนวณ r บนอันดับ จุดจะไกลแค่ไหนก็เป็นแค่อันดับสุดท้าย ข้อมูลชุดนี้ Spearman ได้แค่ 0.31 และข้อมูลที่เพิ่มขึ้นตามกันแต่ไม่เป็นเส้นตรง (y = 1, 2, 3, 4, 100) Spearman ได้ 1 พอดี ส่วน Pearson ได้แค่ 0.72 (Downey 2014, หมวด 7.7)\n\n\n3. Correlation ไม่ใช่ causation\nจำนวนบรรทัด log ต่อนาทีสัมพันธ์กับ latency สูงมาก แปลว่า “เขียน log น้อยลงแล้วระบบจะเร็วขึ้น” หรือเปล่า ทั้งสองอย่างอาจมาจาก traffic: ผู้ใช้มากขึ้น request ก็มากขึ้น log ก็มากขึ้น และระบบก็ช้าลง ตัวแปรที่สามที่เป็นเหตุของทั้งคู่เรียกว่า confounder เมื่อ x กับ y สัมพันธ์กัน มีคำอธิบายอย่างน้อยสี่แบบ: x เป็นเหตุของ y, y เป็นเหตุของ x, ตัวแปรที่สามเป็นเหตุของทั้งคู่ หรือเป็นเพราะบังเอิญ ถ้ารู้จัก confounder และวัดไว้แล้ว ให้ตรึงมันไว้: แบ่งข้อมูลเป็นกลุ่มที่ traffic ใกล้เคียงกัน แล้วดู r ภายในแต่ละกลุ่ม แต่ confounder ที่ไม่มีใครวัดไว้ก็ยังซ่อนอยู่ได้เสมอ วิธีที่หนักแน่นที่สุดคือการทดลองแบบสุ่ม (EP24)\n\n\n4. Simpson’s paradox\nเซิร์ฟเวอร์สองเวอร์ชัน วัดด้วยสัดส่วนของ request ที่ตอบทันเวลา\n\n\n\nตารางที่ 6.2: A ชนะทั้งสองกลุ่ม แต่แพ้เมื่อรวม\n\n\n\n\n\nเวอร์ชัน\nเบา\nหนัก\nรวม\n\n\n\n\nA\n90/100 = 90%\n300/500 = 60%\n390/600 = 65%\n\n\nB\n400/500 = 80%\n50/100 = 50%\n450/600 = 75%\n\n\n\n\n\n\nA ดีกว่าทั้ง request เบาและหนัก แต่แพ้เมื่อรวม เพราะ A ได้ request หนัก 500 ครั้งจาก 600 ประเภทของ request จึงเป็น confounder อีกตัว เมื่อข้อมูลแบ่งเป็นกลุ่มที่ขนาดต่างกัน ต้องดู ภายในแต่ละกลุ่ม ด้วยเสมอ และการตัดสินว่าจะเชื่อภาพไหนขึ้นกับความเข้าใจกลไกที่สร้างข้อมูล",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#ผลจาก-lab",
+    "href": "ep02-relationships/index.html#ผลจาก-lab",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "ผลจาก lab",
+    "text": "ผลจาก lab\n\nLab 1 — ตารางและเวลา: traffic จำลองหนึ่งวัน (ตารางรายนาทีกับ request หนึ่งหมื่นรายการ seed คงที่) pd.crosstab บอกว่า search มี 500 มากที่สุด (69 ครั้ง) แต่ใส่ normalize=\"index\" แล้ว checkout error 3.02% ส่วน search 1.15% heat map มีคอลัมน์ 200 กลบคอลัมน์อื่น กราฟแท่งของ 404 กับ 500 เห็น 500 ของ checkout และ 404 ของ login ชัด time series ที่ใช้ twinx แสดง latency กับจำนวนผู้ใช้ขึ้นสูงพร้อมกัน ชั่วโมงที่ช้าที่สุดคือ 20:00 (235.5 ms) เร็วที่สุดคือ 8:00 (136.4 ms)\n\n\nLab 2 — Scatter และ r ด้วยมือ: corr ที่เขียนเอง (ค่าเฉลี่ยของผลคูณ z-score) ได้ผลคูณ 2, 0, 0, 1, 1 และ r = 0.8 เท่ากับ np.corrcoef กับ request หนึ่งหมื่นรายการได้ r = 0.1674 ทุกหน่วย พอใส่ alpha และแยกสีตาม endpoint scatter แสดงสามแถบ r ภายใน endpoint ราว 0.25–0.3 สูงกว่า r รวม 0.167 ข้อมูลรายนาทีได้ r = 0.81 ความชันที่ดีที่สุดเท่ากับ r พอดี และ error ต่ำสุด 0.3437 = 1 - r^2\n\n\nLab 3 — กับดักของ correlation: y = x^2 ได้ r = 0 thread pool รูปตัว U ได้ 0.009 outlier จุดเดียวทำให้ r เปลี่ยนจาก −0.04 เป็น 0.95 log กับ latency รายนาทีได้ $r = $ 0.779 แต่ภายใน 12 กลุ่มที่ traffic ใกล้เคียงกัน (pd.qcut) เฉลี่ยเหลือแค่ 0.07 traffic คือ confounder Simpson: A ชนะ 90 ต่อ 80 และ 60 ต่อ 50 แต่แพ้เมื่อรวม 65 ต่อ 75%\n\n\nLab 4 — ทำซ้ำด้วย pandas และ SciPy: Series.corr ได้ 0.1674 เท่ากับของเรา (pandas หารด้วย N - 1 ซึ่งตัดกันเองใน r) df.corr() ได้ทุกคู่: payload กับ latency ได้ 0.551 เมื่อรวม แต่เกือบ 0 ภายในแต่ละ endpoint endpoint จึงเป็น confounder stats.pearsonr ได้ 0.8101 กับข้อมูลรายนาที stats.spearmanr กับข้อมูล outlier ได้ 0.31 (Pearson 0.95) ซึ่งก็คือ corr ของเราบน rank() และข้อมูลที่เรียงตามกันแต่ไม่เป็นเส้นตรงได้ Spearman 1 กับ Pearson 0.72",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#lab",
+    "href": "ep02-relationships/index.html#lab",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 6.3: Notebook ของ EP02 (ตรึงเวอร์ชัน: numpy 2.5.4, pandas 3.1.1, matplotlib 3.11.2, scipy 1.18.1)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n🇬🇧 English\n\n\n\n\nLab 1 — ตารางและเวลา\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 2 — Scatter และ r ด้วยมือ\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 3 — กับดักของ correlation\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 4 — ทำซ้ำด้วย pandas และ SciPy\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\n\n\n\n\nข้อมูลทั้งหมดจำลองด้วย seed คงที่ ผลลัพธ์ทั้งหมดข้างบนมาจากการรันจริง",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#คำถามทบทวน",
+    "href": "ep02-relationships/index.html#คำถามทบทวน",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nsearch มี error 500 มากที่สุด แต่ checkout error บ่อยกว่า ทั้งสองข้อเป็นจริงพร้อมกันได้อย่างไร และควรใช้ตัวเลขไหนตัดสินว่าจะแก้อะไรก่อน\nทำไม heat map ของตารางไขว้อาจซ่อนช่องที่เราสนใจ\nคำนวณ r ด้วยมือเมื่อ x = 1, 2, 3 และ y = 2, 6, 4\nเปลี่ยน latency จากมิลลิวินาทีเป็นวินาที r จะเป็นอย่างไร แล้วถ้าคูณจำนวนผู้ใช้ด้วย -1 ล่ะ\nr = 0.8 ระหว่างจำนวนผู้ใช้กับ latency ในช่วงที่ผู้ใช้ต่ำกว่าเฉลี่ย 1 std ควรทาย z-score ของ latency เท่าไร และเส้นตรงอธิบาย variance ของ latency ได้กี่เปอร์เซ็นต์\nความสัมพันธ์รูปตัว U ได้ r \\approx 0 เพราะอะไร\nlog กับ latency ได้ r = 0.779 แต่ภายในกลุ่มที่ traffic ใกล้เคียงกันเหลือราว 0.07 ข้อนี้บอกอะไร และอะไรที่เรายังสรุปไม่ได้\nอธิบายว่าเวอร์ชัน A ชนะ B ทุกกลุ่ม แต่แพ้เมื่อรวมได้อย่างไร",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#อานเพมเตม",
+    "href": "ep02-relationships/index.html#อานเพมเตม",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "อ่านเพิ่มเติม",
+    "text": "อ่านเพิ่มเติม\n\nThink Stats บทที่ 7 (scatter plot, correlation, Spearman, correlation กับ causation) — อ่านฟรี CC BY-NC-SA 4.0 (Downey 2014)\nProbability and Statistics for Computer Science บทที่ 2 (looking at relationships) (Forsyth 2018)",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/index.html#อางอง",
+    "href": "ep02-relationships/index.html#อางอง",
+    "title": "EP02 ความสัมพันธ์ระหว่างตัวแปร",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nDowney, Allen B. 2014. Think Stats: Exploratory Data Analysis. 2nd พิมพ์ครั้งที่. O’Reilly Media. https://greenteapress.com/thinkstats2/.\n\n\nForsyth, David. 2018. Probability and Statistics for Computer Science. Springer. https://doi.org/10.1007/978-3-319-64410-3.",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>EP02 ความสัมพันธ์ระหว่างตัวแปร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html",
+    "title": "Lab 1 — Tables and Time",
+    "section": "",
+    "text": "เตรียมตัว\nEP02 · Relationships Between Variables · คลิปก่อนหน้า: EP02 ทฤษฎี\nเปิด log ของ API จำลองชุดใหม่ที่มีเวลาและจำนวนผู้ใช้ด้วย แล้วตอบคำถามสองข้อของทีม: endpoint ไหน error บ่อยกว่ากัน (ตารางไขว้) และช่วงไหนของวันที่ระบบช้าที่สุด (time series)",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#เตรยมตว",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#เตรยมตว",
+    "title": "Lab 1 — Tables and Time",
+    "section": "",
+    "text": "ใช้ 4 package: NumPy (ตัวเลขและการสุ่ม), pandas (ตาราง), matplotlib (กราฟ), SciPy (สถิติ ใช้ใน Lab 4)\nตรึงเวอร์ชันไว้ให้ตรงกับวิดีโอ: numpy==2.5.4, pandas==3.1.1, matplotlib==3.11.2, scipy==1.18.1\nรันบน Colab ได้ทันที (ถ้า Colab ขอให้ restart runtime หลังติดตั้ง ให้กด restart แล้วรันต่อจาก cell ถัดไป)\n\n%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\n\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nprint(np.__version__, pd.__version__)",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#ขอมลจำลอง-log-สองระดบ",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#ขอมลจำลอง-log-สองระดบ",
+    "title": "Lab 1 — Tables and Time",
+    "section": "ข้อมูลจำลอง: log สองระดับ",
+    "text": "ข้อมูลจำลอง: log สองระดับ\nmake_data ตรึง seed ไว้ ทุกคนจึงได้ข้อมูลชุดเดียวกัน และคืนตารางสองตาราง\n\nminutes: สรุปรายนาทีตลอด 1 วัน (1,440 นาที) — จำนวนผู้ใช้พร้อมกัน, จำนวนบรรทัด log, latency เฉลี่ย\nreq: log ระดับ request 10,000 ครั้ง — เวลา, endpoint, status, จำนวนผู้ใช้ ณ ตอนนั้น, ขนาด payload, latency\n\ndef make_data(seed=42):\n    \"\"\"Simulated API data: a per-minute summary and a per-request log.\"\"\"\n    rng = np.random.default_rng(seed)\n    hour = np.arange(1440) / 60\n    users = (300 + 400 * np.exp(-(hour - 12) ** 2 / 4)      # lunchtime peak\n             + 500 * np.exp(-(hour - 20) ** 2 / 6)          # evening peak\n             + rng.normal(0, 40, hour.size)).round()\n    log_lines = (8 * users + rng.normal(0, 400, hour.size)).round()    # driven by traffic only\n    mean_latency = 80 * (1 + users / 400) + rng.normal(0, 25, hour.size)  # driven by traffic only\n    minutes = pd.DataFrame({\"hour\": hour, \"users\": users, \"log_lines\": log_lines,\n                            \"mean_latency_ms\": mean_latency.round(1)})\n    n = 10_000\n    minute = rng.integers(0, 1440, n)\n    u = users[minute]\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.60, 0.10])\n    pick = lambda d: pd.Series(d)[endpoint].to_numpy()\n    payload = pick({\"/login\": 2, \"/search\": 40, \"/checkout\": 15}) * np.exp(rng.normal(0, 0.5, n))\n    latency = pick({\"/login\": 50, \"/search\": 300, \"/checkout\": 150}) * (1 + u / 1000) * np.exp(rng.normal(0, 0.35, n))\n    p500 = pick({\"/login\": 0.002, \"/search\": 0.01, \"/checkout\": 0.03})\n    p404 = pick({\"/login\": 0.023, \"/search\": 0.01, \"/checkout\": 0.01})\n    r = rng.random(n)\n    status = np.where(r &lt; p500, 500, np.where(r &lt; p500 + p404, 404, 200))\n    req = pd.DataFrame({\"hour\": (minute / 60).round(2), \"endpoint\": endpoint, \"status\": status,\n                        \"users\": u, \"payload_kb\": payload.round(1), \"latency_ms\": latency.round(1)})\n    return minutes, req\nminutes, req = make_data()\nreq.head()\n[3]:\n    hour    endpoint    status  users   payload_kb  latency_ms\n0   8.50    /search 200 256.0   83.6    464.8\n1   14.20   /search 200 457.0   34.2    433.9\n2   6.10    /login  200 270.0   2.7 105.1\n3   9.10    /search 200 357.0   41.3    575.6\n4   13.03   /search 200 678.0   38.3    381.1",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#categorical-categorical-ตารางไขว",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#categorical-categorical-ตารางไขว",
+    "title": "Lab 1 — Tables and Time",
+    "section": "Categorical × categorical: ตารางไขว้",
+    "text": "Categorical × categorical: ตารางไขว้\nคำถาม: endpoint ไหน error บ่อยกว่ากัน — นับจำนวน request แยกตาม endpoint และ status พร้อมกัน\n# ✏️ TODO 1 (▶ วิดีโอ 1:47): สร้างตารางไขว้ของ endpoint กับ status\ncounts = pd.crosstab(___, ___)\ncounts\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ncounts = pd.crosstab(req[\"endpoint\"], req[\"status\"])\ncounts\n\n\n\n[4]:\nstatus  200 404 500\nendpoint            \n/checkout   953 11  30\n/login  2914    63  7\n/search 5907    46  69\n# ✏️ TODO 2 (▶ วิดีโอ 2:07): เปลี่ยนจำนวนนับเป็นสัดส่วนภายในแต่ละแถว\nrates = pd.crosstab(req[\"endpoint\"], req[\"status\"], normalize=___) * 100\nrates.round(2)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nrates = pd.crosstab(req[\"endpoint\"], req[\"status\"], normalize=\"index\") * 100\nrates.round(2)\n\n\n\n[5]:\nstatus  200 404 500\nendpoint            \n/checkout   95.88   1.11    3.02\n/login  97.65   2.11    0.23\n/search 98.09   0.76    1.15\nfig, ax = plt.subplots(figsize=(5, 3))\nim = ax.imshow(rates.values, cmap=\"Blues\")\nax.set_xticks(range(rates.shape[1]), labels=rates.columns)\nax.set_yticks(range(rates.shape[0]), labels=rates.index)\nfor i in range(rates.shape[0]):\n    for j in range(rates.shape[1]):\n        v = rates.values[i, j]\n        ax.text(j, i, f\"{v:.1f}%\", ha=\"center\", va=\"center\", color=\"white\" if v &gt; 50 else \"black\")\nfig.colorbar(im)\nax.set_title(\"Share of requests per endpoint (%)\");\n\nrates[[404, 500]].plot.bar(rot=0, title=\"Error rate per endpoint (%)\")\nplt.ylabel(\"% of requests\");",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#numerical-เวลา-time-series",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#numerical-เวลา-time-series",
+    "title": "Lab 1 — Tables and Time",
+    "section": "Numerical × เวลา: time series",
+    "text": "Numerical × เวลา: time series\nคำถาม: ช่วงไหนของวันที่ระบบช้าที่สุด — วาด latency เฉลี่ยรายนาทีเรียงตามเวลา แล้ววาดจำนวนผู้ใช้ซ้อนลงไป\nfig, ax1 = plt.subplots(figsize=(10, 4))\nax1.plot(minutes[\"hour\"], minutes[\"mean_latency_ms\"], lw=0.6)\nax1.set_xlabel(\"hour of day\")\nax1.set_ylabel(\"mean latency (ms)\")\nax1.set_xticks(range(0, 25, 2))\n# ✏️ TODO 3 (▶ วิดีโอ 3:29): สร้างแกนตั้งที่สองแล้ววาดจำนวนผู้ใช้\nax2 = ___\nax2.plot(minutes[\"hour\"], minutes[\"users\"], color=\"C1\", lw=1.5)\nax2.set_ylabel(\"concurrent users\", color=\"C1\")\nax1.set_title(\"Latency and traffic over one day\");\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nfig, ax1 = plt.subplots(figsize=(10, 4))\nax1.plot(minutes[\"hour\"], minutes[\"mean_latency_ms\"], lw=0.6)\nax1.set_xlabel(\"hour of day\")\nax1.set_ylabel(\"mean latency (ms)\")\nax1.set_xticks(range(0, 25, 2))\nax2 = ax1.twinx()\nax2.plot(minutes[\"hour\"], minutes[\"users\"], color=\"C1\", lw=1.5)\nax2.set_ylabel(\"concurrent users\", color=\"C1\")\nax1.set_title(\"Latency and traffic over one day\");\n\n\n\n\n# ✏️ TODO 4 (▶ วิดีโอ 3:53): หา latency เฉลี่ยของแต่ละชั่วโมง\nby_hour = minutes.groupby(___)[\"mean_latency_ms\"].___()\nprint(\"slowest hour :\", by_hour.idxmax(), \"-&gt;\", round(by_hour.max(), 1), \"ms\")\nprint(\"fastest hour :\", by_hour.idxmin(), \"-&gt;\", round(by_hour.min(), 1), \"ms\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nby_hour = minutes.groupby(minutes[\"hour\"].astype(int))[\"mean_latency_ms\"].mean()\nprint(\"slowest hour :\", by_hour.idxmax(), \"-&gt;\", round(by_hour.max(), 1), \"ms\")\nprint(\"fastest hour :\", by_hour.idxmin(), \"-&gt;\", round(by_hour.min(), 1), \"ms\")\n\n\n\nslowest hour : 20 -&gt; 235.5 ms\nfastest hour : 8 -&gt; 136.4 ms",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab1-tables-and-time.html#สรป",
+    "href": "ep02-relationships/ep02-lab1-tables-and-time.html#สรป",
+    "title": "Lab 1 — Tables and Time",
+    "section": "สรุป",
+    "text": "สรุป\n\npd.crosstab นับทุกคู่ของหมวด · อย่าอ่านจำนวนดิบ ให้ใช้ normalize=\"index\" เทียบสัดส่วนในแถว\nheat map (imshow) อ่านง่ายกว่าตัวเลข แต่คอลัมน์ที่ค่าสูงมากกลบคอลัมน์อื่น ถ้าสนใจ error ให้วาดเฉพาะคอลัมน์ error\ntime series + twinx() วางตัวแปรสองหน่วยไว้ในภาพเดียว · groupby(...).mean() + idxmax() ตอบว่าช่วงไหนช้าที่สุด\n\nแบบฝึกหัด: ใช้ pd.crosstab(req[\"endpoint\"], req[\"status\"], normalize=\"columns\") แล้วอ่านคอลัมน์ 500: ตัวเลขนี้ตอบคำถามอะไร และต่างจาก normalize=\"index\" อย่างไร",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Lab 1 — Tables and Time</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "",
+    "text": "เตรียมตัว\nEP02 · Relationships Between Variables · คลิปก่อนหน้า: Lab 1\nเขียนฟังก์ชัน corr เองจากผลคูณของ z-score ตรวจกับตัวอย่าง 5 ช่วงเวลา (r = 0.8) และ np.corrcoef ลองเปลี่ยนหน่วย วาด scatter plot ของผู้ใช้กับ latency แล้วตรวจว่าการทำนายที่ดีที่สุดคือ ŷ = r·x̂\npackage และเวอร์ชันเดียวกับ Lab 1 (numpy==2.5.4, pandas==3.1.1, matplotlib==3.11.2, scipy==1.18.1) รันบน Colab ได้ทันที",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#เตรยมตว",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#เตรยมตว",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nprint(np.__version__, pd.__version__)",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#ขอมลจำลอง",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#ขอมลจำลอง",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "ข้อมูลจำลอง",
+    "text": "ข้อมูลจำลอง\nmake_data ตัวเดียวกับ Lab 1 (seed คงที่): ตาราง minutes รายนาที 1 วัน และ req ระดับ request 10,000 ครั้ง\ndef make_data(seed=42):\n    \"\"\"Simulated API data: a per-minute summary and a per-request log.\"\"\"\n    rng = np.random.default_rng(seed)\n    hour = np.arange(1440) / 60\n    users = (300 + 400 * np.exp(-(hour - 12) ** 2 / 4)      # lunchtime peak\n             + 500 * np.exp(-(hour - 20) ** 2 / 6)          # evening peak\n             + rng.normal(0, 40, hour.size)).round()\n    log_lines = (8 * users + rng.normal(0, 400, hour.size)).round()    # driven by traffic only\n    mean_latency = 80 * (1 + users / 400) + rng.normal(0, 25, hour.size)  # driven by traffic only\n    minutes = pd.DataFrame({\"hour\": hour, \"users\": users, \"log_lines\": log_lines,\n                            \"mean_latency_ms\": mean_latency.round(1)})\n    n = 10_000\n    minute = rng.integers(0, 1440, n)\n    u = users[minute]\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.60, 0.10])\n    pick = lambda d: pd.Series(d)[endpoint].to_numpy()\n    payload = pick({\"/login\": 2, \"/search\": 40, \"/checkout\": 15}) * np.exp(rng.normal(0, 0.5, n))\n    latency = pick({\"/login\": 50, \"/search\": 300, \"/checkout\": 150}) * (1 + u / 1000) * np.exp(rng.normal(0, 0.35, n))\n    p500 = pick({\"/login\": 0.002, \"/search\": 0.01, \"/checkout\": 0.03})\n    p404 = pick({\"/login\": 0.023, \"/search\": 0.01, \"/checkout\": 0.01})\n    r = rng.random(n)\n    status = np.where(r &lt; p500, 500, np.where(r &lt; p500 + p404, 404, 200))\n    req = pd.DataFrame({\"hour\": (minute / 60).round(2), \"endpoint\": endpoint, \"status\": status,\n                        \"users\": u, \"payload_kb\": payload.round(1), \"latency_ms\": latency.round(1)})\n    return minutes, req\n\nminutes, req = make_data()",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-ดวยมอ-ผลคณของ-z-score",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-ดวยมอ-ผลคณของ-z-score",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "r ด้วยมือ: ผลคูณของ z-score",
+    "text": "r ด้วยมือ: ผลคูณของ z-score\nr = \\frac{1}{N}\\sum_i \\hat{x}_i \\hat{y}_i โดย \\hat{x}_i = (x_i - \\bar{x}) / \\text{std}(x) — ตรวจกับตัวอย่าง 5 ช่วงเวลาในคลิปทฤษฎี\n# ✏️ TODO 1 (▶ วิดีโอ 0:55): แปลงเป็น z-score\ndef standardize(v):\n    v = np.asarray(v, dtype=float)\n    return ___\n\n# ✏️ TODO 2 (▶ วิดีโอ 1:06): r คือค่าเฉลี่ยของผลคูณของ z-score\n\ndef corr(a, b):\n    return ___\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef standardize(v):\n    v = np.asarray(v, dtype=float)\n    return (v - v.mean()) / v.std()\n\ndef corr(a, b):\n    return np.mean(standardize(a) * standardize(b))\n\n\n\nx = np.array([1, 2, 3, 4, 5])          # users, hundreds\ny = np.array([50, 70, 60, 90, 80])     # latency, ms\nprint(\"x̂ =\", standardize(x).round(2))\nprint(\"ŷ =\", standardize(y).round(2))\nprint(\"x̂·ŷ =\", (standardize(x) * standardize(y)).round(2) + 0.0)   # + 0.0 turns -0.0 into 0.0\nprint(\"r, our corr   =\", round(corr(x, y), 4))\nprint(\"r, np.corrcoef =\", round(np.corrcoef(x, y)[0, 1], 4))\nx̂ = [-1.41 -0.71  0.    0.71  1.41]\nŷ = [-1.41  0.   -0.71  1.41  0.71]\nx̂·ŷ = [2. 0. 0. 1. 1.]\nr, our corr   = 0.8\nr, np.corrcoef = 0.8",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-ไมขนกบหนวย",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-ไมขนกบหนวย",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "r ไม่ขึ้นกับหน่วย",
+    "text": "r ไม่ขึ้นกับหน่วย\nใช้ request จริง 10,000 ครั้ง: เปลี่ยน latency เป็นวินาที บวกค่าคงที่ คูณผู้ใช้ด้วย 100 และกลับเครื่องหมาย\nu, lat = req[\"users\"], req[\"latency_ms\"]\nprint(\"users vs latency (ms)       :\", round(corr(u, lat), 4))\nprint(\"users vs latency (s) + 5    :\", round(corr(u, lat / 1000 + 5), 4))\nprint(\"users × 100 vs latency (ms) :\", round(corr(u * 100, lat), 4))\nprint(\"−users vs latency (ms)      :\", round(corr(-u, lat), 4))\nusers vs latency (ms)       : 0.1674\nusers vs latency (s) + 5    : 0.1674\nusers × 100 vs latency (ms) : 0.1674\n−users vs latency (ms)      : -0.1674",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#scatter-plot-ผใชกบ-latency",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#scatter-plot-ผใชกบ-latency",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "Scatter plot: ผู้ใช้กับ latency",
+    "text": "Scatter plot: ผู้ใช้กับ latency\nr = 0.167 ดูต่ำ ทั้งที่ time series ใน Lab 1 ขึ้นลงตรงกัน — ดูภาพก่อนเสมอ\nfig, axes = plt.subplots(1, 2, figsize=(12, 4))\naxes[0].scatter(u, lat, s=4)\naxes[0].set_title(\"alpha = 1 (overplotting)\")\naxes[1].scatter(u, lat, s=4, alpha=0.08)\naxes[1].set_title(\"alpha = 0.08\")\nfor ax in axes:\n    ax.set_xlabel(\"concurrent users\")\n    ax.set_ylabel(\"latency (ms)\")\nplt.tight_layout()\n\nfig, ax = plt.subplots()\nfor e in [\"/login\", \"/checkout\", \"/search\"]:\n    s = req[req[\"endpoint\"] == e]\n    ax.scatter(s[\"users\"], s[\"latency_ms\"], s=4, alpha=0.15, label=e)\nax.set_xlabel(\"concurrent users\")\nax.set_ylabel(\"latency (ms)\")\nax.set_ylim(0, 1500)\nax.legend(markerscale=4);\n\n# ✏️ TODO 3 (▶ วิดีโอ 3:05): หา r ระหว่างผู้ใช้กับ latency ภายในแต่ละ endpoint\nprint(\"all requests :\", round(corr(u, lat), 3))\nfor e, g in req.groupby(\"endpoint\"):\n    print(f\"{e:13}:\", round(___, 3))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nprint(\"all requests :\", round(corr(u, lat), 3))\nfor e, g in req.groupby(\"endpoint\"):\n    print(f\"{e:13}:\", round(corr(g[\"users\"], g[\"latency_ms\"]), 3))\n\n\n\nall requests : 0.167\n/checkout    : 0.246\n/login       : 0.305\n/search      : 0.296",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-กบการทำนาย",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#r-กบการทำนาย",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "r กับการทำนาย",
+    "text": "r กับการทำนาย\nใช้ข้อมูลรายนาที: ลองทุกความชัน a ใน ŷ ≈ a·x̂ แล้วดูว่า a ไหนทำให้ mean squared error ต่ำสุด เทียบกับ r และ 1 − r²\nzx = standardize(minutes[\"users\"])\nzy = standardize(minutes[\"mean_latency_ms\"])\nr = corr(minutes[\"users\"], minutes[\"mean_latency_ms\"])\n\n# ✏️ TODO 4 (▶ วิดีโอ 3:49): mean squared error เมื่อทำนาย zy ด้วย a·zx\n\nslopes = np.linspace(-1, 1, 2001)\nmse = [___ for a in slopes]\nprint(f\"r                  = {r:.4f}\")\nprint(f\"best slope a       = {slopes[np.argmin(mse)]:.4f}\")\nprint(f\"smallest MSE       = {min(mse):.4f}\")\nprint(f\"1 - r^2            = {1 - r**2:.4f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nzx = standardize(minutes[\"users\"])\nzy = standardize(minutes[\"mean_latency_ms\"])\nr = corr(minutes[\"users\"], minutes[\"mean_latency_ms\"])\n\nslopes = np.linspace(-1, 1, 2001)\nmse = [np.mean((zy - a * zx) ** 2) for a in slopes]\nprint(f\"r                  = {r:.4f}\")\nprint(f\"best slope a       = {slopes[np.argmin(mse)]:.4f}\")\nprint(f\"smallest MSE       = {min(mse):.4f}\")\nprint(f\"1 - r^2            = {1 - r**2:.4f}\")\n\n\n\nr                  = 0.8101\nbest slope a       = 0.8100\nsmallest MSE       = 0.3437\n1 - r^2            = 0.3437",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab2-scatter-and-r.html#สรป",
+    "href": "ep02-relationships/ep02-lab2-scatter-and-r.html#สรป",
+    "title": "Lab 2 — Scatter and r by Hand",
+    "section": "สรุป",
+    "text": "สรุป\n\ncorr(a, b) = mean(standardize(a) * standardize(b)) ตรงกับ np.corrcoef · r ไม่เปลี่ยนเมื่อเปลี่ยนหน่วย กลับเครื่องหมายเมื่อคูณเลขลบ\nscatter plot: ใช้ alpha เมื่อจุดเยอะ และแยกสีตามกลุ่ม · r ภายใน endpoint (≈ 0.25–0.3) สูงกว่าภาพรวม (0.167)\nr ขึ้นกับระดับของข้อมูล: รายนาที r = 0.81 · ความชันที่ดีที่สุดคือ r และ error ที่เหลือคือ 1 − r²\n\nแบบฝึกหัด: หา corr(req[\"payload_kb\"], req[\"latency_ms\"]) ทั้งหมด แล้วหาแยกตาม endpoint ทำไมสองค่าต่างกันมาก (ใบ้: วาด scatter plot ที่แยกสีตาม endpoint)",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 2 — Scatter and r by Hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "",
+    "text": "เตรียมตัว\nEP02 · Relationships Between Variables · คลิปก่อนหน้า: Lab 2\nลองกับดักทั้งสี่ข้อของ correlation ด้วยโค้ด: r วัดเฉพาะเส้นตรง, outlier จุดเดียว, confounder และ Simpson’s paradox\npackage และเวอร์ชันเดียวกับ Lab 1 รันบน Colab ได้ทันที · make_data, standardize และ corr ยกมาจาก Lab 1–2",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#เตรยมตว",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#เตรยมตว",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\ndef make_data(seed=42):\n    \"\"\"Simulated API data: a per-minute summary and a per-request log.\"\"\"\n    rng = np.random.default_rng(seed)\n    hour = np.arange(1440) / 60\n    users = (300 + 400 * np.exp(-(hour - 12) ** 2 / 4)      # lunchtime peak\n             + 500 * np.exp(-(hour - 20) ** 2 / 6)          # evening peak\n             + rng.normal(0, 40, hour.size)).round()\n    log_lines = (8 * users + rng.normal(0, 400, hour.size)).round()    # driven by traffic only\n    mean_latency = 80 * (1 + users / 400) + rng.normal(0, 25, hour.size)  # driven by traffic only\n    minutes = pd.DataFrame({\"hour\": hour, \"users\": users, \"log_lines\": log_lines,\n                            \"mean_latency_ms\": mean_latency.round(1)})\n    n = 10_000\n    minute = rng.integers(0, 1440, n)\n    u = users[minute]\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.60, 0.10])\n    pick = lambda d: pd.Series(d)[endpoint].to_numpy()\n    payload = pick({\"/login\": 2, \"/search\": 40, \"/checkout\": 15}) * np.exp(rng.normal(0, 0.5, n))\n    latency = pick({\"/login\": 50, \"/search\": 300, \"/checkout\": 150}) * (1 + u / 1000) * np.exp(rng.normal(0, 0.35, n))\n    p500 = pick({\"/login\": 0.002, \"/search\": 0.01, \"/checkout\": 0.03})\n    p404 = pick({\"/login\": 0.023, \"/search\": 0.01, \"/checkout\": 0.01})\n    r = rng.random(n)\n    status = np.where(r &lt; p500, 500, np.where(r &lt; p500 + p404, 404, 200))\n    req = pd.DataFrame({\"hour\": (minute / 60).round(2), \"endpoint\": endpoint, \"status\": status,\n                        \"users\": u, \"payload_kb\": payload.round(1), \"latency_ms\": latency.round(1)})\n    return minutes, req\n\ndef standardize(v):\n    v = np.asarray(v, dtype=float)\n    return (v - v.mean()) / v.std()\n\ndef corr(a, b):\n    return np.mean(standardize(a) * standardize(b))\n\nminutes, req = make_data()",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#กบดกท-1-r-วดเฉพาะเสนตรง",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#กบดกท-1-r-วดเฉพาะเสนตรง",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "กับดักที่ 1: r วัดเฉพาะเส้นตรง",
+    "text": "กับดักที่ 1: r วัดเฉพาะเส้นตรง\nขนาด thread pool: น้อยไปต้องรอคิว มากไปแย่งทรัพยากรกัน → latency เป็นรูปตัว U\nxs = np.array([-2, -1, 0, 1, 2])\nprint(\"y = x² :  r =\", corr(xs, xs ** 2))\ny = x² :  r = 0.0\nrng = np.random.default_rng(7)\npool = np.repeat(np.arange(8, 80, 8), 20)             # 9 pool sizes, 20 runs each\npool_latency = 40 + 0.03 * (pool - 40) ** 2 + rng.normal(0, 8, pool.size)\n\nr_pool = corr(pool, pool_latency)\nfig, ax = plt.subplots()\nax.scatter(pool, pool_latency, s=10, alpha=0.5)\nax.set_xlabel(\"thread pool size\")\nax.set_ylabel(\"latency (ms)\")\nax.set_title(f\"Clear U-shape, yet r = {r_pool:.3f}\")\nprint(\"thread pool: r =\", round(r_pool, 3))\nthread pool: r = 0.009",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#กบดกท-2-outlier-จดเดยว",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#กบดกท-2-outlier-จดเดยว",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "กับดักที่ 2: outlier จุดเดียว",
+    "text": "กับดักที่ 2: outlier จุดเดียว\n7 จุดที่ไม่สัมพันธ์กันจากคลิปทฤษฎี แล้วเพิ่มจุด (30, 30) เข้าไปจุดเดียว\na = np.array([1, 2, 3, 4, 5, 6, 7])\nb = np.array([1, 4, 7, 6, 5, 3, 2])\na_out, b_out = np.append(a, 30), np.append(b, 30)\n\n# ✏️ TODO 1 (▶ วิดีโอ 1:43): หา r ก่อนและหลังเพิ่ม outlier\n\nfig, ax = plt.subplots()\nax.scatter(a_out, b_out)\nax.set_title(f\"r without the outlier = {___:.2f}, with it = {___:.2f}\")\nprint(\"without:\", round(corr(a, b), 2), \" with:\", round(corr(a_out, b_out), 2))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\na = np.array([1, 2, 3, 4, 5, 6, 7])\nb = np.array([1, 4, 7, 6, 5, 3, 2])\na_out, b_out = np.append(a, 30), np.append(b, 30)\n\nfig, ax = plt.subplots()\nax.scatter(a_out, b_out)\nax.set_title(f\"r without the outlier = {corr(a, b):.2f}, with it = {corr(a_out, b_out):.2f}\")\nprint(\"without:\", round(corr(a, b), 2), \" with:\", round(corr(a_out, b_out), 2))\n\n\n\nwithout: -0.04  with: 0.95",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#กบดกท-3-confounder",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#กบดกท-3-confounder",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "กับดักที่ 3: confounder",
+    "text": "กับดักที่ 3: confounder\nใน make_data ทั้ง log_lines และ mean_latency_ms สร้างจาก users (traffic) เท่านั้น — log ไม่มีผลต่อ latency เลย\nprint(\"r(log lines, latency) =\", round(corr(minutes[\"log_lines\"], minutes[\"mean_latency_ms\"]), 3))\nr(log lines, latency) = 0.779\n# ✏️ TODO 2 (▶ วิดีโอ 2:34): แบ่งนาทีเป็น 12 กลุ่มตามจำนวนผู้ใช้\nminutes[\"users_bin\"] = ___\n# ✏️ TODO 3 (▶ วิดีโอ 2:44): หา r ระหว่าง log กับ latency ภายในแต่ละกลุ่ม\nwithin = minutes.groupby(\"users_bin\", observed=True).apply(\n    lambda g: ___, include_groups=False)\nprint(within.round(3).to_string())\nprint(\"mean r within groups =\", round(within.mean(), 3))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nminutes[\"users_bin\"] = pd.qcut(minutes[\"users\"], 12)\nwithin = minutes.groupby(\"users_bin\", observed=True).apply(\n    lambda g: corr(g[\"log_lines\"], g[\"mean_latency_ms\"]), include_groups=False)\nprint(within.round(3).to_string())\nprint(\"mean r within groups =\", round(within.mean(), 3))\n\n\n\nusers_bin\n(191.999, 269.0]      0.034\n(269.0, 294.0]       -0.036\n(294.0, 312.0]        0.113\n(312.0, 331.0]        0.118\n(331.0, 353.583]      0.047\n(353.583, 382.5]      0.027\n(382.5, 429.417]      0.013\n(429.417, 499.333]    0.111\n(499.333, 582.0]      0.124\n(582.0, 659.0]        0.155\n(659.0, 729.0]        0.085\n(729.0, 890.0]        0.054\nmean r within groups = 0.071",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#กบดกท-4-simpsons-paradox",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#กบดกท-4-simpsons-paradox",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "กับดักที่ 4: Simpson’s paradox",
+    "text": "กับดักที่ 4: Simpson’s paradox\nเทียบ server สองเวอร์ชันด้วยอัตรา request ที่ตอบทันเวลา (ตัวเลขจากคลิปทฤษฎี)\nsimpson = pd.DataFrame({\n    \"version\": [\"A\", \"A\", \"B\", \"B\"],\n    \"request_type\": [\"light\", \"heavy\", \"light\", \"heavy\"],\n    \"in_time\": [90, 300, 400, 50],\n    \"total\": [100, 500, 500, 100],\n})\nrate = simpson.pivot(index=\"version\", columns=\"request_type\", values=\"in_time\") \\\n     / simpson.pivot(index=\"version\", columns=\"request_type\", values=\"total\") * 100\n# ✏️ TODO 4 (▶ วิดีโอ 3:36): อัตราภาพรวม: รวมจำนวนก่อนแล้วค่อยหาร\noverall = simpson.groupby(\"version\")[[\"in_time\", \"total\"]].___()\nrate[\"overall\"] = overall[\"in_time\"] / overall[\"total\"] * 100\nrate.round(1)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nsimpson = pd.DataFrame({\n    \"version\": [\"A\", \"A\", \"B\", \"B\"],\n    \"request_type\": [\"light\", \"heavy\", \"light\", \"heavy\"],\n    \"in_time\": [90, 300, 400, 50],\n    \"total\": [100, 500, 500, 100],\n})\nrate = simpson.pivot(index=\"version\", columns=\"request_type\", values=\"in_time\") \\\n     / simpson.pivot(index=\"version\", columns=\"request_type\", values=\"total\") * 100\noverall = simpson.groupby(\"version\")[[\"in_time\", \"total\"]].sum()\nrate[\"overall\"] = overall[\"in_time\"] / overall[\"total\"] * 100\nrate.round(1)\n\n\n\n[7]:\nrequest_type    heavy   light   overall\nversion         \nA   60.0    90.0    65.0\nB   50.0    80.0    75.0",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab3-correlation-traps.html#สรป",
+    "href": "ep02-relationships/ep02-lab3-correlation-traps.html#สรป",
+    "title": "Lab 3 — Correlation Traps",
+    "section": "สรุป",
+    "text": "สรุป\n\ny = x² และ thread pool รูปตัว U ให้ r ≈ 0 ทั้งที่สัมพันธ์กันชัด → r ≈ 0 แปลว่าไม่สัมพันธ์แบบเส้นตรงเท่านั้น\noutlier จุดเดียวเปลี่ยน r จาก −0.04 เป็น 0.95\nlog กับ latency r = 0.779 แต่เมื่อตรึง traffic ด้วย pd.qcut + groupby เหลือ ≈ 0.07 → traffic คือ confounder\nSimpson: A ชนะทุกกลุ่มแต่แพ้ภาพรวม เพราะขนาดกลุ่มไม่เท่ากัน\n\nแบบฝึกหัด: สร้างข้อมูล 30 จุดที่ r สูง (d = c + noise) แล้วเพิ่มจุดเดียวที่ทำให้ r ลดลงเกือบเป็นศูนย์หรือติดลบ จุดนั้นต้องอยู่ตรงไหน",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 3 — Correlation Traps</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "",
+    "text": "เตรียมตัว\nEP02 · Relationships Between Variables · คลิปก่อนหน้า: Lab 3\nทำสิ่งที่เขียนเองใน Lab 2–3 ด้วยคำสั่งเดียวของ pandas และ SciPy: .corr(), scipy.stats.pearsonr, groupby และใช้ spearmanr (r ของอันดับ) แก้กับดักเรื่อง outlier\npackage และเวอร์ชันเดียวกับ Lab 1 รันบน Colab ได้ทันที · make_data และ corr ของเรายกมาจาก Lab 1–2 ไว้เทียบ",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html#เตรยมตว",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html#เตรยมตว",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "",
+    "text": "%pip install -q numpy==2.5.4 pandas==3.1.1 matplotlib==3.11.2 scipy==1.18.1\nimport numpy as np\nimport pandas as pd\n\ndef make_data(seed=42):\n    \"\"\"Simulated API data: a per-minute summary and a per-request log.\"\"\"\n    rng = np.random.default_rng(seed)\n    hour = np.arange(1440) / 60\n    users = (300 + 400 * np.exp(-(hour - 12) ** 2 / 4)      # lunchtime peak\n             + 500 * np.exp(-(hour - 20) ** 2 / 6)          # evening peak\n             + rng.normal(0, 40, hour.size)).round()\n    log_lines = (8 * users + rng.normal(0, 400, hour.size)).round()    # driven by traffic only\n    mean_latency = 80 * (1 + users / 400) + rng.normal(0, 25, hour.size)  # driven by traffic only\n    minutes = pd.DataFrame({\"hour\": hour, \"users\": users, \"log_lines\": log_lines,\n                            \"mean_latency_ms\": mean_latency.round(1)})\n    n = 10_000\n    minute = rng.integers(0, 1440, n)\n    u = users[minute]\n    endpoint = rng.choice([\"/login\", \"/search\", \"/checkout\"], size=n, p=[0.30, 0.60, 0.10])\n    pick = lambda d: pd.Series(d)[endpoint].to_numpy()\n    payload = pick({\"/login\": 2, \"/search\": 40, \"/checkout\": 15}) * np.exp(rng.normal(0, 0.5, n))\n    latency = pick({\"/login\": 50, \"/search\": 300, \"/checkout\": 150}) * (1 + u / 1000) * np.exp(rng.normal(0, 0.35, n))\n    p500 = pick({\"/login\": 0.002, \"/search\": 0.01, \"/checkout\": 0.03})\n    p404 = pick({\"/login\": 0.023, \"/search\": 0.01, \"/checkout\": 0.01})\n    r = rng.random(n)\n    status = np.where(r &lt; p500, 500, np.where(r &lt; p500 + p404, 404, 200))\n    req = pd.DataFrame({\"hour\": (minute / 60).round(2), \"endpoint\": endpoint, \"status\": status,\n                        \"users\": u, \"payload_kb\": payload.round(1), \"latency_ms\": latency.round(1)})\n    return minutes, req\n\ndef standardize(v):\n    v = np.asarray(v, dtype=float)\n    return (v - v.mean()) / v.std()\n\ndef corr(a, b):\n    return np.mean(standardize(a) * standardize(b))\n\nminutes, req = make_data()",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html#pandas-.corr",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html#pandas-.corr",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "pandas: .corr()",
+    "text": "pandas: .corr()\nSeries.corr หา r ของสองคอลัมน์ · DataFrame.corr หา r ของทุกคู่ในคำสั่งเดียว\n# ✏️ TODO 1 (▶ วิดีโอ 0:39): หา r ด้วยเมธอดของ pandas\nprint(\"ours   :\", round(corr(req[\"users\"], req[\"latency_ms\"]), 4))\nprint(\"pandas :\", round(___, 4))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nprint(\"ours   :\", round(corr(req[\"users\"], req[\"latency_ms\"]), 4))\nprint(\"pandas :\", round(req[\"users\"].corr(req[\"latency_ms\"]), 4))\n\n\n\nours   : 0.1674\npandas : 0.1674\nreq[[\"users\", \"payload_kb\", \"latency_ms\"]].corr().round(3)\n[3]:\n    users   payload_kb  latency_ms\nusers   1.000   0.009   0.167\npayload_kb  0.009   1.000   0.551\nlatency_ms  0.167   0.551   1.000\n# ✏️ TODO 2 (▶ วิดีโอ 1:28): หา r ของ payload กับ latency ภายในแต่ละ endpoint\nreq.groupby(\"endpoint\").apply(\n    lambda g: ___, include_groups=False).round(3)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nreq.groupby(\"endpoint\").apply(\n    lambda g: g[\"payload_kb\"].corr(g[\"latency_ms\"]), include_groups=False).round(3)\n\n\n\n[4]:\nendpoint\n/checkout   -0.009\n/login       0.014\n/search     -0.009\ndtype: float64",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html#scipy-pearsonr-และ-spearmanr",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html#scipy-pearsonr-และ-spearmanr",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "SciPy: pearsonr และ spearmanr",
+    "text": "SciPy: pearsonr และ spearmanr\npearsonr คือ r ตัวเดียวกัน (พร้อม p-value ที่จะเรียนใน EP23) · spearmanr คือ r ของ อันดับ แทนค่า\nfrom scipy import stats\nres = stats.pearsonr(minutes[\"users\"], minutes[\"mean_latency_ms\"])\nprint(\"pearsonr :\", round(res.statistic, 4))\nprint(\"ours     :\", round(corr(minutes[\"users\"], minutes[\"mean_latency_ms\"]), 4))\npearsonr : 0.8101\nours     : 0.8101\n# ✏️ TODO 3 (▶ วิดีโอ 2:20): หา Spearman correlation\na_out = np.array([1, 2, 3, 4, 5, 6, 7, 30])\nb_out = np.array([1, 4, 7, 6, 5, 3, 2, 30])\nprint(\"Pearson  :\", round(stats.pearsonr(a_out, b_out).statistic, 2))\nprint(\"Spearman :\", round(___, 2))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\na_out = np.array([1, 2, 3, 4, 5, 6, 7, 30])\nb_out = np.array([1, 4, 7, 6, 5, 3, 2, 30])\nprint(\"Pearson  :\", round(stats.pearsonr(a_out, b_out).statistic, 2))\nprint(\"Spearman :\", round(stats.spearmanr(a_out, b_out).statistic, 2))\n\n\n\nPearson  : 0.95\nSpearman : 0.31\n# ✏️ TODO 4 (▶ วิดีโอ 2:42): เปลี่ยนค่าเป็นอันดับ\nra, rb = pd.Series(a_out).___(), pd.Series(b_out).___()\nprint(\"ranks a :\", ra.tolist())\nprint(\"ranks b :\", rb.tolist())\nprint(\"our corr of the ranks :\", round(corr(ra, rb), 2))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nra, rb = pd.Series(a_out).rank(), pd.Series(b_out).rank()\nprint(\"ranks a :\", ra.tolist())\nprint(\"ranks b :\", rb.tolist())\nprint(\"our corr of the ranks :\", round(corr(ra, rb), 2))\n\n\n\nranks a : [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0]\nranks b : [1.0, 4.0, 7.0, 6.0, 5.0, 3.0, 2.0, 8.0]\nour corr of the ranks : 0.31\nx5, y5 = [1, 2, 3, 4, 5], [1, 2, 3, 4, 100]\nprint(\"Pearson  :\", round(stats.pearsonr(x5, y5).statistic, 2))\nprint(\"Spearman :\", round(stats.spearmanr(x5, y5).statistic, 2))\nPearson  : 0.72\nSpearman : 1.0",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-relationships/ep02-lab4-pandas-scipy.html#สรป-โคดของเรา-library",
+    "href": "ep02-relationships/ep02-lab4-pandas-scipy.html#สรป-โคดของเรา-library",
+    "title": "Lab 4 — The Same with pandas and SciPy",
+    "section": "สรุป: โค้ดของเรา ↔︎ library",
+    "text": "สรุป: โค้ดของเรา ↔︎ library\n\n\n\n\n\n\n\nสิ่งที่เขียนเอง (Lab 2–3)\npandas / SciPy\n\n\n\n\ncorr(a, b)\na.corr(b) · stats.pearsonr(a, b).statistic\n\n\nวน corr ทุกคู่\ndf.corr()\n\n\nfor e, g in req.groupby(...) + corr\nreq.groupby(...).apply(lambda g: g[x].corr(g[y]))\n\n\ncorr ของอันดับ\nstats.spearmanr(a, b).statistic · df.corr(method=\"spearman\")\n\n\n\n\npayload กับ latency: r = 0.551 ในภาพรวม แต่ ≈ 0 ภายใน endpoint → endpoint คือ confounder\noutlier ดัน Pearson ไป 0.95 แต่ Spearman = 0.31 · ข้อมูลเรียงตามกันแต่ไม่เป็นเส้นตรง: Pearson 0.72, Spearman 1\n\nแบบฝึกหัด: ลอง minutes[[\"users\", \"log_lines\", \"mean_latency_ms\"]].corr(method=\"spearman\") แล้วเทียบกับ Pearson ค่าไหนเปลี่ยนมากที่สุด และเพราะอะไร",
+    "crumbs": [
+      "หมวด 1 · สถิติเชิงพรรณนา (EP01–EP02)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 4 — The Same with pandas and SciPy</span>"
     ]
   }
 ]
